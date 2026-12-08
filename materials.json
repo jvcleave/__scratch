@@ -1,0 +1,646 @@
+[
+  {
+    "id" : "garment-maker.sweatshirt",
+    "image" : "materials\/garment-maker.sweatshirt-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.sweatshirt-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sweatshirt",
+    "image" : "materials\/garment-maker.sweatshirt-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.sweatshirt-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.t-shirt",
+    "image" : "materials\/garment-maker.t-shirt-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.t-shirt-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.t-shirt",
+    "image" : "materials\/garment-maker.t-shirt-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.t-shirt-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.collared-shirt",
+    "image" : "materials\/garment-maker.collared-shirt-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.collared-shirt-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.collared-shirt",
+    "image" : "materials\/garment-maker.collared-shirt-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.collared-shirt-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.open-front-jacket",
+    "image" : "materials\/garment-maker.open-front-jacket-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.open-front-jacket-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.open-front-jacket",
+    "image" : "materials\/garment-maker.open-front-jacket-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.open-front-jacket-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.skirt",
+    "image" : "materials\/garment-maker.skirt-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.skirt-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.skirt",
+    "image" : "materials\/garment-maker.skirt-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.skirt-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.trousers",
+    "image" : "materials\/garment-maker.trousers-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.trousers-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.dress",
+    "image" : "materials\/garment-maker.dress-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.dress-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.dress",
+    "image" : "materials\/garment-maker.dress-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.dress-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.jumpsuit",
+    "image" : "materials\/garment-maker.jumpsuit-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.jumpsuit-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.jumpsuit",
+    "image" : "materials\/garment-maker.jumpsuit-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.jumpsuit-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.overalls",
+    "image" : "materials\/garment-maker.overalls-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.overalls-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.overalls",
+    "image" : "materials\/garment-maker.overalls-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.overalls-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.bodysuit",
+    "image" : "materials\/garment-maker.bodysuit-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.bodysuit-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.bodysuit",
+    "image" : "materials\/garment-maker.bodysuit-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.bodysuit-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.briefs",
+    "image" : "materials\/garment-maker.briefs-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.briefs-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.briefs",
+    "image" : "materials\/garment-maker.briefs-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.briefs-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.bralette",
+    "image" : "materials\/garment-maker.bralette-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.bralette-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.bralette",
+    "image" : "materials\/garment-maker.bralette-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.bralette-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.camisole",
+    "image" : "materials\/garment-maker.camisole-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.camisole-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.camisole",
+    "image" : "materials\/garment-maker.camisole-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.camisole-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.full-slip",
+    "image" : "materials\/garment-maker.full-slip-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.full-slip-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.full-slip",
+    "image" : "materials\/garment-maker.full-slip-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.full-slip-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.nightdress",
+    "image" : "materials\/garment-maker.nightdress-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.nightdress-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.nightdress",
+    "image" : "materials\/garment-maker.nightdress-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.nightdress-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.babydoll",
+    "image" : "materials\/garment-maker.babydoll-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.babydoll-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.babydoll",
+    "image" : "materials\/garment-maker.babydoll-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.babydoll-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.half-slip",
+    "image" : "materials\/garment-maker.half-slip-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.half-slip-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.half-slip",
+    "image" : "materials\/garment-maker.half-slip-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.half-slip-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.pajama-top",
+    "image" : "materials\/garment-maker.pajama-top-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.pajama-top-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.pajama-top",
+    "image" : "materials\/garment-maker.pajama-top-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.pajama-top-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.pajama-bottoms",
+    "image" : "materials\/garment-maker.pajama-bottoms-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.pajama-bottoms-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.pajama-bottoms",
+    "image" : "materials\/garment-maker.pajama-bottoms-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.pajama-bottoms-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.dressing-gown",
+    "image" : "materials\/garment-maker.dressing-gown-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.dressing-gown-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.dressing-gown",
+    "image" : "materials\/garment-maker.dressing-gown-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.dressing-gown-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.peignoir",
+    "image" : "materials\/garment-maker.peignoir-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.peignoir-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.peignoir",
+    "image" : "materials\/garment-maker.peignoir-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.peignoir-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.stockings",
+    "image" : "materials\/garment-maker.stockings-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.stockings-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.stockings",
+    "image" : "materials\/garment-maker.stockings-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.stockings-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.arm-sleeves",
+    "image" : "materials\/garment-maker.arm-sleeves-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.arm-sleeves-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.arm-sleeves",
+    "image" : "materials\/garment-maker.arm-sleeves-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.arm-sleeves-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.platform-boots",
+    "image" : "materials\/garment-maker.platform-boots-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.platform-boots-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.platform-boots",
+    "image" : "materials\/garment-maker.platform-boots-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.platform-boots-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.ballet-flats",
+    "image" : "materials\/garment-maker.ballet-flats-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.ballet-flats-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sneakers",
+    "image" : "materials\/garment-maker.sneakers-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.sneakers-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sneakers",
+    "image" : "materials\/garment-maker.sneakers-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.sneakers-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.riding-boots",
+    "image" : "materials\/garment-maker.riding-boots-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.riding-boots-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.riding-boots",
+    "image" : "materials\/garment-maker.riding-boots-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.riding-boots-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.boots",
+    "image" : "materials\/garment-maker.boots-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.boots-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.boots",
+    "image" : "materials\/garment-maker.boots-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.boots-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sandals",
+    "image" : "materials\/garment-maker.sandals-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.sandals-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sandals",
+    "image" : "materials\/garment-maker.sandals-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.sandals-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.gloves",
+    "image" : "materials\/garment-maker.gloves-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.gloves-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.gloves",
+    "image" : "materials\/garment-maker.gloves-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.gloves-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.fingerless",
+    "image" : "materials\/garment-maker.fingerless-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.fingerless-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.fingerless",
+    "image" : "materials\/garment-maker.fingerless-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.fingerless-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.gauntlets",
+    "image" : "materials\/garment-maker.gauntlets-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.gauntlets-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.gauntlets",
+    "image" : "materials\/garment-maker.gauntlets-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.gauntlets-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.bicycle-helmet",
+    "image" : "materials\/garment-maker.bicycle-helmet-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.bicycle-helmet-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.bicycle-helmet",
+    "image" : "materials\/garment-maker.bicycle-helmet-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.bicycle-helmet-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.flat-cap",
+    "image" : "materials\/garment-maker.flat-cap-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.flat-cap-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.flat-cap",
+    "image" : "materials\/garment-maker.flat-cap-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.flat-cap-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.newsboy-cap",
+    "image" : "materials\/garment-maker.newsboy-cap-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.newsboy-cap-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.newsboy-cap",
+    "image" : "materials\/garment-maker.newsboy-cap-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.newsboy-cap-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sports-visor",
+    "image" : "materials\/garment-maker.sports-visor-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.sports-visor-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sports-visor",
+    "image" : "materials\/garment-maker.sports-visor-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.sports-visor-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sherpa-hat",
+    "image" : "materials\/garment-maker.sherpa-hat-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.sherpa-hat-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.sherpa-hat",
+    "image" : "materials\/garment-maker.sherpa-hat-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.sherpa-hat-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.draped-hood",
+    "image" : "materials\/garment-maker.draped-hood-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.draped-hood-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.draped-hood",
+    "image" : "materials\/garment-maker.draped-hood-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.draped-hood-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.veil",
+    "image" : "materials\/garment-maker.veil-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.veil-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.veil",
+    "image" : "materials\/garment-maker.veil-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.veil-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.beanie",
+    "image" : "materials\/garment-maker.beanie-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.beanie-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.beanie",
+    "image" : "materials\/garment-maker.beanie-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.beanie-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.baseball-cap",
+    "image" : "materials\/garment-maker.baseball-cap-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.baseball-cap-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.baseball-cap",
+    "image" : "materials\/garment-maker.baseball-cap-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.baseball-cap-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.brimmed-hat",
+    "image" : "materials\/garment-maker.brimmed-hat-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.brimmed-hat-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.brimmed-hat",
+    "image" : "materials\/garment-maker.brimmed-hat-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.brimmed-hat-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.lower-face-mask",
+    "image" : "materials\/garment-maker.lower-face-mask-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.lower-face-mask-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.lower-face-mask",
+    "image" : "materials\/garment-maker.lower-face-mask-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.lower-face-mask-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.eye-mask",
+    "image" : "materials\/garment-maker.eye-mask-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.eye-mask-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "error" : "The character assets are invalid: No exact PNG replay after 24 renders: front.png",
+    "id" : "garment-maker.trousers",
+    "material" : "Denim",
+    "stage" : "exact replay",
+    "status" : "blocked"
+  },
+  {
+    "id" : "garment-maker.stiletto-boots",
+    "image" : "materials\/garment-maker.stiletto-boots-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.stiletto-boots-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.stiletto-boots",
+    "image" : "materials\/garment-maker.stiletto-boots-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.stiletto-boots-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.ballet-flats",
+    "image" : "materials\/garment-maker.ballet-flats-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.ballet-flats-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.eye-mask",
+    "image" : "materials\/garment-maker.eye-mask-denim\/front.png",
+    "material" : "Denim",
+    "sidecar" : "materials\/garment-maker.eye-mask-denim\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "id" : "garment-maker.full-face-mask",
+    "image" : "materials\/garment-maker.full-face-mask-cotton\/front.png",
+    "material" : "Cotton",
+    "sidecar" : "materials\/garment-maker.full-face-mask-cotton\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "error" : "The character assets are invalid: Could not capture a repeatable PNG after 24 renders: front.png",
+    "id" : "garment-maker.full-face-mask",
+    "material" : "Denim",
+    "stage" : "capture",
+    "status" : "blocked"
+  }
+]

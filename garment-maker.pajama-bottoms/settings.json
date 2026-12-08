@@ -1,0 +1,217 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Bottoms",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 124079,
+      "path" : "assets\/accessories\/clothes\/elvs_male_trouser\/elvs_male_trouser.mhclo",
+      "sha256" : "52d94ba23c56034f65263edb0b7f67d63b6e76444228a8e5e478b5df38a41bfd"
+    },
+    {
+      "byteCount" : 37075,
+      "path" : "assets\/accessories\/clothes\/elvs_male_trouser\/elvs_male_trouser.thumb",
+      "sha256" : "ff97837e6a1aa8914f8433eff1a2950cd9e75e3c4eef9c8a8d148826f0be71e0"
+    },
+    {
+      "byteCount" : 790,
+      "path" : "assets\/accessories\/clothes\/elvs_male_trouser\/mens_trouser_f_elv1.mhmat",
+      "sha256" : "677291ce7ae88d76fd830d413213beea8e8a062ce759f101a7e58a79b4cdfa07"
+    },
+    {
+      "byteCount" : 154354,
+      "path" : "assets\/accessories\/clothes\/elvs_male_trouser\/mens_trouser_f_elv1.obj",
+      "sha256" : "ccdc0676335b22f94eeaf1912bbb4c67dc8fab576b7c032a7287ad5a7df81818"
+    },
+    {
+      "byteCount" : 41458,
+      "path" : "assets\/accessories\/clothes\/elvs_male_trouser\/trousertex2.png",
+      "sha256" : "d78b23461d3c04e59e85776efa03af48c89d89b625721a2d40d091d8a7200a35"
+    },
+    {
+      "byteCount" : 8748,
+      "path" : "assets\/accessories\/licenses\/pants02\/packs_pants02.json",
+      "sha256" : "7dad7481cd5f4e821bf88432d353e5e76f604ceea153e672aea679e333da3d10"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.pajama-bottoms"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.pajama-bottoms" : {
+          "color" : [
+            0.23,
+            0.38,
+            0.5
+          ],
+          "components" : [
+            "legs",
+            "trousers.wide"
+          ],
+          "parameters" : [
+            "legWidth",
+            35,
+            "length",
+            84
+          ],
+          "pattern" : "garment-maker.pajama-bottoms",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "BB417798-7305-4143-833E-3D78E9876A1E",
+    "name" : "Pajama Bottoms",
+    "schemaVersion" : 78,
+    "updatedAt" : 818445900
+  },
+  "id" : "garment-maker.pajama-bottoms",
+  "label" : "Pajama Bottoms",
+  "materialOverrides" : "None; picker defaults",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        0.73,
+        0
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "5968512ac33aaf9ba213077da120eb42a5918becc2313fb644458d1fbef09355",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        0,
+        0.73,
+        0
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "282c5950c187aac45ce8c3456d177340b858a05180f23a6a885af2ab0c55b842",
+      "yaw" : 0.7853981
+    }
+  ]
+}

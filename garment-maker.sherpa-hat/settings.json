@@ -1,0 +1,218 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Headwear",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 4096714,
+      "path" : "assets\/accessories\/clothes\/mindfront_sherpa_hat\/Sherpa_Hat_COL.png",
+      "sha256" : "25705f430cd153b3a28c2ec1b0b214ccbc17889ffc4f23fb62f2fa43d138f592"
+    },
+    {
+      "byteCount" : 72923,
+      "path" : "assets\/accessories\/clothes\/mindfront_sherpa_hat\/mindfront_sherpa_hat.mhclo",
+      "sha256" : "d0d78a82049b03d87d799d38032407f226337d4ad7b46c6a7f786d1fc6ce16bf"
+    },
+    {
+      "byteCount" : 36466,
+      "path" : "assets\/accessories\/clothes\/mindfront_sherpa_hat\/mindfront_sherpa_hat.thumb",
+      "sha256" : "8d142da86e89187260c2b07fce18f41f2d7f25f8e0074151da45c97e434f5cfa"
+    },
+    {
+      "byteCount" : 607,
+      "path" : "assets\/accessories\/clothes\/mindfront_sherpa_hat\/sherpa_hat.mhmat",
+      "sha256" : "2f74c2141b419ef628b17d4b0823ed4682f429d3c8c9acdd3c38a22330d1dcef"
+    },
+    {
+      "byteCount" : 82725,
+      "path" : "assets\/accessories\/clothes\/mindfront_sherpa_hat\/sherpa_hat.obj",
+      "sha256" : "859d41b68709ca13eb2ae01c7f90cf6ff9cf49b5b2925daebc83a8e1662ce6ca"
+    },
+    {
+      "byteCount" : 11263,
+      "path" : "assets\/accessories\/licenses\/hats03\/packs_hats03.json",
+      "sha256" : "b27975668519a443883c0c9048446b8863cda5af23f359f6edd42a626b31692d"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.sherpa-hat"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.sherpa-hat" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+
+          ],
+          "parameters" : [
+            "headFit",
+            2,
+            "tieLength",
+            0,
+            "crownHeight",
+            0
+          ],
+          "pattern" : "garment-maker.sherpa-hat",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "DE89E00D-94AB-4912-A299-AC80058C523C",
+    "name" : "Sherpa Hat",
+    "schemaVersion" : 58,
+    "updatedAt" : 818446115
+  },
+  "id" : "garment-maker.sherpa-hat",
+  "label" : "Sherpa Hat",
+  "materialOverrides" : "None; picker defaults",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        1.6,
+        0.025
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "0c69209e3ea87525faf1991cb401bcdf8ea031a05e1b66fa3e82024fec5fcc76",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        0,
+        1.6,
+        0.025
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "dcf7183bee29038021597c575ff37aae6cce217fcbb6ff9ce2ae5fc63080514e",
+      "yaw" : 0.7853981
+    }
+  ]
+}

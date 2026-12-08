@@ -1,0 +1,508 @@
+[
+  {
+    "family" : "Tops",
+    "id" : "garment-maker.sweatshirt",
+    "label" : "Sweatshirt",
+    "shots" : [
+      "garment-maker.sweatshirt\/front.png",
+      "garment-maker.sweatshirt\/rear.png"
+    ],
+    "sidecar" : "garment-maker.sweatshirt\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Tops",
+    "id" : "garment-maker.t-shirt",
+    "label" : "T-Shirt",
+    "shots" : [
+      "garment-maker.t-shirt\/front.png",
+      "garment-maker.t-shirt\/rear.png"
+    ],
+    "sidecar" : "garment-maker.t-shirt\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Tops",
+    "id" : "garment-maker.collared-shirt",
+    "label" : "Collared Shirt",
+    "shots" : [
+      "garment-maker.collared-shirt\/front.png",
+      "garment-maker.collared-shirt\/rear.png"
+    ],
+    "sidecar" : "garment-maker.collared-shirt\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Tops",
+    "id" : "garment-maker.open-front-jacket",
+    "label" : "Jacket",
+    "shots" : [
+      "garment-maker.open-front-jacket\/front.png",
+      "garment-maker.open-front-jacket\/rear.png"
+    ],
+    "sidecar" : "garment-maker.open-front-jacket\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Bottoms",
+    "id" : "garment-maker.skirt",
+    "label" : "Skirt",
+    "shots" : [
+      "garment-maker.skirt\/front.png",
+      "garment-maker.skirt\/rear.png"
+    ],
+    "sidecar" : "garment-maker.skirt\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Bottoms",
+    "id" : "garment-maker.trousers",
+    "label" : "Trousers",
+    "shots" : [
+      "garment-maker.trousers\/front.png",
+      "garment-maker.trousers\/rear.png"
+    ],
+    "sidecar" : "garment-maker.trousers\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.dress",
+    "label" : "Dress",
+    "shots" : [
+      "garment-maker.dress\/front.png",
+      "garment-maker.dress\/rear.png"
+    ],
+    "sidecar" : "garment-maker.dress\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.jumpsuit",
+    "label" : "Jumpsuit",
+    "shots" : [
+      "garment-maker.jumpsuit\/front.png",
+      "garment-maker.jumpsuit\/rear.png"
+    ],
+    "sidecar" : "garment-maker.jumpsuit\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.overalls",
+    "label" : "Overalls",
+    "shots" : [
+      "garment-maker.overalls\/front.png",
+      "garment-maker.overalls\/rear.png"
+    ],
+    "sidecar" : "garment-maker.overalls\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.bodysuit",
+    "label" : "Bodysuit",
+    "shots" : [
+      "garment-maker.bodysuit\/front.png",
+      "garment-maker.bodysuit\/rear.png"
+    ],
+    "sidecar" : "garment-maker.bodysuit\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.briefs",
+    "label" : "Briefs",
+    "shots" : [
+      "garment-maker.briefs\/front.png",
+      "garment-maker.briefs\/rear.png"
+    ],
+    "sidecar" : "garment-maker.briefs\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.bralette",
+    "label" : "Bralette",
+    "shots" : [
+      "garment-maker.bralette\/front.png",
+      "garment-maker.bralette\/rear.png"
+    ],
+    "sidecar" : "garment-maker.bralette\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.camisole",
+    "label" : "Camisole",
+    "shots" : [
+      "garment-maker.camisole\/front.png",
+      "garment-maker.camisole\/rear.png"
+    ],
+    "sidecar" : "garment-maker.camisole\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.full-slip",
+    "label" : "Full Slip",
+    "shots" : [
+      "garment-maker.full-slip\/front.png",
+      "garment-maker.full-slip\/rear.png"
+    ],
+    "sidecar" : "garment-maker.full-slip\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.nightdress",
+    "label" : "Nightdress\/Chemise",
+    "shots" : [
+      "garment-maker.nightdress\/front.png",
+      "garment-maker.nightdress\/rear.png"
+    ],
+    "sidecar" : "garment-maker.nightdress\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.babydoll",
+    "label" : "Babydoll",
+    "shots" : [
+      "garment-maker.babydoll\/front.png",
+      "garment-maker.babydoll\/rear.png"
+    ],
+    "sidecar" : "garment-maker.babydoll\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.half-slip",
+    "label" : "Half Slip",
+    "shots" : [
+      "garment-maker.half-slip\/front.png",
+      "garment-maker.half-slip\/rear.png"
+    ],
+    "sidecar" : "garment-maker.half-slip\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Tops",
+    "id" : "garment-maker.pajama-top",
+    "label" : "Pajama Top",
+    "shots" : [
+      "garment-maker.pajama-top\/front.png",
+      "garment-maker.pajama-top\/rear.png"
+    ],
+    "sidecar" : "garment-maker.pajama-top\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Bottoms",
+    "id" : "garment-maker.pajama-bottoms",
+    "label" : "Pajama Bottoms",
+    "shots" : [
+      "garment-maker.pajama-bottoms\/front.png",
+      "garment-maker.pajama-bottoms\/rear.png"
+    ],
+    "sidecar" : "garment-maker.pajama-bottoms\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.dressing-gown",
+    "label" : "Dressing Gown",
+    "shots" : [
+      "garment-maker.dressing-gown\/front.png",
+      "garment-maker.dressing-gown\/rear.png"
+    ],
+    "sidecar" : "garment-maker.dressing-gown\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.peignoir",
+    "label" : "Peignoir",
+    "shots" : [
+      "garment-maker.peignoir\/front.png",
+      "garment-maker.peignoir\/rear.png"
+    ],
+    "sidecar" : "garment-maker.peignoir\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.stockings",
+    "label" : "Footed Stockings",
+    "shots" : [
+      "garment-maker.stockings\/front.png",
+      "garment-maker.stockings\/rear.png"
+    ],
+    "sidecar" : "garment-maker.stockings\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Underwear",
+    "id" : "garment-maker.arm-sleeves",
+    "label" : "Arm Sleeves",
+    "shots" : [
+      "garment-maker.arm-sleeves\/front.png",
+      "garment-maker.arm-sleeves\/rear.png"
+    ],
+    "sidecar" : "garment-maker.arm-sleeves\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.stiletto-boots",
+    "label" : "Stiletto Booties",
+    "shots" : [
+      "garment-maker.stiletto-boots\/front.png",
+      "garment-maker.stiletto-boots\/rear.png"
+    ],
+    "sidecar" : "garment-maker.stiletto-boots\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.platform-boots",
+    "label" : "Platform Boots",
+    "shots" : [
+      "garment-maker.platform-boots\/front.png",
+      "garment-maker.platform-boots\/rear.png"
+    ],
+    "sidecar" : "garment-maker.platform-boots\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.ballet-flats",
+    "label" : "Ballet Flats",
+    "shots" : [
+      "garment-maker.ballet-flats\/front.png",
+      "garment-maker.ballet-flats\/rear.png"
+    ],
+    "sidecar" : "garment-maker.ballet-flats\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.sneakers",
+    "label" : "Sneakers",
+    "shots" : [
+      "garment-maker.sneakers\/front.png",
+      "garment-maker.sneakers\/rear.png"
+    ],
+    "sidecar" : "garment-maker.sneakers\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.riding-boots",
+    "label" : "Riding Boots",
+    "shots" : [
+      "garment-maker.riding-boots\/front.png",
+      "garment-maker.riding-boots\/rear.png"
+    ],
+    "sidecar" : "garment-maker.riding-boots\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.boots",
+    "label" : "Ankle Boots",
+    "shots" : [
+      "garment-maker.boots\/front.png",
+      "garment-maker.boots\/rear.png"
+    ],
+    "sidecar" : "garment-maker.boots\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Shoes",
+    "id" : "garment-maker.sandals",
+    "label" : "Sandals",
+    "shots" : [
+      "garment-maker.sandals\/front.png",
+      "garment-maker.sandals\/rear.png"
+    ],
+    "sidecar" : "garment-maker.sandals\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Gloves",
+    "id" : "garment-maker.gloves",
+    "label" : "Full-Finger Gloves",
+    "shots" : [
+      "garment-maker.gloves\/front.png",
+      "garment-maker.gloves\/rear.png"
+    ],
+    "sidecar" : "garment-maker.gloves\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Gloves",
+    "id" : "garment-maker.fingerless",
+    "label" : "Fingerless Gloves",
+    "shots" : [
+      "garment-maker.fingerless\/front.png",
+      "garment-maker.fingerless\/rear.png"
+    ],
+    "sidecar" : "garment-maker.fingerless\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Gloves",
+    "id" : "garment-maker.gauntlets",
+    "label" : "Gauntlets",
+    "shots" : [
+      "garment-maker.gauntlets\/front.png",
+      "garment-maker.gauntlets\/rear.png"
+    ],
+    "sidecar" : "garment-maker.gauntlets\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.bicycle-helmet",
+    "label" : "Bicycle Helmet",
+    "shots" : [
+      "garment-maker.bicycle-helmet\/front.png",
+      "garment-maker.bicycle-helmet\/rear.png"
+    ],
+    "sidecar" : "garment-maker.bicycle-helmet\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.flat-cap",
+    "label" : "Flat Cap",
+    "shots" : [
+      "garment-maker.flat-cap\/front.png",
+      "garment-maker.flat-cap\/rear.png"
+    ],
+    "sidecar" : "garment-maker.flat-cap\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.newsboy-cap",
+    "label" : "Newsboy Cap",
+    "shots" : [
+      "garment-maker.newsboy-cap\/front.png",
+      "garment-maker.newsboy-cap\/rear.png"
+    ],
+    "sidecar" : "garment-maker.newsboy-cap\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.sports-visor",
+    "label" : "Sports Visor",
+    "shots" : [
+      "garment-maker.sports-visor\/front.png",
+      "garment-maker.sports-visor\/rear.png"
+    ],
+    "sidecar" : "garment-maker.sports-visor\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.sherpa-hat",
+    "label" : "Sherpa Hat",
+    "shots" : [
+      "garment-maker.sherpa-hat\/front.png",
+      "garment-maker.sherpa-hat\/rear.png"
+    ],
+    "sidecar" : "garment-maker.sherpa-hat\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.draped-hood",
+    "label" : "Draped Hood",
+    "shots" : [
+      "garment-maker.draped-hood\/front.png",
+      "garment-maker.draped-hood\/rear.png"
+    ],
+    "sidecar" : "garment-maker.draped-hood\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.veil",
+    "label" : "Veil",
+    "shots" : [
+      "garment-maker.veil\/front.png",
+      "garment-maker.veil\/rear.png"
+    ],
+    "sidecar" : "garment-maker.veil\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.beanie",
+    "label" : "Beanie",
+    "shots" : [
+      "garment-maker.beanie\/front.png",
+      "garment-maker.beanie\/rear.png"
+    ],
+    "sidecar" : "garment-maker.beanie\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.baseball-cap",
+    "label" : "Baseball Cap",
+    "shots" : [
+      "garment-maker.baseball-cap\/front.png",
+      "garment-maker.baseball-cap\/rear.png"
+    ],
+    "sidecar" : "garment-maker.baseball-cap\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Headwear",
+    "id" : "garment-maker.brimmed-hat",
+    "label" : "Brimmed Hat",
+    "shots" : [
+      "garment-maker.brimmed-hat\/front.png",
+      "garment-maker.brimmed-hat\/rear.png"
+    ],
+    "sidecar" : "garment-maker.brimmed-hat\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Masks",
+    "id" : "garment-maker.lower-face-mask",
+    "label" : "Lower-Face Mask",
+    "shots" : [
+      "garment-maker.lower-face-mask\/front.png",
+      "garment-maker.lower-face-mask\/rear.png"
+    ],
+    "sidecar" : "garment-maker.lower-face-mask\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Masks",
+    "id" : "garment-maker.eye-mask",
+    "label" : "Eye Mask",
+    "shots" : [
+      "garment-maker.eye-mask\/front.png",
+      "garment-maker.eye-mask\/rear.png"
+    ],
+    "sidecar" : "garment-maker.eye-mask\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Masks",
+    "id" : "garment-maker.full-face-mask",
+    "label" : "Full-Face Mask",
+    "shots" : [
+      "garment-maker.full-face-mask\/front.png",
+      "garment-maker.full-face-mask\/rear.png"
+    ],
+    "sidecar" : "garment-maker.full-face-mask\/settings.json",
+    "status" : "captured"
+  }
+]

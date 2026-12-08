@@ -1,0 +1,158 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Bottoms",
+  "files" : [
+
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.trousers"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      },
+      "trousers" : {
+        "color" : [
+          0.13,
+          0.25,
+          0.36
+        ],
+        "hasCargoPocket" : false,
+        "hasFrontPockets" : false,
+        "leg" : "straight",
+        "legWidth" : 0,
+        "lengthCM" : 91,
+        "panelMaterials" : {
+          "alignmentPercent" : 0,
+          "main" : {
+            "accent" : [
+              0.07,
+              0.12,
+              0.24
+            ],
+            "color" : [
+              0.67,
+              0.39,
+              0.24
+            ],
+            "pattern" : "solid",
+            "repeatCM" : 5,
+            "surface" : {
+              "metalness" : 0,
+              "preset" : "cotton",
+              "relief" : 0.1,
+              "roughness" : 0.92
+            },
+            "version" : 2
+          },
+          "overrides" : {
+
+          },
+          "rotationDegrees" : 0
+        },
+        "templateVersion" : 1
+      }
+    },
+    "id" : "FBF8D614-38A1-43D3-BB83-7849E2859796",
+    "name" : "Trousers - Cotton",
+    "schemaVersion" : 68,
+    "updatedAt" : 818450413
+  },
+  "id" : "garment-maker.trousers",
+  "label" : "Trousers",
+  "materialOverrides" : "Cotton surface and Main Fabric color; other default settings retained",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        0.73,
+        0
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "38574f158ddda3cb94f2ab5b51491c2dc84910907569f19fc8da29d1ae0016dc",
+      "yaw" : 2.3561945
+    }
+  ]
+}

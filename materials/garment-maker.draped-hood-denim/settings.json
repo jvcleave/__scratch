@@ -1,0 +1,217 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Headwear",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 387684,
+      "path" : "assets\/accessories\/clothes\/donitz_monk_robe_hood\/Monks_Hood.obj",
+      "sha256" : "989f2632ccce50d4cf99973167ecc10e6f33911a60e8e378d50d8b30d06306fc"
+    },
+    {
+      "byteCount" : 269211,
+      "path" : "assets\/accessories\/clothes\/donitz_monk_robe_hood\/donitz_monk_robe_hood.mhclo",
+      "sha256" : "5f32a69d26f68b9c5dd9076e9b6859c154291759726831def4bc5c7afc315aa7"
+    },
+    {
+      "byteCount" : 82311,
+      "path" : "assets\/accessories\/clothes\/donitz_monk_robe_hood\/donitz_monk_robe_hood.thumb",
+      "sha256" : "0dd5567b3d4160481476a1293ce61e10161913c6609288f005dfcff87fade869"
+    },
+    {
+      "byteCount" : 900,
+      "path" : "assets\/accessories\/clothes\/donitz_monk_robe_hood\/monks_robe_brown.mhmat",
+      "sha256" : "605e05e538f3d2160d62724dd07bd736efda01c055bfcb4c4de13bd90214f4ce"
+    },
+    {
+      "byteCount" : 16959094,
+      "path" : "assets\/accessories\/clothes\/donitz_monk_robe_hood\/robe_brown__diffuse.png",
+      "sha256" : "244f344a4ba574aa4e36b63919d36e5c6bb1ac6b7d0b92ef6815a709c5bc9bb9"
+    },
+    {
+      "byteCount" : 12318,
+      "path" : "assets\/accessories\/licenses\/suits02\/packs_suits02.json",
+      "sha256" : "279ded8386876b89cedf62df8bdac33358b75942b07aef5b82f73a1235442711"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.draped-hood"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.draped-hood" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+            "body",
+            "hood.raised"
+          ],
+          "outerFabric" : {
+            "assigned" : {
+              "_0" : {
+                "alignmentPercent" : 0,
+                "main" : {
+                  "accent" : [
+                    0.07,
+                    0.12,
+                    0.24
+                  ],
+                  "color" : [
+                    0.14,
+                    0.28,
+                    0.49
+                  ],
+                  "pattern" : "solid",
+                  "repeatCM" : 5,
+                  "surface" : {
+                    "metalness" : 0,
+                    "preset" : "denim",
+                    "relief" : 0.36,
+                    "roughness" : 0.79
+                  },
+                  "version" : 2
+                },
+                "overrides" : {
+
+                },
+                "rotationDegrees" : 0
+              }
+            }
+          },
+          "parameters" : [
+            "headFit",
+            2
+          ],
+          "pattern" : "garment-maker.draped-hood",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "14DC9699-E815-4A27-AB1A-4BD9FED7AECE",
+    "name" : "Draped Hood - Denim",
+    "schemaVersion" : 99,
+    "updatedAt" : 818451204
+  },
+  "id" : "garment-maker.draped-hood",
+  "label" : "Draped Hood",
+  "materialOverrides" : "Denim surface and Main Fabric color; other default settings retained",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        1.6,
+        0.025
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "3bd4eb09fba6ec2ccc7489eb1a165c4ee6f8d9b17d73580ddd3b51b115bb1e0f",
+      "yaw" : 2.3561945
+    }
+  ]
+}

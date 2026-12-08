@@ -1,0 +1,209 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Masks",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 167803,
+      "path" : "assets\/accessories\/clothes\/culturalibre_hero_mask_1\/culturalibre_hero_mask_1.mhclo",
+      "sha256" : "4e9b45f8586cbaf5d353f5015e83783fa6c4aecff77f3d411f2cc932719ccb36"
+    },
+    {
+      "byteCount" : 39361,
+      "path" : "assets\/accessories\/clothes\/culturalibre_hero_mask_1\/culturalibre_hero_mask_1.thumb",
+      "sha256" : "a2701c9c24031c6a8d672455ac080f0cc2f59f1bfb571e40746ba528a26d3643"
+    },
+    {
+      "byteCount" : 225,
+      "path" : "assets\/accessories\/clothes\/culturalibre_hero_mask_1\/hero_mask_1.mhmat",
+      "sha256" : "9c93c6b34b33ee0ae97f0bec93ffd957bef5c2baa4e40aba0cd3af1c04bc5332"
+    },
+    {
+      "byteCount" : 199012,
+      "path" : "assets\/accessories\/clothes\/culturalibre_hero_mask_1\/hero_mask_1.obj",
+      "sha256" : "486cc5a37c41376f97d7c85688ce8086e068510a48d863dbbd11e46d0ae910c8"
+    },
+    {
+      "byteCount" : 134465,
+      "path" : "assets\/accessories\/clothes\/culturalibre_hero_mask_1\/hero_mask_1.png",
+      "sha256" : "6ac89290bbb91ca1f36e8e6aeedb3635212cba85c895560776ba9af81fd6ac36"
+    },
+    {
+      "byteCount" : 4791,
+      "path" : "assets\/accessories\/licenses\/masks01\/packs_masks01.json",
+      "sha256" : "be06936d2b8449ac5bc9baeb0b0da9d924d31d668dd932a64c32c7f6b1923729"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.full-face-mask"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.full-face-mask" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+
+          ],
+          "mainMaterial" : {
+            "accent" : [
+              0.07,
+              0.12,
+              0.24
+            ],
+            "color" : [
+              0.67,
+              0.39,
+              0.24
+            ],
+            "pattern" : "solid",
+            "repeatCM" : 5,
+            "surface" : {
+              "metalness" : 0,
+              "preset" : "cotton",
+              "relief" : 0.1,
+              "roughness" : 0.92
+            },
+            "version" : 2
+          },
+          "parameters" : [
+            "eyeWidth",
+            0,
+            "bridgeEase",
+            2,
+            "eyeHeight",
+            0
+          ],
+          "pattern" : "garment-maker.full-face-mask",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "0F0DD41E-D81C-4888-84DB-1DD1797D41D6",
+    "name" : "Full-Face Mask - Cotton",
+    "schemaVersion" : 60,
+    "updatedAt" : 818451407
+  },
+  "id" : "garment-maker.full-face-mask",
+  "label" : "Full-Face Mask",
+  "materialOverrides" : "Cotton surface and Main Fabric color; other default settings retained",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        1.62,
+        0.025
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.19,
+        0.19,
+        0.19
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "f11fac06e1ff27b0ae30d886fa12c8594a9caa4bc8d2ec3a91e7ef8dff068040",
+      "yaw" : 2.3561945
+    }
+  ]
+}

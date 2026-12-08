@@ -1,0 +1,220 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Headwear",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 308752,
+      "path" : "assets\/accessories\/clothes\/culturalibre_cl_bowler_hat\/bowler.png",
+      "sha256" : "7e8d9bbfbfb852b137140cbb0822a723c225d4a1505d45b5651cd2b536c616c7"
+    },
+    {
+      "byteCount" : 219,
+      "path" : "assets\/accessories\/clothes\/culturalibre_cl_bowler_hat\/cl_bowler_hat.mhmat",
+      "sha256" : "08f6f3c16c4118c2170017e70326c3833ba58faf6650906890a9e599a009396d"
+    },
+    {
+      "byteCount" : 99425,
+      "path" : "assets\/accessories\/clothes\/culturalibre_cl_bowler_hat\/cl_bowler_hat.obj",
+      "sha256" : "3cad7f8b16fb734387810ef7245e7b5051e8e8315b63d21e1f61867fa6e9523c"
+    },
+    {
+      "byteCount" : 81215,
+      "path" : "assets\/accessories\/clothes\/culturalibre_cl_bowler_hat\/culturalibre_cl_bowler_hat.mhclo",
+      "sha256" : "938a5cee113ee1a47aa33dcafe2b4fbd5dd179206d578c5ac28da6b77e180559"
+    },
+    {
+      "byteCount" : 51448,
+      "path" : "assets\/accessories\/clothes\/culturalibre_cl_bowler_hat\/culturalibre_cl_bowler_hat.thumb",
+      "sha256" : "844ab5c543d0cdcd961f4d35350eb93ed11104d22447abdff82d4369ab46cccb"
+    },
+    {
+      "byteCount" : 11263,
+      "path" : "assets\/accessories\/licenses\/hats03\/packs_hats03.json",
+      "sha256" : "b27975668519a443883c0c9048446b8863cda5af23f359f6edd42a626b31692d"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.brimmed-hat"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.brimmed-hat" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+
+          ],
+          "outerFabric" : {
+            "assigned" : {
+              "_0" : {
+                "alignmentPercent" : 0,
+                "main" : {
+                  "accent" : [
+                    0.07,
+                    0.12,
+                    0.24
+                  ],
+                  "color" : [
+                    0.14,
+                    0.28,
+                    0.49
+                  ],
+                  "pattern" : "solid",
+                  "repeatCM" : 5,
+                  "surface" : {
+                    "metalness" : 0,
+                    "preset" : "denim",
+                    "relief" : 0.36,
+                    "roughness" : 0.79
+                  },
+                  "version" : 2
+                },
+                "overrides" : {
+
+                },
+                "rotationDegrees" : 0
+              }
+            }
+          },
+          "parameters" : [
+            "crownHeight",
+            0,
+            "headFit",
+            2,
+            "brimWidth",
+            0
+          ],
+          "pattern" : "garment-maker.brimmed-hat",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "AF28A6FF-3316-4C48-BD61-C307DBB670C2",
+    "name" : "Brimmed Hat - Denim",
+    "schemaVersion" : 99,
+    "updatedAt" : 818451278
+  },
+  "id" : "garment-maker.brimmed-hat",
+  "label" : "Brimmed Hat",
+  "materialOverrides" : "Denim surface and Main Fabric color; other default settings retained",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        1.6,
+        0.025
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "8d150f0970b450ca9cb54122a77ae5d70aded00902444a83f3a43bbfb790c812",
+      "yaw" : 2.3561945
+    }
+  ]
+}

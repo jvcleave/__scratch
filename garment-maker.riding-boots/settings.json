@@ -1,0 +1,217 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Shoes",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 133479,
+      "path" : "assets\/accessories\/clothes\/punkduck_riding_boots\/punkduck_riding_boots.mhclo",
+      "sha256" : "22fd8cffae4a45f848f0e7dc693057c90d8a9447185cbd44d619adf1edcddba7"
+    },
+    {
+      "byteCount" : 35867,
+      "path" : "assets\/accessories\/clothes\/punkduck_riding_boots\/punkduck_riding_boots.thumb",
+      "sha256" : "228e50c782fe2cede9106d799e2ada8274135689e12d5a770ab0b32f75cf96b4"
+    },
+    {
+      "byteCount" : 864,
+      "path" : "assets\/accessories\/clothes\/punkduck_riding_boots\/riding_boots.mhmat",
+      "sha256" : "29e27a5b55a914e7ed1248a97bb02b0fe3169823b2711f055224ce8df4544ff0"
+    },
+    {
+      "byteCount" : 158936,
+      "path" : "assets\/accessories\/clothes\/punkduck_riding_boots\/riding_boots.obj",
+      "sha256" : "d40fcd2a4fd31eef24741ea1b18d26d87cee583eace3455b74f07af03120c184"
+    },
+    {
+      "byteCount" : 742842,
+      "path" : "assets\/accessories\/clothes\/punkduck_riding_boots\/riding_boots.png",
+      "sha256" : "95573f1173d5e598616d6607e7275acb875b095447942e2ba5f81b45e27e8334"
+    },
+    {
+      "byteCount" : 7690,
+      "path" : "assets\/accessories\/licenses\/shoes03\/packs_shoes03.json",
+      "sha256" : "4e6744c21a7d7f248ace7ddaa6ba23a0fbb4952d607ff2f4e97a24fe58c68932"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.riding-boots"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.riding-boots" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+            "shaft",
+            "riding-boots.knee"
+          ],
+          "parameters" : [
+            "toeWidth",
+            0,
+            "soleDepth",
+            0
+          ],
+          "pattern" : "garment-maker.riding-boots",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "60FF9ACA-033E-4364-A999-02D36E5FF1E1",
+    "name" : "Riding Boots",
+    "schemaVersion" : 58,
+    "updatedAt" : 818446002
+  },
+  "id" : "garment-maker.riding-boots",
+  "label" : "Riding Boots",
+  "materialOverrides" : "None; picker defaults",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        0.26,
+        0.025
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.33,
+        0.33,
+        0.33
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "08f77919cb9cbd4c4972fb4f6fd188975dbc9a53c97a02ac2e0ec1259c2e32f4",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        0,
+        0.26,
+        0.025
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.33,
+        0.33,
+        0.33
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "93a556d529fd7134ece9cf05ac60bdefe660a440592069d81429521ddb96033f",
+      "yaw" : 0.7853981
+    }
+  ]
+}

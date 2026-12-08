@@ -1,0 +1,210 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Outfits",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 244290,
+      "path" : "assets\/accessories\/clothes\/joepal_crude_t-shirt_female\/CrudeFemaleTshirtDiffuse.png",
+      "sha256" : "a9783054a946e51f2fde74cda2e9dc313d04ad1ddde811fe67f7a1616da0fc94"
+    },
+    {
+      "byteCount" : 494,
+      "path" : "assets\/accessories\/clothes\/joepal_crude_t-shirt_female\/crudefemaletshirt.mhmat",
+      "sha256" : "69749cb47afa4184ea3978153f34e1160a61675cf6ad7dce4f650a4bf1cacc1c"
+    },
+    {
+      "byteCount" : 80936,
+      "path" : "assets\/accessories\/clothes\/joepal_crude_t-shirt_female\/crudefemaletshirt.obj",
+      "sha256" : "83d20bb41bd5335d020c7e8b6bf5f969dd6cd93a5d5e84bac63cb222a135e9b4"
+    },
+    {
+      "byteCount" : 74804,
+      "path" : "assets\/accessories\/clothes\/joepal_crude_t-shirt_female\/joepal_crude_t-shirt_female.mhclo",
+      "sha256" : "4feb91f93f9228d0ba3c030cf325f5896143583d81025311ae37b1c9c2dc04a7"
+    },
+    {
+      "byteCount" : 29174,
+      "path" : "assets\/accessories\/clothes\/joepal_crude_t-shirt_female\/joepal_crude_t-shirt_female.thumb",
+      "sha256" : "5176ce8eccb6539d531d77e2e2088ca1ba26142f63db3750c9b4c0bb7c2c28f1"
+    },
+    {
+      "byteCount" : 8264,
+      "path" : "assets\/accessories\/licenses\/shirts01\/packs_shirts01.json",
+      "sha256" : "fc1bdab84824c7f36e1482f8f40d381cdeda49315003caba50a40d06b8ed2998"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.dress"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.dress" : {
+          "color" : [
+            0.36,
+            0.15,
+            0.26
+          ],
+          "components" : [
+            "body",
+            "skirt.a-line",
+            "neckline",
+            "t-shirt.scoop",
+            "sleeves",
+            "t-shirt.sleeveless"
+          ],
+          "mainMaterial" : {
+            "accent" : [
+              0.07,
+              0.12,
+              0.24
+            ],
+            "color" : [
+              0.67,
+              0.39,
+              0.24
+            ],
+            "pattern" : "solid",
+            "repeatCM" : 5,
+            "surface" : {
+              "metalness" : 0,
+              "preset" : "cotton",
+              "relief" : 0.1,
+              "roughness" : 0.92
+            },
+            "version" : 2
+          },
+          "parameters" : [
+            "length",
+            59
+          ],
+          "pattern" : "garment-maker.dress",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "51AC3560-205C-4824-804B-D3025E2FC9A5",
+    "name" : "Dress - Cotton",
+    "schemaVersion" : 60,
+    "updatedAt" : 818450423
+  },
+  "id" : "garment-maker.dress",
+  "label" : "Dress",
+  "materialOverrides" : "Cotton surface and Main Fabric color; other default settings retained",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        0.8478273,
+        0.056476735
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.80518717,
+        0.8521956,
+        0.14801365
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "89bcf89e910ccae5b78d9f7ea60cd9cabc67c5eaf0abf94b7c29be9d0c119cf7",
+      "yaw" : 2.3561945
+    }
+  ]
+}

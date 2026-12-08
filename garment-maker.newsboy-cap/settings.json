@@ -1,0 +1,208 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Headwear",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 35177,
+      "path" : "assets\/accessories\/clothes\/jujube_newsboy_cap\/jujube_newsboy_cap.mhclo",
+      "sha256" : "5e62bf1986288ddf433a7c07fc5d318a7aba7cf1d65a97cd600d7d692e54684f"
+    },
+    {
+      "byteCount" : 29164,
+      "path" : "assets\/accessories\/clothes\/jujube_newsboy_cap\/jujube_newsboy_cap.thumb",
+      "sha256" : "ef06c156d5025ab2b6aae07597b541a153a399cbc9db7495c6d5f19a9692161e"
+    },
+    {
+      "byteCount" : 38199,
+      "path" : "assets\/accessories\/clothes\/jujube_newsboy_cap\/newsboy_cap.obj",
+      "sha256" : "a4caf393c8b2e2e9648c47b43b21ec76a3dde2abd251c99f1a718fc7531d191b"
+    },
+    {
+      "byteCount" : 4358,
+      "path" : "assets\/accessories\/licenses\/hats01\/packs_hats01.json",
+      "sha256" : "f4912a4289a86636b993765f0c2bdf411440c1dc10833f5659ec12b15559e467"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.newsboy-cap"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.newsboy-cap" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+
+          ],
+          "parameters" : [
+            "visorLength",
+            0,
+            "headFit",
+            2,
+            "crownHeight",
+            0
+          ],
+          "pattern" : "garment-maker.newsboy-cap",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "8C04BEC8-E4A0-47C2-8568-04BC6715F7B3",
+    "name" : "Newsboy Cap",
+    "schemaVersion" : 58,
+    "updatedAt" : 818446099
+  },
+  "id" : "garment-maker.newsboy-cap",
+  "label" : "Newsboy Cap",
+  "materialOverrides" : "None; picker defaults",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        1.6,
+        0.025
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "3084ba6777200ce2874730bab05537bfc2f8c927bf1e2817edcbc58f889e3277",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        0,
+        1.6,
+        0.025
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "5920f57172bf4ddb476b0f9dda705c21c8808f0a469bc3d7875beb59607a1a56",
+      "yaw" : 0.7853981
+    }
+  ]
+}

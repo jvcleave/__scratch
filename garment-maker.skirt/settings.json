@@ -1,0 +1,160 @@
+{
+  "app" : {
+    "byteCount" : 87579184,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+  },
+  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "family" : "Bottoms",
+  "files" : [
+
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.skirt"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      },
+      "skirt" : {
+        "color" : [
+          0.29,
+          0.12,
+          0.34
+        ],
+        "flare" : 0,
+        "lengthCM" : 52,
+        "shape" : "straight",
+        "templateVersion" : 1,
+        "waistHeightAdjustmentCM" : 0,
+        "waistbandDepthCM" : 3
+      }
+    },
+    "id" : "F6884D8E-48CA-4413-9F21-1013B309D312",
+    "name" : "Skirt",
+    "schemaVersion" : 58,
+    "updatedAt" : 818445748
+  },
+  "id" : "garment-maker.skirt",
+  "label" : "Skirt",
+  "materialOverrides" : "None; picker defaults",
+  "shader" : {
+    "byteCount" : 29240,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        0.73,
+        0
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "f7dc6f3104ed245fce30416a5909bc10faf3160d1441c3ea28557bfa4999b674",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        0,
+        0.73,
+        0
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "75a94003252cef7ed8d1a6ea0e4e5b270136850a7fc36d5928191476e281f2af",
+      "yaw" : 0.7853981
+    }
+  ]
+}
