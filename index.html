@@ -10,7 +10,9 @@ p{color:#bfc9d5} a{color:#b4d9ff} body>header{margin-bottom:2rem}
 nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
 nav a{background:#29323e;border-radius:2rem;padding:.35rem .8rem;text-decoration:none}
 nav span{color:#bfc9d5;font-size:.85rem} section{margin:3rem 0}
-.family-heading p{margin:.2rem 0 1rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem}
+.family-heading p{margin:.2rem 0 1rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);max-width:48rem;gap:1rem}
+@media (min-width:70rem){.grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}}
 article{background:#252c35;border-radius:.5rem;padding:1rem;min-width:0}article h2{font-size:1.05rem;margin:0 0 .6rem}
 article p{margin:.6rem 0 0}.views,.variants{display:flex;gap:.25rem}.views a,.variant{width:50%;min-width:0}.variant h3{margin:.6rem 0 .2rem;font-size:.9rem}article>h3{margin:1rem 0 .3rem}img{display:block;width:100%;height:auto}
 </style></head><body><header><h1>Garment Maker wardrobe audit</h1>
