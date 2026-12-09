@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Shoes",
@@ -99,9 +99,9 @@
 
           ],
           "parameters" : [
-            "soleDepth",
-            0,
             "toeWidth",
+            0,
+            "soleDepth",
             0,
             "shaftHeight",
             0
@@ -112,19 +112,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -132,18 +132,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "E3C4F657-7A6C-45B8-AB64-FDB80855F519",
+    "id" : "41822736-D927-439E-B5D4-1B772F2FE3CF",
     "name" : "Ankle Boots",
     "schemaVersion" : 58,
-    "updatedAt" : 818446015
+    "updatedAt" : 818530731
   },
   "id" : "garment-maker.boots",
   "label" : "Ankle Boots",
@@ -151,22 +151,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -181,22 +181,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "3b78941b01532e56e7ebe0736da653193fa58902ec46f73f1a4c91d813659d6b",
+      "sha256" : "a8e03a030e1fe80f5f2ce1d5d608e6e9c3a97316a9df8e78b39e31f774b03b2a",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -211,8 +211,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "a9a4b017fc715e4a1f390255efb16b44cde020e60e91c4028fb02b01783f0a9f",
-      "yaw" : 0.7853981
+      "sha256" : "7737c493c6229984f2a86c81b69774f0b50ed15cb5f6d076d449a8ec375f1139",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

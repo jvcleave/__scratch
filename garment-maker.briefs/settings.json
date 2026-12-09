@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Underwear",
@@ -91,22 +91,22 @@
       "patternGarments" : {
         "garment-maker.briefs" : {
           "color" : [
-            0.23,
-            0.3,
+            0.23000000000000001,
+            0.29999999999999999,
             0.44
           ],
           "components" : [
 
           ],
           "parameters" : [
+            "waistbandDepth",
+            3,
             "legCut",
-            0,
-            "waistHeight",
             0,
             "looseness",
             10,
-            "waistbandDepth",
-            3
+            "waistHeight",
+            0
           ],
           "pattern" : "garment-maker.briefs",
           "templateVersion" : 1
@@ -114,19 +114,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -134,18 +134,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "B96CEEF9-CC24-4F28-B37B-FE7B670834E8",
+    "id" : "00DD260C-A8CF-4C2F-BC92-C7ADB336A28B",
     "name" : "Briefs",
     "schemaVersion" : 58,
-    "updatedAt" : 818445813
+    "updatedAt" : 818530643
   },
   "id" : "garment-maker.briefs",
   "label" : "Briefs",
@@ -153,22 +153,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
         0,
-        0.8478273,
-        0.056476735
+        0.72049593999999995,
+        0.057651966999999998
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.36553585999999999,
+        0.73107169999999999,
+        0.36553585999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -183,22 +183,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "3236343b3c82eb2ce50fcb872bf0a949b0a167622fa7550c3a73af7850091e70",
+      "sha256" : "47eb8f59245b0f794c9455a6365432993484438f5348b9cf15a43ab7f067942b",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        0.8478273,
-        0.056476735
+        0.72049593999999995,
+        0.057651966999999998
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.36553585999999999,
+        0.73107169999999999,
+        0.36553585999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -213,8 +213,38 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "d3bfef7f50b6b1b7a3c37902a9289d5c535e86618bdb8747edba37fa99b505eb",
-      "yaw" : 0.7853981
+      "sha256" : "daf926ff155b349980500b64c07a1ab80c6f27d297c6132ecdc209327624b6f4",
+      "yaw" : 0.78539809999999999
+    },
+    {
+      "center" : [
+        -1.8402934e-06,
+        0.88740289999999999,
+        0.021720185999999999
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.10551379600000001,
+        0.21102758999999999,
+        0.10551379600000001
+      ],
+      "pitch" : 0.040000000000000001,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "4f88deca4cd6e9b0c2df395e3d7e13f81ba7c4f85b396537bc893d7b45bf6314",
+      "yaw" : 2.3561945
     }
   ]
 }

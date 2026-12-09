@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Gloves",
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "CF591414-C724-4980-9742-199EFCBF4483",
+    "id" : "8ECE64E3-FE08-4EA0-B35A-5823ABA16ED3",
     "name" : "Gauntlets",
     "schemaVersion" : 58,
-    "updatedAt" : 818446069
+    "updatedAt" : 818530791
   },
   "id" : "garment-maker.gauntlets",
   "label" : "Gauntlets",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0.46,
-        1.07,
-        0
+        0,
+        1.0385308,
+        0.057252049999999999
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.25,
-        0.25,
-        0.25
+        0.29031485000000001,
+        0.58062970000000003,
+        0.29031485000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "441893b6fa81a35fde2044c81ad6ee49275822da1abc7c6a9bc56179ffa4b949",
+      "sha256" : "f79e728241e5b05708303ffb487755b6d7dfd1342c28159479cd694d7520299b",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0.46,
-        1.07,
-        0
+        0,
+        1.0385308,
+        0.057252049999999999
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.25,
-        0.25,
-        0.25
+        0.29031485000000001,
+        0.58062970000000003,
+        0.29031485000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "fdea26b909e4f26bd226710bdf8540630f7b7c69b6773511f0727f6633817ce4",
-      "yaw" : 0.7853981
+      "sha256" : "c7cb9eb04ca8899557fe9edb14d9189578d2ee905942289ca6e8725aabb7f2ce",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Bottoms",
@@ -91,7 +91,7 @@
       "patternGarments" : {
         "garment-maker.pajama-bottoms" : {
           "color" : [
-            0.23,
+            0.23000000000000001,
             0.38,
             0.5
           ],
@@ -100,10 +100,10 @@
             "trousers.wide"
           ],
           "parameters" : [
-            "legWidth",
-            35,
             "length",
-            84
+            84,
+            "legWidth",
+            35
           ],
           "pattern" : "garment-maker.pajama-bottoms",
           "templateVersion" : 1
@@ -111,19 +111,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -131,18 +131,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "BB417798-7305-4143-833E-3D78E9876A1E",
+    "id" : "29C33415-C70D-4C94-B1F7-7ACF01C8DDF2",
     "name" : "Pajama Bottoms",
     "schemaVersion" : 78,
-    "updatedAt" : 818445900
+    "updatedAt" : 818530548
   },
   "id" : "garment-maker.pajama-bottoms",
   "label" : "Pajama Bottoms",
@@ -150,22 +150,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.73,
-        0
+        2.9802322000000001e-08,
+        0.58744216000000005,
+        0.057076186000000001
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.74,
-        0.74,
-        0.74
+        0.23686518000000001,
+        0.47373036000000002,
+        0.23686518000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -180,22 +180,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "5968512ac33aaf9ba213077da120eb42a5918becc2313fb644458d1fbef09355",
+      "sha256" : "f078a8182ed6cad88f5c4100c4eacd53444887ec7343abea6acecac01f5df105",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.73,
-        0
+        2.9802322000000001e-08,
+        0.58744216000000005,
+        0.057076186000000001
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.74,
-        0.74,
-        0.74
+        0.23686518000000001,
+        0.47373036000000002,
+        0.23686518000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -210,8 +210,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "282c5950c187aac45ce8c3456d177340b858a05180f23a6a885af2ab0c55b842",
-      "yaw" : 0.7853981
+      "sha256" : "6839740277bdd4ac1b2634db2b893a30f00483659f47e6659cf34e5ad58b0665",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

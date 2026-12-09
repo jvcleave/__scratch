@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Shoes",
@@ -99,35 +99,35 @@
 
           ],
           "parameters" : [
-            "soleDepth",
-            0,
             "toeWidth",
+            0,
+            "soleDepth",
             0
           ],
           "pattern" : "garment-maker.sneakers",
           "soleColor" : [
-            0.72,
-            0.72,
-            0.68
+            0.71999999999999997,
+            0.71999999999999997,
+            0.68000000000000005
           ],
           "templateVersion" : 1
         }
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -135,18 +135,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "C36E63E0-DBCE-4FDC-98B9-735AD4CF1980",
+    "id" : "242E0361-0151-4F56-81DA-EEDC4CABAB4B",
     "name" : "Sneakers",
     "schemaVersion" : 58,
-    "updatedAt" : 818445990
+    "updatedAt" : 818530717
   },
   "id" : "garment-maker.sneakers",
   "label" : "Sneakers",
@@ -154,22 +154,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -184,22 +184,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "a88d0d2c5b727715332c5f7bfd837bee919518f8cccfaed4c37e68f5fa9879c5",
+      "sha256" : "04183a90e6f2859f9ecd8185226a2ecf4586a99879edbe149bb9e56b618026a4",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -214,8 +214,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "9cad4f47b712a1e84290e6ea4e8eae2f351895c754b9c162c13b44a3168f77b3",
-      "yaw" : 0.7853981
+      "sha256" : "fc26a95447d52cf6a1d39ca01cd3a2004bb702c992a962b2d7b818e7fd776742",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

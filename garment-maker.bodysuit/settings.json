@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Outfits",
@@ -91,9 +91,9 @@
       "patternGarments" : {
         "garment-maker.bodysuit" : {
           "color" : [
-            0.35,
+            0.34999999999999998,
             0.12,
-            0.28
+            0.28000000000000003
           ],
           "components" : [
 
@@ -108,19 +108,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -128,18 +128,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "6336F372-2AF8-48F1-B39F-87B504B234A9",
+    "id" : "4E1254E1-BD30-48F0-AAE1-E4E31D6A639A",
     "name" : "Bodysuit",
     "schemaVersion" : 58,
-    "updatedAt" : 818445802
+    "updatedAt" : 818530586
   },
   "id" : "garment-maker.bodysuit",
   "label" : "Bodysuit",
@@ -147,22 +147,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.8478273,
-        0.056476735
+        2.9802322000000001e-08,
+        0.78908739999999999,
+        0.058940947
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.33768779999999998,
+        0.67537559999999996,
+        0.33768779999999998
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -177,22 +177,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "59d8ea88881faac782cdea07b808461b6bdf1ce27cdf3a3788ab93bee493852f",
+      "sha256" : "625ce29c0534c5150f1db88f5ecb859b566990763c410155fcdfc3bf9f4ecbb6",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.8478273,
-        0.056476735
+        2.9802322000000001e-08,
+        0.78908739999999999,
+        0.058940947
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.33768779999999998,
+        0.67537559999999996,
+        0.33768779999999998
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -207,8 +207,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "6741ae995d51540891cb4bd9a28c5f6e04b1ec07f00abea464bfc01f5d51ac50",
-      "yaw" : 0.7853981
+      "sha256" : "04d8981bffb8c96fe68007f818ecad6ab5542fbc76de012b72331cb06002ac3f",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

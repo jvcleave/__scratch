@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Gloves",
@@ -99,10 +99,10 @@
 
           ],
           "parameters" : [
-            "looseness",
-            1,
             "cuffDepth",
-            0.5
+            0.5,
+            "looseness",
+            1
           ],
           "pattern" : "garment-maker.gloves",
           "templateVersion" : 1
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "D86B25DA-9808-4BBF-A0E0-67BC6695A365",
+    "id" : "23DECCD4-CE3A-42FF-B9FF-E6901A3B196B",
     "name" : "Full-Finger Gloves",
     "schemaVersion" : 58,
-    "updatedAt" : 818446043
+    "updatedAt" : 818530775
   },
   "id" : "garment-maker.gloves",
   "label" : "Full-Finger Gloves",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0.46,
-        1.07,
-        0
+        0,
+        1.0385308,
+        0.057252049999999999
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.25,
-        0.25,
-        0.25
+        0.29031485000000001,
+        0.58062970000000003,
+        0.29031485000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "7662542756e77dca241ead15712a154ece5e4b0aded1a919b15f5f558c94c070",
+      "sha256" : "037152c6151ed59b75d4b2067117fc87123e395a55629563cc9b2982a2296651",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0.46,
-        1.07,
-        0
+        0,
+        1.0385308,
+        0.057252049999999999
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.25,
-        0.25,
-        0.25
+        0.29031485000000001,
+        0.58062970000000003,
+        0.29031485000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "55eee4b738ca24e285d95138973176431e4ed060d3c51dd894a60073fc94191b",
-      "yaw" : 0.7853981
+      "sha256" : "ef44b6eab64ac966f870fef5aadf2fe8e6ad3a972c0cb8c096b5b264bc8a1666",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

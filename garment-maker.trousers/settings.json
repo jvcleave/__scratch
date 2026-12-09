@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Bottoms",
@@ -41,19 +41,19 @@
       ],
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -61,18 +61,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       },
       "trousers" : {
         "color" : [
           0.13,
           0.25,
-          0.36
+          0.35999999999999999
         ],
         "hasCargoPocket" : false,
         "hasFrontPockets" : false,
@@ -82,10 +82,10 @@
         "templateVersion" : 1
       }
     },
-    "id" : "B38EA5B8-FA12-4BE9-8C1B-A0D445EB6F64",
+    "id" : "259E7E85-9271-495D-8033-48B1EB5103F9",
     "name" : "Trousers",
     "schemaVersion" : 58,
-    "updatedAt" : 818445754
+    "updatedAt" : 818530545
   },
   "id" : "garment-maker.trousers",
   "label" : "Trousers",
@@ -93,22 +93,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.73,
-        0
+        2.9802322000000001e-08,
+        0.58744216000000005,
+        0.057076186000000001
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.74,
-        0.74,
-        0.74
+        0.23686518000000001,
+        0.47373036000000002,
+        0.23686518000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -123,22 +123,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "850ad3130ba238c572ad07f9dfd99f7f04fce452931aee71224f8a68a45cf04d",
+      "sha256" : "0dc941bafdf04985230a40434fef5eb323129772bf0bfdb1d75f35ae786994bd",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.73,
-        0
+        2.9802322000000001e-08,
+        0.58744216000000005,
+        0.057076186000000001
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.74,
-        0.74,
-        0.74
+        0.23686518000000001,
+        0.47373036000000002,
+        0.23686518000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -153,8 +153,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "1d0c06f5802d8c421a0816132f53b77f21131206f079c6885d23d4240772c9fb",
-      "yaw" : 0.7853981
+      "sha256" : "02ac0f0131e27ed1017589d3c260af4e4bdebbdeb071444f54aed70d9da5a9fa",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

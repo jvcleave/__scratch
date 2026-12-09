@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Headwear",
@@ -91,9 +91,9 @@
       "patternGarments" : {
         "garment-maker.bicycle-helmet" : {
           "bandColor" : [
-            0.035,
-            0.035,
-            0.035
+            0.035000000000000003,
+            0.035000000000000003,
+            0.035000000000000003
           ],
           "color" : [
             0.19,
@@ -111,26 +111,26 @@
           "templateVersion" : 1,
           "visorTint" : [
             0.13,
-            0.035,
-            0.025
+            0.035000000000000003,
+            0.025000000000000001
           ]
         }
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -138,18 +138,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "A326F085-CD52-4861-8E7F-18F2B70441AF",
+    "id" : "EBA54B28-3623-4FF6-A1B6-4A3157BAEB46",
     "name" : "Bicycle Helmet",
     "schemaVersion" : 58,
-    "updatedAt" : 818446081
+    "updatedAt" : 818530810
   },
   "id" : "garment-maker.bicycle-helmet",
   "label" : "Bicycle Helmet",
@@ -157,22 +157,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -187,22 +187,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "cdf3698cd7ebfe3e728638ce4bddc01cfda8a70bdd5a0075f569edaaf046c131",
+      "sha256" : "62b7496aa094d8308b22fd1e09b6a8fb591b547826feb5d1763459dd36792220",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -217,8 +217,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "78b69f2814a11120945781cfc7d0c7827b93f51220df9d3678e833d69cf7b760",
-      "yaw" : 0.7853981
+      "sha256" : "fc3dc1f0708a9c0c86ab3b7ec644cb71fc09b9f4c4c73f7d1661167e3c3c6ad4",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

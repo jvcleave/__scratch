@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Shoes",
@@ -100,7 +100,7 @@
           ],
           "parameters" : [
             "heelRise",
-            4.8
+            4.7999999999999998
           ],
           "pattern" : "garment-maker.platform-boots",
           "templateVersion" : 1
@@ -108,19 +108,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -128,18 +128,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "C4E4B9DF-41C6-4FCB-B6DE-637FD530F93B",
+    "id" : "F3DDBB64-7F99-465D-8382-75532E67FF7C",
     "name" : "Platform Boots",
     "schemaVersion" : 58,
-    "updatedAt" : 818445965
+    "updatedAt" : 818530703
   },
   "id" : "garment-maker.platform-boots",
   "label" : "Platform Boots",
@@ -147,22 +147,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -177,22 +177,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "ae1dc94a1edef44f50240f2b3de66fa315042cb846b37a9a4e2442286d63506f",
+      "sha256" : "c2f842bd6e3b036c93161a75f9a2b55ca7729c3c071ba6853517c6f9c589dfb2",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -207,8 +207,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "ba27719b62a30d41c592193f786eecb05e8a334c5f82b12d75dcce1e76ea6dc0",
-      "yaw" : 0.7853981
+      "sha256" : "17ca502083a2581c79743716f6a749e0f5a9c6890f21052c198be89cf84e3c65",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

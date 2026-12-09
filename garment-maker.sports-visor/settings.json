@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Headwear",
@@ -99,10 +99,10 @@
 
           ],
           "parameters" : [
-            "headFit",
-            2,
             "visorLength",
-            0
+            0,
+            "headFit",
+            2
           ],
           "pattern" : "garment-maker.sports-visor",
           "templateVersion" : 1
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "383A7B59-B71D-47BB-8C09-515118D89BD0",
+    "id" : "C2BCF888-29C9-4661-A1EB-EB81B9904D9F",
     "name" : "Sports Visor",
     "schemaVersion" : 58,
-    "updatedAt" : 818446107
+    "updatedAt" : 818530820
   },
   "id" : "garment-maker.sports-visor",
   "label" : "Sports Visor",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "7d686d97529e6ce6eedc4e5aad4733a57feab5b93e87b6dedb2efdc0751cfd8e",
+      "sha256" : "905db956e5a6484686f76ad5536eb4563f96363f6b84b9384cd4d52369a5e5f5",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,38 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "e58d3874c68c69b7d719fac10ecd7382a02397cc91d8b3cdd486a48c7157a774",
-      "yaw" : 0.7853981
+      "sha256" : "c34bba8d2361f0eaabdf008ab435b5f2d2dec783e43cabc11fa04c934a0c5798",
+      "yaw" : 0.78539809999999999
+    },
+    {
+      "center" : [
+        0,
+        1.6219254000000001,
+        0.07670681
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.077927490000000002,
+        0.15585499,
+        0.077927490000000002
+      ],
+      "pitch" : 0.040000000000000001,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "45acce8c40ff95fba40fbd95536fc758f50af2993eb478cea3bcb649545daa8f",
+      "yaw" : 2.3561945
     }
   ]
 }

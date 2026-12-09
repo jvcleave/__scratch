@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Underwear",
@@ -91,15 +91,15 @@
       "patternGarments" : {
         "garment-maker.camisole" : {
           "color" : [
-            0.54,
-            0.4,
-            0.35
+            0.54000000000000004,
+            0.40000000000000002,
+            0.34999999999999998
           ],
           "components" : [
-            "hem",
-            "t-shirt.straight",
             "neckline",
-            "t-shirt.scoop"
+            "t-shirt.scoop",
+            "hem",
+            "t-shirt.straight"
           ],
           "parameters" : [
 
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "486D8F8A-421F-49A7-AF10-D023389A5665",
+    "id" : "BD8EEA08-0BBB-4A60-BC76-CB174D58F72A",
     "name" : "Camisole",
     "schemaVersion" : 58,
-    "updatedAt" : 818445831
+    "updatedAt" : 818530651
   },
   "id" : "garment-maker.camisole",
   "label" : "Camisole",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
         0,
-        0.8478273,
-        0.056476735
+        0.72049593999999995,
+        0.057651966999999998
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.36553585999999999,
+        0.73107169999999999,
+        0.36553585999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "b2ac28e5566a3013f8e78e2e5f91bfeb0ab8603e5f13325ecd9de5c8622d425e",
+      "sha256" : "ee0eaaddd0af154cb3616ee5063f8d210069f72de1c08c90ef18298f69ccbda7",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        0.8478273,
-        0.056476735
+        0.72049593999999995,
+        0.057651966999999998
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.36553585999999999,
+        0.73107169999999999,
+        0.36553585999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,38 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "1bfbdef3b7c945a9390dfd7583adb426ed68ac56e66318f6a17d0dc80441b366",
-      "yaw" : 0.7853981
+      "sha256" : "19b8cde563febabe68987e4816d84c94d3432a953e86bb9335f9ee32b75816a7",
+      "yaw" : 0.78539809999999999
+    },
+    {
+      "center" : [
+        -1.6465783000000001e-06,
+        1.1869525999999999,
+        0.040395359999999998
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.13230753000000001,
+        0.26461506000000001,
+        0.13230753000000001
+      ],
+      "pitch" : 0.040000000000000001,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "55135783cc4ebb8bcf70b9d4f4ca0c5e7623bb28f62e390b4d85470b6a2a2df4",
+      "yaw" : 2.3561945
     }
   ]
 }

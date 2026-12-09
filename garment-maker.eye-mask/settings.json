@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Masks",
@@ -99,12 +99,12 @@
 
           ],
           "parameters" : [
-            "eyeWidth",
-            0,
             "eyeHeight",
             0,
             "bridgeEase",
-            2
+            2,
+            "eyeWidth",
+            0
           ],
           "pattern" : "garment-maker.eye-mask",
           "templateVersion" : 1
@@ -112,19 +112,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -132,18 +132,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "D0709B77-4AE0-4581-B6DB-C0B56F51EA17",
+    "id" : "A5FE342F-9D6A-4A6C-A8AD-18ECD0AED2AE",
     "name" : "Eye Mask",
     "schemaVersion" : 58,
-    "updatedAt" : 818446174
+    "updatedAt" : 818530872
   },
   "id" : "garment-maker.eye-mask",
   "label" : "Eye Mask",
@@ -151,22 +151,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        1.62,
-        0.025
+        1.4901161000000001e-08,
+        1.5774189999999999,
+        0.060538880000000003
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.19,
-        0.19,
-        0.19
+        0.073749885000000001,
+        0.14749977,
+        0.073749885000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -181,22 +181,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "5387da5e2aedb90acb3c6725370f52730293094741241357c8f9dc1102449819",
+      "sha256" : "fefcd5c623f383d3bcd37866a9f853a0ed7110561496e2494ad43450ee97f23d",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        1.62,
-        0.025
+        1.4901161000000001e-08,
+        1.5774189999999999,
+        0.060538880000000003
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.19,
-        0.19,
-        0.19
+        0.073749885000000001,
+        0.14749977,
+        0.073749885000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -211,8 +211,38 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "313969fee7061d16c6bd42560132880e4cf8ba90d9f0dcd9dd64e17942a6bdc9",
-      "yaw" : 0.7853981
+      "sha256" : "529b000868d827696f5b48c1c029c0a7126172558ef1b262106570f9babc141a",
+      "yaw" : 0.78539809999999999
+    },
+    {
+      "center" : [
+        0,
+        1.5839258000000001,
+        0.13445148000000001
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.037344611999999999,
+        0.074689223999999999,
+        0.037344611999999999
+      ],
+      "pitch" : 0.040000000000000001,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "943034779984f950f5069f47d441f5ef85ea716f4c077e27b2a1ee3d1edbc46d",
+      "yaw" : 2.3561945
     }
   ]
 }

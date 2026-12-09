@@ -16,7 +16,8 @@
     "label" : "T-Shirt",
     "shots" : [
       "garment-maker.t-shirt\/front.png",
-      "garment-maker.t-shirt\/rear.png"
+      "garment-maker.t-shirt\/rear.png",
+      "garment-maker.t-shirt\/detail.png"
     ],
     "sidecar" : "garment-maker.t-shirt\/settings.json",
     "status" : "captured"
@@ -115,7 +116,8 @@
     "label" : "Briefs",
     "shots" : [
       "garment-maker.briefs\/front.png",
-      "garment-maker.briefs\/rear.png"
+      "garment-maker.briefs\/rear.png",
+      "garment-maker.briefs\/detail.png"
     ],
     "sidecar" : "garment-maker.briefs\/settings.json",
     "status" : "captured"
@@ -126,7 +128,8 @@
     "label" : "Bralette",
     "shots" : [
       "garment-maker.bralette\/front.png",
-      "garment-maker.bralette\/rear.png"
+      "garment-maker.bralette\/rear.png",
+      "garment-maker.bralette\/detail.png"
     ],
     "sidecar" : "garment-maker.bralette\/settings.json",
     "status" : "captured"
@@ -137,7 +140,8 @@
     "label" : "Camisole",
     "shots" : [
       "garment-maker.camisole\/front.png",
-      "garment-maker.camisole\/rear.png"
+      "garment-maker.camisole\/rear.png",
+      "garment-maker.camisole\/detail.png"
     ],
     "sidecar" : "garment-maker.camisole\/settings.json",
     "status" : "captured"
@@ -148,7 +152,8 @@
     "label" : "Full Slip",
     "shots" : [
       "garment-maker.full-slip\/front.png",
-      "garment-maker.full-slip\/rear.png"
+      "garment-maker.full-slip\/rear.png",
+      "garment-maker.full-slip\/detail.png"
     ],
     "sidecar" : "garment-maker.full-slip\/settings.json",
     "status" : "captured"
@@ -170,7 +175,8 @@
     "label" : "Babydoll",
     "shots" : [
       "garment-maker.babydoll\/front.png",
-      "garment-maker.babydoll\/rear.png"
+      "garment-maker.babydoll\/rear.png",
+      "garment-maker.babydoll\/detail.png"
     ],
     "sidecar" : "garment-maker.babydoll\/settings.json",
     "status" : "captured"
@@ -181,7 +187,8 @@
     "label" : "Half Slip",
     "shots" : [
       "garment-maker.half-slip\/front.png",
-      "garment-maker.half-slip\/rear.png"
+      "garment-maker.half-slip\/rear.png",
+      "garment-maker.half-slip\/detail.png"
     ],
     "sidecar" : "garment-maker.half-slip\/settings.json",
     "status" : "captured"
@@ -236,7 +243,8 @@
     "label" : "Footed Stockings",
     "shots" : [
       "garment-maker.stockings\/front.png",
-      "garment-maker.stockings\/rear.png"
+      "garment-maker.stockings\/rear.png",
+      "garment-maker.stockings\/detail.png"
     ],
     "sidecar" : "garment-maker.stockings\/settings.json",
     "status" : "captured"
@@ -258,7 +266,8 @@
     "label" : "Stiletto Booties",
     "shots" : [
       "garment-maker.stiletto-boots\/front.png",
-      "garment-maker.stiletto-boots\/rear.png"
+      "garment-maker.stiletto-boots\/rear.png",
+      "garment-maker.stiletto-boots\/detail.png"
     ],
     "sidecar" : "garment-maker.stiletto-boots\/settings.json",
     "status" : "captured"
@@ -390,7 +399,8 @@
     "label" : "Newsboy Cap",
     "shots" : [
       "garment-maker.newsboy-cap\/front.png",
-      "garment-maker.newsboy-cap\/rear.png"
+      "garment-maker.newsboy-cap\/rear.png",
+      "garment-maker.newsboy-cap\/detail.png"
     ],
     "sidecar" : "garment-maker.newsboy-cap\/settings.json",
     "status" : "captured"
@@ -401,7 +411,8 @@
     "label" : "Sports Visor",
     "shots" : [
       "garment-maker.sports-visor\/front.png",
-      "garment-maker.sports-visor\/rear.png"
+      "garment-maker.sports-visor\/rear.png",
+      "garment-maker.sports-visor\/detail.png"
     ],
     "sidecar" : "garment-maker.sports-visor\/settings.json",
     "status" : "captured"
@@ -445,7 +456,8 @@
     "label" : "Beanie",
     "shots" : [
       "garment-maker.beanie\/front.png",
-      "garment-maker.beanie\/rear.png"
+      "garment-maker.beanie\/rear.png",
+      "garment-maker.beanie\/detail.png"
     ],
     "sidecar" : "garment-maker.beanie\/settings.json",
     "status" : "captured"
@@ -456,7 +468,8 @@
     "label" : "Baseball Cap",
     "shots" : [
       "garment-maker.baseball-cap\/front.png",
-      "garment-maker.baseball-cap\/rear.png"
+      "garment-maker.baseball-cap\/rear.png",
+      "garment-maker.baseball-cap\/detail.png"
     ],
     "sidecar" : "garment-maker.baseball-cap\/settings.json",
     "status" : "captured"
@@ -489,7 +502,8 @@
     "label" : "Eye Mask",
     "shots" : [
       "garment-maker.eye-mask\/front.png",
-      "garment-maker.eye-mask\/rear.png"
+      "garment-maker.eye-mask\/rear.png",
+      "garment-maker.eye-mask\/detail.png"
     ],
     "sidecar" : "garment-maker.eye-mask\/settings.json",
     "status" : "captured"

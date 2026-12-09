@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Tops",
@@ -90,19 +90,19 @@
       ],
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -110,19 +110,19 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       },
       "sweatshirt" : {
         "bodyLengthAdjustmentCM" : 0,
         "color" : [
           0.12,
-          0.28,
-          0.64
+          0.28000000000000003,
+          0.64000000000000001
         ],
         "cuffDepthCM" : 2,
         "hasKangarooPocket" : false,
@@ -132,10 +132,10 @@
         "templateVersion" : 1
       }
     },
-    "id" : "51651EF9-2E7D-4B37-B77D-C53E2D465ED0",
+    "id" : "2DC3AB28-F6DE-402D-83E8-C3EDAA574676",
     "name" : "Sweatshirt",
     "schemaVersion" : 58,
-    "updatedAt" : 818445707
+    "updatedAt" : 818530493
   },
   "id" : "garment-maker.sweatshirt",
   "label" : "Sweatshirt",
@@ -143,22 +143,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        1.16,
-        0
+        9.2983245999999993e-05,
+        1.1562848999999999,
+        0.036385625999999997
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.65,
-        0.65,
-        0.65
+        0.29123142000000002,
+        0.58246284999999998,
+        0.29123142000000002
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -173,22 +173,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "bd111d793e1a1e74a36bbb8ddad024a3a5110dcbbdb43504bdc2531308d8a7a3",
+      "sha256" : "42df6af3ff8d20838d96a43ca8c2cb14c36c521a467cdda0a72cc4c4b9c323f8",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        1.16,
-        0
+        9.2983245999999993e-05,
+        1.1562848999999999,
+        0.036385625999999997
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.65,
-        0.65,
-        0.65
+        0.29123142000000002,
+        0.58246284999999998,
+        0.29123142000000002
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -203,8 +203,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "6ad4b59d5416cdc2190d0e0f189e259f2d24b6758c6d3fce66b1c5ce8f1ffc41",
-      "yaw" : 0.7853981
+      "sha256" : "8078321bea90f342f2a0a4ed209b6e85e83184bbd5bb8e48fdedee05f809e675",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

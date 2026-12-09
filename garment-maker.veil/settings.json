@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Headwear",
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "0C5FA10D-EEEF-43C2-B17B-737F8114A7F8",
+    "id" : "0A34BA0C-486B-453A-9B3D-96361A4ECAF7",
     "name" : "Veil",
     "schemaVersion" : 58,
-    "updatedAt" : 818446135
+    "updatedAt" : 818530832
   },
   "id" : "garment-maker.veil",
   "label" : "Veil",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "73844c0b1c8b55c37248f6f57372fe7afbc70260711eecb22ee5d97c9e0afa70",
+      "sha256" : "a381d1c38d7c0fdb74594dbae8d0bc8e516ff7edebf9617520d46e8552e79721",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "d060b772fb6c474114e76539e8fb7476e5e8faef9558124eeabe8bcd88c305e9",
-      "yaw" : 0.7853981
+      "sha256" : "d0fd405d57569f15ab0d6f4ea7b9f53be491180d3911236ee54e64d65760d0df",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

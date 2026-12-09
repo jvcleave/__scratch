@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Shoes",
@@ -100,7 +100,7 @@
           ],
           "parameters" : [
             "heelRise",
-            4.8
+            4.7999999999999998
           ],
           "pattern" : "garment-maker.stiletto-boots",
           "templateVersion" : 1
@@ -108,19 +108,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -128,18 +128,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "A02D761D-B843-4788-998C-1CC98711E566",
+    "id" : "72453B41-A799-4EBC-8D2B-62B3733909FD",
     "name" : "Stiletto Booties",
     "schemaVersion" : 58,
-    "updatedAt" : 818445951
+    "updatedAt" : 818530697
   },
   "id" : "garment-maker.stiletto-boots",
   "label" : "Stiletto Booties",
@@ -147,22 +147,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -177,22 +177,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "af859bf33213849c9a0a187ee25cda84bcf4e5c0ae02db3e098d483d8a2ee3a7",
+      "sha256" : "118e0cdf4dc038e3b9da7415214fd512f5a9c7801ca5a1adf48abc6405338a6a",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.26,
-        0.025
+        -1.4901161000000001e-08,
+        0.30195781999999999,
+        0.08875632
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.33,
-        0.33,
-        0.33
+        0.15097890999999999,
+        0.30195781999999999,
+        0.15097890999999999
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -207,8 +207,38 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "6228c21aedcf1b8950ee3dfb8a0f48152bbc8889c96761d6fb740074860b87de",
-      "yaw" : 0.7853981
+      "sha256" : "b1d2ab61040ec13cd5065cde857bd3893b9ed1a93526c488787692ba0452e9d4",
+      "yaw" : 0.78539809999999999
+    },
+    {
+      "center" : [
+        -4.6148895999999997e-05,
+        0.096838649999999998,
+        0.045204750000000002
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.086843185000000003,
+        0.17368637000000001,
+        0.086843185000000003
+      ],
+      "pitch" : 0.040000000000000001,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "a9b918f72d9a54d25bf9174a81712ae7fd6269fb6c93e36f9f0416df03a5277f",
+      "yaw" : 2.3561945
     }
   ]
 }

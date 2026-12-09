@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Masks",
@@ -101,10 +101,10 @@
           "parameters" : [
             "eyeHeight",
             0,
-            "bridgeEase",
-            2,
             "eyeWidth",
-            0
+            0,
+            "bridgeEase",
+            2
           ],
           "pattern" : "garment-maker.full-face-mask",
           "templateVersion" : 1
@@ -112,19 +112,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -132,18 +132,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "C77B934B-61DA-4754-8263-4AC96B8CD510",
+    "id" : "054C0905-0922-4B06-8AD7-AC1CBAF654B8",
     "name" : "Full-Face Mask",
     "schemaVersion" : 58,
-    "updatedAt" : 818446182
+    "updatedAt" : 818530876
   },
   "id" : "garment-maker.full-face-mask",
   "label" : "Full-Face Mask",
@@ -151,22 +151,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        1.62,
-        0.025
+        1.4901161000000001e-08,
+        1.5774189999999999,
+        0.060538880000000003
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.19,
-        0.19,
-        0.19
+        0.073749885000000001,
+        0.14749977,
+        0.073749885000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -181,22 +181,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "2965660e2306123f660a75b19553534dda04b8423d1d3b1ba7cc0dfd7c79317a",
+      "sha256" : "e58c4e1eba9628a9bf7fb9099273d92ed7c9cc52955773361b0c02fb2bab70e6",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        1.62,
-        0.025
+        1.4901161000000001e-08,
+        1.5774189999999999,
+        0.060538880000000003
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.19,
-        0.19,
-        0.19
+        0.073749885000000001,
+        0.14749977,
+        0.073749885000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -211,8 +211,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "f82841ad7163e0da320862d6eca193c8fb00fc06b8411f156e28035fdaeeb438",
-      "yaw" : 0.7853981
+      "sha256" : "c74a483e8f21908c33f7a8348bc2502ffa0633560823cd04d3eecfa3328aadc8",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

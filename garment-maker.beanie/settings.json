@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Headwear",
@@ -99,10 +99,10 @@
 
           ],
           "parameters" : [
-            "headFit",
-            2,
             "crownHeight",
-            0
+            0,
+            "headFit",
+            2
           ],
           "pattern" : "garment-maker.beanie",
           "templateVersion" : 1
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "7A749B01-B304-4CEC-8A0C-3A281BB75605",
+    "id" : "4FE921E6-A460-45B1-AA12-2F3C422B1315",
     "name" : "Beanie",
     "schemaVersion" : 58,
-    "updatedAt" : 818446143
+    "updatedAt" : 818530835
   },
   "id" : "garment-maker.beanie",
   "label" : "Beanie",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "ed1acbd0635d77a4f1f03fea26c29373e5c7a3a05ab230d342b453bfbeabfed4",
+      "sha256" : "d9aa266f9aa0f4e31ef35094f56e374a96829a126c5ede65bd5b0bb46acf680b",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        1.6,
-        0.025
+        1.4959011,
+        0.039595954000000003
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.27,
-        0.27,
-        0.27
+        0.13332546000000001,
+        0.26665092000000001,
+        0.13332546000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,38 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "8cd10b12b8621c60aae82509e607286217b7ba14f1d466934ca90f731fa7c688",
-      "yaw" : 0.7853981
+      "sha256" : "5742d5377c3f4873260aed05461936cde54d3cfc804a1e441bbc9ccf9d4a7a27",
+      "yaw" : 0.78539809999999999
+    },
+    {
+      "center" : [
+        -3.5610050000000003e-05,
+        1.6082215,
+        0.027505643999999999
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.075690679999999996,
+        0.15138135999999999,
+        0.075690679999999996
+      ],
+      "pitch" : 0.040000000000000001,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "73a9195bf0737871568b29111baccb45d61d45b2b0e105dd53cee6f82dab1fb5",
+      "yaw" : 2.3561945
     }
   ]
 }

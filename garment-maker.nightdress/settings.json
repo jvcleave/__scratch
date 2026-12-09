@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Outfits",
@@ -93,21 +93,21 @@
           "color" : [
             0.31,
             0.22,
-            0.39
+            0.39000000000000001
           ],
           "components" : [
-            "body",
-            "skirt.a-line",
             "neckline",
-            "t-shirt.straps"
+            "t-shirt.straps",
+            "body",
+            "skirt.a-line"
           ],
           "parameters" : [
-            "length",
-            52,
             "looseness",
             35,
             "flare",
-            20
+            20,
+            "length",
+            52
           ],
           "pattern" : "garment-maker.nightdress",
           "templateVersion" : 1
@@ -115,19 +115,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -135,18 +135,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "8C084BA5-DF3D-4973-9A98-BF5E85F7AFA7",
+    "id" : "D0272967-B217-4AC4-8F1D-0AF160D02FD5",
     "name" : "Nightdress\/Chemise",
     "schemaVersion" : 75,
-    "updatedAt" : 818445855
+    "updatedAt" : 818530592
   },
   "id" : "garment-maker.nightdress",
   "label" : "Nightdress\/Chemise",
@@ -154,22 +154,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        0.8478273,
-        0.056476735
+        2.9802322000000001e-08,
+        0.78908739999999999,
+        0.058940947
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.33768779999999998,
+        0.67537559999999996,
+        0.33768779999999998
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -184,22 +184,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "630f3e09acecaf76517b0a8f34c51775c5786996f43f33b8bc388a4dcb8c0d33",
+      "sha256" : "70c43208dc267e8fe55fb5849f90748ad59d64436b6949ff6761ec7f0403c547",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        0.8478273,
-        0.056476735
+        2.9802322000000001e-08,
+        0.78908739999999999,
+        0.058940947
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.80518717,
-        0.8521956,
-        0.14801365
+        0.33768779999999998,
+        0.67537559999999996,
+        0.33768779999999998
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -214,8 +214,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "e5dd41bf3c0a781d0ca158d7f7f17bb378dada1cc4f837a4ca2bb96364995629",
-      "yaw" : 0.7853981
+      "sha256" : "8c94bb24188e3fd8fca0e36a6b8d7c417cd062e7ca51fb0a18eebd9c7fd3f732",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Gloves",
@@ -99,10 +99,10 @@
 
           ],
           "parameters" : [
-            "looseness",
-            1,
             "cuffDepth",
-            0.5
+            0.5,
+            "looseness",
+            1
           ],
           "pattern" : "garment-maker.fingerless",
           "templateVersion" : 1
@@ -110,19 +110,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -130,18 +130,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "4197C071-8996-460E-8F8A-DA3817BE897A",
+    "id" : "1D0BDE09-5B39-4358-B389-74242BF4D6A8",
     "name" : "Fingerless Gloves",
     "schemaVersion" : 58,
-    "updatedAt" : 818446056
+    "updatedAt" : 818530782
   },
   "id" : "garment-maker.fingerless",
   "label" : "Fingerless Gloves",
@@ -149,22 +149,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0.46,
-        1.07,
-        0
+        0,
+        1.0385308,
+        0.057252049999999999
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.25,
-        0.25,
-        0.25
+        0.29031485000000001,
+        0.58062970000000003,
+        0.29031485000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -179,22 +179,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "1a2537ad2d05746c3bff8921b732a2faa3780dc120daa917b3c4fc2d1b1fcdf4",
+      "sha256" : "83e3fecee54bc0701e2257c3b9e74733caed12f03b092e374973f0289ea393e8",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0.46,
-        1.07,
-        0
+        0,
+        1.0385308,
+        0.057252049999999999
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.25,
-        0.25,
-        0.25
+        0.29031485000000001,
+        0.58062970000000003,
+        0.29031485000000001
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -209,8 +209,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "183c74f6f9842cb00d29538c27a71a3161f67b228eed29ab54d09af6f3745985",
-      "yaw" : 0.7853981
+      "sha256" : "0b4a67b317d05c4c64c848dcceab547731aacb84232f31bcbfbbe5966e9a378f",
+      "yaw" : 0.78539809999999999
     }
   ]
 }

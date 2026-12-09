@@ -1,8 +1,8 @@
 {
   "app" : {
-    "byteCount" : 87579184,
+    "byteCount" : 93097040,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "31925ff8cd7d4592a3744a5bf7db0a5579f2fffe9b15d802493e1eeb35299063"
+    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
   },
   "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
   "family" : "Tops",
@@ -86,9 +86,9 @@
       ],
       "collaredShirt" : {
         "color" : [
-          0.26,
-          0.43,
-          0.61
+          0.26000000000000001,
+          0.42999999999999999,
+          0.60999999999999999
         ],
         "hasChestPocket" : false,
         "templateVersion" : 1
@@ -99,19 +99,19 @@
       ],
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33,
-          "asian" : 0.33,
-          "caucasian" : 0.33
+          "african" : 0.33000000000000002,
+          "asian" : 0.33000000000000002,
+          "caucasian" : 0.33000000000000002
         },
         "macros" : {
-          "age" : 0.56,
+          "age" : 0.56000000000000005,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.4,
-          "proportions" : 0.65,
-          "weight" : 0.34
+          "muscle" : 0.40000000000000002,
+          "proportions" : 0.65000000000000002,
+          "weight" : 0.34000000000000002
         },
         "modifiers" : {
 
@@ -119,18 +119,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10676
+        "scale" : 0.10675999999999999
       },
       "skinColor" : {
-        "blue" : 0.55,
-        "green" : 0.55,
-        "red" : 0.55
+        "blue" : 0.55000000000000004,
+        "green" : 0.55000000000000004,
+        "red" : 0.55000000000000004
       }
     },
-    "id" : "12080FBD-D1C9-4D12-BD4F-0DAFAA832455",
+    "id" : "3D433DFF-3F1E-4A51-95A8-2927FD152EF0",
     "name" : "Collared Shirt",
     "schemaVersion" : 58,
-    "updatedAt" : 818445727
+    "updatedAt" : 818530504
   },
   "id" : "garment-maker.collared-shirt",
   "label" : "Collared Shirt",
@@ -138,22 +138,22 @@
   "shader" : {
     "byteCount" : 29240,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "6b8cf942ebb756cf9a572e02d58fffd314849264627ba6faa590ccd2207e51a4"
+    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
   },
   "shots" : [
     {
       "center" : [
-        0,
-        1.16,
-        0
+        9.2983245999999993e-05,
+        1.1562848999999999,
+        0.036385625999999997
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.65,
-        0.65,
-        0.65
+        0.29123142000000002,
+        0.58246284999999998,
+        0.29123142000000002
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -168,22 +168,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "51a67b2940d532e6f4b3e3398b9f26fd1ec346ab53a9b298743ed1a9d54cafbd",
+      "sha256" : "78c15973ea6198f08c79e9c4378db14a0451ba3612371f4bb46ee7903cde59fc",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        0,
-        1.16,
-        0
+        9.2983245999999993e-05,
+        1.1562848999999999,
+        0.036385625999999997
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.65,
-        0.65,
-        0.65
+        0.29123142000000002,
+        0.58246284999999998,
+        0.29123142000000002
       ],
-      "pitch" : 0.04,
+      "pitch" : 0.040000000000000001,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -198,8 +198,8 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "7b892c2579590c82ee53dfd15953d6c70922e7e04e513926f845d9ee27d3ab5a",
-      "yaw" : 0.7853981
+      "sha256" : "ae3989cd8f8435d6e5978e636baa63cfcea7579bbdad408f9f4f3117edb40f60",
+      "yaw" : 0.78539809999999999
     }
   ]
 }
