@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Shoes",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "96306005c0346eeb670fc2f66cf2b831f520a53668290f3abdc380ffadee610f"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 14692,
       "path" : "assets\/accessories\/licenses\/shoes01\/packs_shoes01.json",
       "sha256" : "f59c2d5151aee4b2e9a807eb0050bce080013dc79b7d21757bbda34931bac77b"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -99,9 +119,9 @@
 
           ],
           "parameters" : [
-            "toeWidth",
-            0,
             "soleDepth",
+            0,
+            "toeWidth",
             0,
             "shaftHeight",
             0
@@ -112,19 +132,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -132,41 +152,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "41822736-D927-439E-B5D4-1B772F2FE3CF",
+    "id" : "B5C845C7-3EAD-407C-B3D6-05F4379EC727",
     "name" : "Ankle Boots",
     "schemaVersion" : 58,
-    "updatedAt" : 818530731
+    "updatedAt" : 818769169
   },
-  "id" : "garment-maker.boots",
   "label" : "Ankle Boots",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        -1.4901161000000001e-08,
-        0.30195781999999999,
+        -1.4901161e-08,
+        0.30195782,
         0.08875632
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.15097890999999999,
-        0.30195781999999999,
-        0.15097890999999999
+        0.15097891,
+        0.30195782,
+        0.15097891
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -181,22 +199,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "a8e03a030e1fe80f5f2ce1d5d608e6e9c3a97316a9df8e78b39e31f774b03b2a",
+      "sha256" : "91bc0e939e50787bcb37c71b4f9ef77e77c56000eb1aa03820775ea8c5707be0",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        -1.4901161000000001e-08,
-        0.30195781999999999,
+        -1.4901161e-08,
+        0.30195782,
         0.08875632
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.15097890999999999,
-        0.30195781999999999,
-        0.15097890999999999
+        0.15097891,
+        0.30195782,
+        0.15097891
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -211,8 +229,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "7737c493c6229984f2a86c81b69774f0b50ed15cb5f6d076d449a8ec375f1139",
-      "yaw" : 0.78539809999999999
+      "sha256" : "99c35c40276a6eedaefecf1d0ee6222040dc86381db0fe64fd1cdce557ce7e22",
+      "yaw" : 0.7853981
     }
-  ]
+  ],
+  "templateID" : "garment-maker.boots",
+  "version" : 1
 }

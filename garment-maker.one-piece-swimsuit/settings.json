@@ -1,0 +1,266 @@
+{
+  "app" : {
+    "byteCount" : 91772224,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
+  },
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
+  "family" : "Outfits",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 884,
+      "path" : "assets\/accessories\/clothes\/punkduck_one_piece_bikini01\/onepiecebikini01.mhmat",
+      "sha256" : "d3eeb6e3a256474ab3deec4468c5dfeb282766f323bae662e55a2b53b231c46c"
+    },
+    {
+      "byteCount" : 122685,
+      "path" : "assets\/accessories\/clothes\/punkduck_one_piece_bikini01\/onepiecebikini01.obj",
+      "sha256" : "e4b9f0fd6d79b824e0972df18a57f316395585a05e3d38d50996c3cdbf222ce3"
+    },
+    {
+      "byteCount" : 865143,
+      "path" : "assets\/accessories\/clothes\/punkduck_one_piece_bikini01\/onepiecebikini01.png",
+      "sha256" : "8aff2f968f0ad6479e7cbb320dd1274f503559c0bb06cb69c6ef4ffc8419f368"
+    },
+    {
+      "byteCount" : 105952,
+      "path" : "assets\/accessories\/clothes\/punkduck_one_piece_bikini01\/punkduck_one_piece_bikini01.mhclo",
+      "sha256" : "402d1806a49c7504e2c64e9f4e56e61d6fbcec2e2fb1c367b669998c1d0fa7f9"
+    },
+    {
+      "byteCount" : 22769,
+      "path" : "assets\/accessories\/clothes\/punkduck_one_piece_bikini01\/punkduck_one_piece_bikini01.thumb",
+      "sha256" : "0f43684e1c8b7f20826c67cad44a6222de4f8c2aaa7d236ee44d09cf51bd0219"
+    },
+    {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
+      "byteCount" : 7759,
+      "path" : "assets\/accessories\/licenses\/underwear03\/packs_underwear03.json",
+      "sha256" : "3a9b6b8a127714af9a2a9271e360b46107f110f9a85d4ebf96612522ba5452e2"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.one-piece-swimsuit"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.one-piece-swimsuit" : {
+          "color" : [
+            0.025,
+            0.32,
+            0.38
+          ],
+          "components" : [
+
+          ],
+          "parameters" : [
+            "looseness",
+            10,
+            "legCut",
+            0
+          ],
+          "pattern" : "garment-maker.one-piece-swimsuit",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "2C70660B-15A6-4AF4-9129-C63D4D94B647",
+    "name" : "One-Piece Swimsuit",
+    "schemaVersion" : 58,
+    "updatedAt" : 818768995
+  },
+  "label" : "One-Piece Swimsuit",
+  "shader" : {
+    "byteCount" : 42316,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
+  },
+  "shots" : [
+    {
+      "center" : [
+        8.940697e-08,
+        0.7890874,
+        0.045444705
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.3376878,
+        0.6753756,
+        0.3376878
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "c74289138ae5834e699f9f550d41180eb94ae4648bb5ed963c7ac3a21ef9c9eb",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        8.940697e-08,
+        0.7890874,
+        0.045444705
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.3376878,
+        0.6753756,
+        0.3376878
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "a9c1c6722264def14feffbc9d36e8708f16a3aa69825bc419a13716f461a32cf",
+      "yaw" : 0.7853981
+    },
+    {
+      "center" : [
+        -7.450581e-09,
+        1.1129928,
+        0.038278796
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.16454145,
+        0.3290829,
+        0.16454145
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "9d3f29b734e4d9dc5c5d7263185a4b45a8ed8fa1ba193b085122c389529dcdf0",
+      "yaw" : 2.3561945
+    }
+  ],
+  "templateID" : "garment-maker.one-piece-swimsuit",
+  "version" : 1
+}

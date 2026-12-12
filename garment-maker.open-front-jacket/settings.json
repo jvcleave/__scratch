@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Tops",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "8e49606feba496f644a39988b955ac5efbf5a5cb7c9474584939f32443818b47"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 9653,
       "path" : "assets\/accessories\/licenses\/shirts02\/packs_shirts02.json",
       "sha256" : "c9a9b4fbaff0b22239984862ed2301a4dceee04af5dc953221ba39c0e8418ce8"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -91,9 +111,9 @@
       "openFrontJacket" : {
         "closure" : "open",
         "color" : [
-          0.17999999999999999,
-          0.26000000000000001,
-          0.34000000000000002
+          0.18,
+          0.26,
+          0.34
         ],
         "hasPatchPockets" : false,
         "length" : "hip",
@@ -101,19 +121,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -121,41 +141,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "BC8863A8-9B91-47E2-879E-05BA8F1ECF55",
+    "id" : "72D36D8F-2529-4A3D-911F-BF0A0EDF02F0",
     "name" : "Jacket",
     "schemaVersion" : 58,
-    "updatedAt" : 818530509
+    "updatedAt" : 818768885
   },
-  "id" : "garment-maker.open-front-jacket",
   "label" : "Jacket",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        9.2983245999999993e-05,
-        1.1562848999999999,
-        0.036385625999999997
+        9.2983246e-05,
+        1.1562849,
+        0.036385626
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.29123142000000002,
-        0.58246284999999998,
-        0.29123142000000002
+        0.29123142,
+        0.58246285,
+        0.29123142
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -170,22 +188,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "230efccb98d706393933175efd720141f7e5eba0908bd91bb9916710a6be503b",
+      "sha256" : "e9d94d4e92d1c1986a7d137951524dea5685eaf10301b7c9269450f1c100e3d8",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        9.2983245999999993e-05,
-        1.1562848999999999,
-        0.036385625999999997
+        9.2983246e-05,
+        1.1562849,
+        0.036385626
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.29123142000000002,
-        0.58246284999999998,
-        0.29123142000000002
+        0.29123142,
+        0.58246285,
+        0.29123142
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -200,8 +218,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "6b347e83cc943123ae7404dae48ffe80c8b5b4a5c2bf5b5851f2cba77fb01ab6",
-      "yaw" : 0.78539809999999999
+      "sha256" : "f1db25020b4e53e583082f43031a6913689e9c313051e96935086d9ec6bbcb05",
+      "yaw" : 0.7853981
     }
-  ]
+  ],
+  "templateID" : "garment-maker.open-front-jacket",
+  "version" : 1
 }

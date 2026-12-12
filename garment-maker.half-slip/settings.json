@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Underwear",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "5176ce8eccb6539d531d77e2e2088ca1ba26142f63db3750c9b4c0bb7c2c28f1"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 8264,
       "path" : "assets\/accessories\/licenses\/shirts01\/packs_shirts01.json",
       "sha256" : "fc1bdab84824c7f36e1482f8f40d381cdeda49315003caba50a40d06b8ed2998"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -91,23 +111,23 @@
       "patternGarments" : {
         "garment-maker.half-slip" : {
           "color" : [
-            0.55000000000000004,
-            0.41999999999999998,
-            0.34999999999999998
+            0.55,
+            0.42,
+            0.35
           ],
           "components" : [
             "body",
             "skirt.straight"
           ],
           "parameters" : [
-            "waistbandDepth",
-            2,
-            "waistHeight",
-            0,
             "length",
             44,
+            "waistHeight",
+            0,
             "flare",
-            0
+            0,
+            "waistbandDepth",
+            2
           ],
           "pattern" : "garment-maker.half-slip",
           "templateVersion" : 1
@@ -115,19 +135,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -135,41 +155,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "054F1DE1-B085-4113-973C-76AE02FF1812",
+    "id" : "E6F5E44A-46F2-491A-9457-48050C03E657",
     "name" : "Half Slip",
     "schemaVersion" : 77,
-    "updatedAt" : 818530661
+    "updatedAt" : 818769091
   },
-  "id" : "garment-maker.half-slip",
   "label" : "Half Slip",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
         0,
-        0.72049593999999995,
-        0.057651966999999998
+        0.7170909,
+        0.044157192
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.36553585999999999,
-        0.73107169999999999,
-        0.36553585999999999
+        0.36383334,
+        0.7276667,
+        0.36383334
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -184,22 +202,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "aef7fa245142fdd3e3f3157462490fb1e692097189e4069f64f3239b269296e1",
+      "sha256" : "b665e8feaf6a1b5ea44510aed23b5b0273c86c959957c04cc266281f3bae1834",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
-        0.72049593999999995,
-        0.057651966999999998
+        0.7170909,
+        0.044157192
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.36553585999999999,
-        0.73107169999999999,
-        0.36553585999999999
+        0.36383334,
+        0.7276667,
+        0.36383334
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -214,22 +232,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "9757efc4ae6ab0f1d3de17b5579ed9cc294460f4c7df4911f678e4ee3489433d",
-      "yaw" : 0.78539809999999999
+      "sha256" : "ba03e90e2b74d869112544df553612a30dc01b90174812c67be8f80911d3dd3b",
+      "yaw" : 0.7853981
     },
     {
       "center" : [
-        3.7252903000000002e-08,
-        0.81220186000000005,
-        0.057509930000000001
+        2.9802322e-08,
+        0.81283754,
+        0.044071004
       ],
       "filename" : "detail.png",
       "halfExtent" : [
-        0.15760558999999999,
-        0.31521117999999998,
-        0.15760558999999999
+        0.14109813,
+        0.28219625,
+        0.14109813
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -244,8 +262,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "2c653149c3fe8a4abb1141aef09a4b8dcd93b036c3d5eb3ef4be2d7abd2a7c50",
+      "sha256" : "c0bd5fe0decf6f687a4ca8e02d047c90d1c91454b5cd71bf496255b76076a578",
       "yaw" : 2.3561945
     }
-  ]
+  ],
+  "templateID" : "garment-maker.half-slip",
+  "version" : 1
 }

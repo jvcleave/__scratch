@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Headwear",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "244f344a4ba574aa4e36b63919d36e5c6bb1ac6b7d0b92ef6815a709c5bc9bb9"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 12318,
       "path" : "assets\/accessories\/licenses\/suits02\/packs_suits02.json",
       "sha256" : "279ded8386876b89cedf62df8bdac33358b75942b07aef5b82f73a1235442711"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -109,19 +129,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -129,41 +149,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "341D53E7-1AF3-4028-AC81-8DC77993933A",
+    "id" : "182391C2-8EE8-4371-ABD4-EF627E4B7889",
     "name" : "Draped Hood",
     "schemaVersion" : 58,
-    "updatedAt" : 818530827
+    "updatedAt" : 818769276
   },
-  "id" : "garment-maker.draped-hood",
   "label" : "Draped Hood",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
         0,
         1.4959011,
-        0.039595954000000003
+        0.039595954
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.13332546000000001,
-        0.26665092000000001,
-        0.13332546000000001
+        0.13332546,
+        0.26665092,
+        0.13332546
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -178,22 +196,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "6f242a8090ac31331c1913488feabd2db1571a6fefe077c603eab92e6eb35302",
+      "sha256" : "105d204a7e96ee439b32884249166fc88ef23feca58144fd069ba2dc1a93a866",
       "yaw" : 2.3561945
     },
     {
       "center" : [
         0,
         1.4959011,
-        0.039595954000000003
+        0.039595954
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.13332546000000001,
-        0.26665092000000001,
-        0.13332546000000001
+        0.13332546,
+        0.26665092,
+        0.13332546
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -208,8 +226,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "a617ad89e41b4020e86e4e9982e9743c0c451e6a81759295018f5f79e988488b",
-      "yaw" : 0.78539809999999999
+      "sha256" : "06118050e925972cbc8c42717eca5df9e0380f6af727a15d0c870e76d308c38b",
+      "yaw" : 0.7853981
     }
-  ]
+  ],
+  "templateID" : "garment-maker.draped-hood",
+  "version" : 1
 }

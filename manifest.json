@@ -45,12 +45,36 @@
     "status" : "captured"
   },
   {
+    "family" : "Tops",
+    "id" : "garment-maker.swim-top",
+    "label" : "Swim Top",
+    "shots" : [
+      "garment-maker.swim-top\/front.png",
+      "garment-maker.swim-top\/rear.png",
+      "garment-maker.swim-top\/detail.png"
+    ],
+    "sidecar" : "garment-maker.swim-top\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Tops",
+    "id" : "garment-maker.pajama-top",
+    "label" : "Pajama Top",
+    "shots" : [
+      "garment-maker.pajama-top\/front.png",
+      "garment-maker.pajama-top\/rear.png"
+    ],
+    "sidecar" : "garment-maker.pajama-top\/settings.json",
+    "status" : "captured"
+  },
+  {
     "family" : "Bottoms",
     "id" : "garment-maker.skirt",
     "label" : "Skirt",
     "shots" : [
       "garment-maker.skirt\/front.png",
-      "garment-maker.skirt\/rear.png"
+      "garment-maker.skirt\/rear.png",
+      "garment-maker.skirt\/detail.png"
     ],
     "sidecar" : "garment-maker.skirt\/settings.json",
     "status" : "captured"
@@ -64,6 +88,29 @@
       "garment-maker.trousers\/rear.png"
     ],
     "sidecar" : "garment-maker.trousers\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Bottoms",
+    "id" : "garment-maker.swim-bottom",
+    "label" : "Swim Bottom",
+    "shots" : [
+      "garment-maker.swim-bottom\/front.png",
+      "garment-maker.swim-bottom\/rear.png",
+      "garment-maker.swim-bottom\/detail.png"
+    ],
+    "sidecar" : "garment-maker.swim-bottom\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Bottoms",
+    "id" : "garment-maker.pajama-bottoms",
+    "label" : "Pajama Bottoms",
+    "shots" : [
+      "garment-maker.pajama-bottoms\/front.png",
+      "garment-maker.pajama-bottoms\/rear.png"
+    ],
+    "sidecar" : "garment-maker.pajama-bottoms\/settings.json",
     "status" : "captured"
   },
   {
@@ -108,6 +155,63 @@
       "garment-maker.bodysuit\/rear.png"
     ],
     "sidecar" : "garment-maker.bodysuit\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.one-piece-swimsuit",
+    "label" : "One-Piece Swimsuit",
+    "shots" : [
+      "garment-maker.one-piece-swimsuit\/front.png",
+      "garment-maker.one-piece-swimsuit\/rear.png",
+      "garment-maker.one-piece-swimsuit\/detail.png"
+    ],
+    "sidecar" : "garment-maker.one-piece-swimsuit\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.nightdress",
+    "label" : "Nightdress\/Chemise",
+    "shots" : [
+      "garment-maker.nightdress\/front.png",
+      "garment-maker.nightdress\/rear.png"
+    ],
+    "sidecar" : "garment-maker.nightdress\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.babydoll",
+    "label" : "Babydoll",
+    "shots" : [
+      "garment-maker.babydoll\/front.png",
+      "garment-maker.babydoll\/rear.png",
+      "garment-maker.babydoll\/detail.png"
+    ],
+    "sidecar" : "garment-maker.babydoll\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.dressing-gown",
+    "label" : "Dressing Gown",
+    "shots" : [
+      "garment-maker.dressing-gown\/front.png",
+      "garment-maker.dressing-gown\/rear.png"
+    ],
+    "sidecar" : "garment-maker.dressing-gown\/settings.json",
+    "status" : "captured"
+  },
+  {
+    "family" : "Outfits",
+    "id" : "garment-maker.peignoir",
+    "label" : "Peignoir",
+    "shots" : [
+      "garment-maker.peignoir\/front.png",
+      "garment-maker.peignoir\/rear.png"
+    ],
+    "sidecar" : "garment-maker.peignoir\/settings.json",
     "status" : "captured"
   },
   {
@@ -159,29 +263,6 @@
     "status" : "captured"
   },
   {
-    "family" : "Outfits",
-    "id" : "garment-maker.nightdress",
-    "label" : "Nightdress\/Chemise",
-    "shots" : [
-      "garment-maker.nightdress\/front.png",
-      "garment-maker.nightdress\/rear.png"
-    ],
-    "sidecar" : "garment-maker.nightdress\/settings.json",
-    "status" : "captured"
-  },
-  {
-    "family" : "Outfits",
-    "id" : "garment-maker.babydoll",
-    "label" : "Babydoll",
-    "shots" : [
-      "garment-maker.babydoll\/front.png",
-      "garment-maker.babydoll\/rear.png",
-      "garment-maker.babydoll\/detail.png"
-    ],
-    "sidecar" : "garment-maker.babydoll\/settings.json",
-    "status" : "captured"
-  },
-  {
     "family" : "Underwear",
     "id" : "garment-maker.half-slip",
     "label" : "Half Slip",
@@ -191,50 +272,6 @@
       "garment-maker.half-slip\/detail.png"
     ],
     "sidecar" : "garment-maker.half-slip\/settings.json",
-    "status" : "captured"
-  },
-  {
-    "family" : "Tops",
-    "id" : "garment-maker.pajama-top",
-    "label" : "Pajama Top",
-    "shots" : [
-      "garment-maker.pajama-top\/front.png",
-      "garment-maker.pajama-top\/rear.png"
-    ],
-    "sidecar" : "garment-maker.pajama-top\/settings.json",
-    "status" : "captured"
-  },
-  {
-    "family" : "Bottoms",
-    "id" : "garment-maker.pajama-bottoms",
-    "label" : "Pajama Bottoms",
-    "shots" : [
-      "garment-maker.pajama-bottoms\/front.png",
-      "garment-maker.pajama-bottoms\/rear.png"
-    ],
-    "sidecar" : "garment-maker.pajama-bottoms\/settings.json",
-    "status" : "captured"
-  },
-  {
-    "family" : "Outfits",
-    "id" : "garment-maker.dressing-gown",
-    "label" : "Dressing Gown",
-    "shots" : [
-      "garment-maker.dressing-gown\/front.png",
-      "garment-maker.dressing-gown\/rear.png"
-    ],
-    "sidecar" : "garment-maker.dressing-gown\/settings.json",
-    "status" : "captured"
-  },
-  {
-    "family" : "Outfits",
-    "id" : "garment-maker.peignoir",
-    "label" : "Peignoir",
-    "shots" : [
-      "garment-maker.peignoir\/front.png",
-      "garment-maker.peignoir\/rear.png"
-    ],
-    "sidecar" : "garment-maker.peignoir\/settings.json",
     "status" : "captured"
   },
   {

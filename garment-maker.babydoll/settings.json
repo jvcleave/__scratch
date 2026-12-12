@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Outfits",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "f6c20ae649e579b15712b0774937d035533d584962c8cf91d26c1e9c4349f800"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 20093,
       "path" : "assets\/accessories\/licenses\/underwear02\/packs_underwear02.json",
       "sha256" : "9ef299a9beab4746c62255601438b6153ddebe9561db2ae3edb9580de8c8eeb7"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -91,18 +111,18 @@
       "patternGarments" : {
         "garment-maker.babydoll" : {
           "color" : [
-            0.28999999999999998,
+            0.29,
             0.16,
-            0.33000000000000002
+            0.33
           ],
           "components" : [
 
           ],
           "parameters" : [
-            "flare",
-            30,
             "looseness",
             20,
+            "flare",
+            30,
             "length",
             48
           ],
@@ -112,19 +132,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -132,41 +152,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "1C86021E-77FD-4261-BFBE-1AE1B620622D",
+    "id" : "715CE753-8846-48D1-BCE9-E84DB30CB4CA",
     "name" : "Babydoll",
     "schemaVersion" : 77,
-    "updatedAt" : 818530597
+    "updatedAt" : 818769008
   },
-  "id" : "garment-maker.babydoll",
   "label" : "Babydoll",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.78908739999999999,
-        0.058940947
+        8.940697e-08,
+        0.7890874,
+        0.045444705
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.33768779999999998,
-        0.67537559999999996,
-        0.33768779999999998
+        0.3376878,
+        0.6753756,
+        0.3376878
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -181,22 +199,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "f07c63b129b8fa02f54170a11e32e23ea15d21efef009fd1128e87590170c35d",
+      "sha256" : "b8ee7bfa6f65246012fe8fe671a4515740fe9b55a75124f0dd6e704a86bcc370",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.78908739999999999,
-        0.058940947
+        8.940697e-08,
+        0.7890874,
+        0.045444705
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.33768779999999998,
-        0.67537559999999996,
-        0.33768779999999998
+        0.3376878,
+        0.6753756,
+        0.3376878
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -211,22 +229,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "03be3b616470e7e5b6b5f4528b4bd9604957ce1a257b0054b3ff07cfec3fc39e",
-      "yaw" : 0.78539809999999999
+      "sha256" : "c436c1e00752292a0fca6a3936d8b99d11df4ce3f158209897288240f26782e7",
+      "yaw" : 0.7853981
     },
     {
       "center" : [
-        1.4901161000000001e-08,
-        1.0447671000000001,
+        1.4901161e-08,
+        1.0447671,
         0.027843092
       ],
       "filename" : "detail.png",
       "halfExtent" : [
-        0.20286905999999999,
-        0.40573811999999998,
-        0.20286905999999999
+        0.20286906,
+        0.40573812,
+        0.20286906
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -241,8 +259,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "130f3c63d062ef3f81aaade702c76a8d49e2b72beb2ba1035fc5c1d55c7d5177",
+      "sha256" : "f5943066862fe4b2f5017a5609493fe73254f528babd19a8f2770bb7e712332d",
       "yaw" : 2.3561945
     }
-  ]
+  ],
+  "templateID" : "garment-maker.babydoll",
+  "version" : 1
 }

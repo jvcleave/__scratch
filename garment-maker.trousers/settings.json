@@ -1,13 +1,47 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Bottoms",
   "files" : [
-
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
+    }
   ],
   "human" : {
     "anatomy" : {
@@ -22,6 +56,11 @@
     },
     "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
     "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
       {
         "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
         "kind" : "corePack",
@@ -41,19 +80,19 @@
       ],
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -61,18 +100,18 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       },
       "trousers" : {
         "color" : [
           0.13,
           0.25,
-          0.35999999999999999
+          0.36
         ],
         "hasCargoPocket" : false,
         "hasFrontPockets" : false,
@@ -82,33 +121,31 @@
         "templateVersion" : 1
       }
     },
-    "id" : "259E7E85-9271-495D-8033-48B1EB5103F9",
+    "id" : "B92F12F2-EE4C-46F8-971E-8779DE740809",
     "name" : "Trousers",
     "schemaVersion" : 58,
-    "updatedAt" : 818530545
+    "updatedAt" : 818768934
   },
-  "id" : "garment-maker.trousers",
   "label" : "Trousers",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.58744216000000005,
-        0.057076186000000001
+        -7.472187e-05,
+        0.58744216,
+        0.04359781
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.23686518000000001,
-        0.47373036000000002,
-        0.23686518000000001
+        0.23686518,
+        0.47373036,
+        0.23686518
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -123,22 +160,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "0dc941bafdf04985230a40434fef5eb323129772bf0bfdb1d75f35ae786994bd",
+      "sha256" : "e7c9934eee05ddbf5674a4c99c9f5eb5b0ba603fda6f4212d877b5cef546ff83",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.58744216000000005,
-        0.057076186000000001
+        -7.472187e-05,
+        0.58744216,
+        0.04359781
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.23686518000000001,
-        0.47373036000000002,
-        0.23686518000000001
+        0.23686518,
+        0.47373036,
+        0.23686518
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -153,8 +190,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "02ac0f0131e27ed1017589d3c260af4e4bdebbdeb071444f54aed70d9da5a9fa",
-      "yaw" : 0.78539809999999999
+      "sha256" : "1120fa1a03dd54aacd215d04a25d9723dc6b0282fc57094027ab112ad9cbbef3",
+      "yaw" : 0.7853981
     }
-  ]
+  ],
+  "templateID" : "garment-maker.trousers",
+  "version" : 1
 }

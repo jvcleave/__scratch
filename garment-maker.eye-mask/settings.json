@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Masks",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "55c47291719dc369fac871cb91d451d9f062c2a4c7eff41611220d9fa3eddefb"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 4791,
       "path" : "assets\/accessories\/licenses\/masks01\/packs_masks01.json",
       "sha256" : "be06936d2b8449ac5bc9baeb0b0da9d924d31d668dd932a64c32c7f6b1923729"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -101,10 +121,10 @@
           "parameters" : [
             "eyeHeight",
             0,
-            "bridgeEase",
-            2,
             "eyeWidth",
-            0
+            0,
+            "bridgeEase",
+            2
           ],
           "pattern" : "garment-maker.eye-mask",
           "templateVersion" : 1
@@ -112,19 +132,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -132,41 +152,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "A5FE342F-9D6A-4A6C-A8AD-18ECD0AED2AE",
+    "id" : "F010922C-A5F1-48C4-B4A3-86B811E2F5EA",
     "name" : "Eye Mask",
     "schemaVersion" : 58,
-    "updatedAt" : 818530872
+    "updatedAt" : 818769367
   },
-  "id" : "garment-maker.eye-mask",
   "label" : "Eye Mask",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        1.4901161000000001e-08,
-        1.5774189999999999,
-        0.060538880000000003
+        1.4901161e-08,
+        1.577419,
+        0.06053888
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.073749885000000001,
+        0.073749885,
         0.14749977,
-        0.073749885000000001
+        0.073749885
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -181,22 +199,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "fefcd5c623f383d3bcd37866a9f853a0ed7110561496e2494ad43450ee97f23d",
+      "sha256" : "db23f9a3ec09a6fa4585013fdcff2c9e594eb78fbe0e9871ff3edde55bb4c581",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        1.4901161000000001e-08,
-        1.5774189999999999,
-        0.060538880000000003
+        1.4901161e-08,
+        1.577419,
+        0.06053888
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.073749885000000001,
+        0.073749885,
         0.14749977,
-        0.073749885000000001
+        0.073749885
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -211,22 +229,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "529b000868d827696f5b48c1c029c0a7126172558ef1b262106570f9babc141a",
-      "yaw" : 0.78539809999999999
+      "sha256" : "1cd3de434639400c87f88b2597e89e5f5c277acf9255bef6727e3cd03073691b",
+      "yaw" : 0.7853981
     },
     {
       "center" : [
         0,
-        1.5839258000000001,
-        0.13445148000000001
+        1.5839258,
+        0.13445148
       ],
       "filename" : "detail.png",
       "halfExtent" : [
-        0.037344611999999999,
-        0.074689223999999999,
-        0.037344611999999999
+        0.037344612,
+        0.074689224,
+        0.037344612
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -241,8 +259,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "943034779984f950f5069f47d441f5ef85ea716f4c077e27b2a1ee3d1edbc46d",
+      "sha256" : "cc96fcfe38fd0d23d711143e2cf49be542a97ed1bdaed227c3f29a92ef09f79d",
       "yaw" : 2.3561945
     }
-  ]
+  ],
+  "templateID" : "garment-maker.eye-mask",
+  "version" : 1
 }

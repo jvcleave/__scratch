@@ -1,0 +1,266 @@
+{
+  "app" : {
+    "byteCount" : 91772224,
+    "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
+  },
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
+  "family" : "Bottoms",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 856,
+      "path" : "assets\/accessories\/clothes\/punkduck_bikini02_slip\/bikinislip2.mhmat",
+      "sha256" : "d4649321fb4690f9666f12d319d5c68e16a9ba401a102254a02f962ef182332f"
+    },
+    {
+      "byteCount" : 93574,
+      "path" : "assets\/accessories\/clothes\/punkduck_bikini02_slip\/bikinislip2.obj",
+      "sha256" : "4f43191599c58767c1c2198a72eebd16c9695cef9bd52b384ba4b6819a96e26e"
+    },
+    {
+      "byteCount" : 692473,
+      "path" : "assets\/accessories\/clothes\/punkduck_bikini02_slip\/bikinislip2.png",
+      "sha256" : "30a08e6f7c1672a0a3617ad211fb4fe767eb44d39e46a6696bc693c5bd9562ef"
+    },
+    {
+      "byteCount" : 84339,
+      "path" : "assets\/accessories\/clothes\/punkduck_bikini02_slip\/punkduck_bikini02_slip.mhclo",
+      "sha256" : "b550d09c10d8c50afa9abaa205ddd59e34fa591b47f63b0c7bc656448e517199"
+    },
+    {
+      "byteCount" : 39186,
+      "path" : "assets\/accessories\/clothes\/punkduck_bikini02_slip\/punkduck_bikini02_slip.thumb",
+      "sha256" : "cd0f9cd5abe26450fc3229b22a6fed50ea4aa4654ba61f990f24d7f7daef9e67"
+    },
+    {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
+      "byteCount" : 20093,
+      "path" : "assets\/accessories\/licenses\/underwear02\/packs_underwear02.json",
+      "sha256" : "9ef299a9beab4746c62255601438b6153ddebe9561db2ae3edb9580de8c8eeb7"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.swim-bottom"
+      ],
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.swim-bottom" : {
+          "color" : [
+            0.025,
+            0.32,
+            0.38
+          ],
+          "components" : [
+
+          ],
+          "parameters" : [
+            "tieLength",
+            0,
+            "waistHeight",
+            0
+          ],
+          "pattern" : "garment-maker.swim-bottom",
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "D3D607E6-BA7B-4F61-9400-DD3001D5F0B1",
+    "name" : "Swim Bottom",
+    "schemaVersion" : 58,
+    "updatedAt" : 818768939
+  },
+  "label" : "Swim Bottom",
+  "shader" : {
+    "byteCount" : 42316,
+    "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
+  },
+  "shots" : [
+    {
+      "center" : [
+        -7.472187e-05,
+        0.58744216,
+        0.04359781
+      ],
+      "filename" : "front.png",
+      "halfExtent" : [
+        0.23686518,
+        0.47373036,
+        0.23686518
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "6277dcffc7e3a4a2f3d94e35cbda3d9fae276e4a4a8681a07e22aded00f716e4",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        -7.472187e-05,
+        0.58744216,
+        0.04359781
+      ],
+      "filename" : "rear.png",
+      "halfExtent" : [
+        0.23686518,
+        0.47373036,
+        0.23686518
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "c43c3cbe9c42dd63426d1aa2cd34c09d669440892b9fb3aee0f846ce5ceb0568",
+      "yaw" : 0.7853981
+    },
+    {
+      "center" : [
+        -0.0005523637,
+        0.9006908,
+        0.018244915
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.10641573,
+        0.21283147,
+        0.10641573
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "c6ba9a9ff176336c2497f3b38a1ed85d46a0abe1207a146937342ef0aca7e43a",
+      "yaw" : 2.3561945
+    }
+  ],
+  "templateID" : "garment-maker.swim-bottom",
+  "version" : 1
+}

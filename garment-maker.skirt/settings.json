@@ -1,13 +1,47 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Bottoms",
   "files" : [
-
+    {
+      "byteCount" : 190064,
+      "path" : "assets\/accessories\/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets\/accessories\/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets\/accessories\/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
+    }
   ],
   "human" : {
     "anatomy" : {
@@ -22,6 +56,11 @@
     },
     "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
     "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
       {
         "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
         "kind" : "corePack",
@@ -41,19 +80,19 @@
       ],
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -61,54 +100,52 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       },
       "skirt" : {
         "color" : [
-          0.28999999999999998,
+          0.29,
           0.12,
-          0.34000000000000002
+          0.34
         ],
         "flare" : 0,
         "lengthCM" : 52,
         "shape" : "straight",
         "templateVersion" : 1,
-        "waistbandDepthCM" : 3,
-        "waistHeightAdjustmentCM" : 0
+        "waistHeightAdjustmentCM" : 0,
+        "waistbandDepthCM" : 3
       }
     },
-    "id" : "27B1B919-602C-4940-988C-02B07A3222E1",
+    "id" : "6AA1ECE9-21BE-42F9-8C31-3F63410889F9",
     "name" : "Skirt",
     "schemaVersion" : 58,
-    "updatedAt" : 818530543
+    "updatedAt" : 818768929
   },
-  "id" : "garment-maker.skirt",
   "label" : "Skirt",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.58744216000000005,
-        0.057076186000000001
+        -7.472187e-05,
+        0.58744216,
+        0.04359781
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.23686518000000001,
-        0.47373036000000002,
-        0.23686518000000001
+        0.23686518,
+        0.47373036,
+        0.23686518
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -123,22 +160,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "4bddbe5461fbb5946264116cab2ea15e57cda76a0520ab9b21f67a6d651fe5bf",
+      "sha256" : "b03b9eecc2ccc87c51f39195e5c210f5ee75ac830c295cbb1083da80b13c0849",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.58744216000000005,
-        0.057076186000000001
+        -7.472187e-05,
+        0.58744216,
+        0.04359781
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.23686518000000001,
-        0.47373036000000002,
-        0.23686518000000001
+        0.23686518,
+        0.47373036,
+        0.23686518
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -153,8 +190,40 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "2b2a5212934dbc9be54ac3ee9e9bd74997151ad244cbf1a2a8c8eaefdf4f7d7b",
-      "yaw" : 0.78539809999999999
+      "sha256" : "b30a08e1f80b7add8ba653a895ac7aeda7ac9229b496eab59f508e7dc79dce3a",
+      "yaw" : 0.7853981
+    },
+    {
+      "center" : [
+        2.9802322e-08,
+        0.7702277,
+        0.04359781
+      ],
+      "filename" : "detail.png",
+      "halfExtent" : [
+        0.1454724,
+        0.2909448,
+        0.1454724
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
+      "sha256" : "71cee6fc7ec6831e0df3e99f641be47532b03be3e084dc93ae2a3ca0a53a12c8",
+      "yaw" : 2.3561945
     }
-  ]
+  ],
+  "templateID" : "garment-maker.skirt",
+  "version" : 1
 }

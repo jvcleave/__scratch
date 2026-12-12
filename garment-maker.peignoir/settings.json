@@ -1,10 +1,10 @@
 {
   "app" : {
-    "byteCount" : 93097040,
+    "byteCount" : 91772224,
     "path" : "Contents\/MacOS\/MessCharacterCreator.debug.dylib",
-    "sha256" : "580598596b4d6707fbb6a6e246e9ef64c0bd3d15d2e16d09015e725ecc4d1a58"
+    "sha256" : "4ddd9c0ac42a5777aa9c74216b9502e84e44ff40f5e18f81eb948ee21694e397"
   },
-  "checkoutRevision" : "139568b14a1e056f19e4ae996131a0d13b62de82",
+  "checkoutRevision" : "34f2a637e9bdfec449e191117acc0caf029b1031",
   "family" : "Outfits",
   "files" : [
     {
@@ -43,6 +43,11 @@
       "sha256" : "8e49606feba496f644a39988b955ac5efbf5a5cb7c9474584939f32443818b47"
     },
     {
+      "byteCount" : 18636,
+      "path" : "assets\/accessories\/licenses\/faceunits01\/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
       "byteCount" : 9653,
       "path" : "assets\/accessories\/licenses\/shirts02\/packs_shirts02.json",
       "sha256" : "c9a9b4fbaff0b22239984862ed2301a4dceee04af5dc953221ba39c0e8418ce8"
@@ -51,6 +56,21 @@
       "byteCount" : 1009524,
       "path" : "assets\/accessories\/manifest.json",
       "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets\/accessories\/packs\/faceunits01\/targets\/faceunits\/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
     }
   ],
   "human" : {
@@ -91,8 +111,8 @@
       "patternGarments" : {
         "garment-maker.peignoir" : {
           "color" : [
-            0.40999999999999998,
-            0.29999999999999999,
+            0.41,
+            0.3,
             0.5
           ],
           "components" : [
@@ -104,20 +124,20 @@
                 "alignmentPercent" : 0,
                 "main" : {
                   "accent" : [
-                    0.070000000000000007,
+                    0.07,
                     0.12,
-                    0.23999999999999999
+                    0.24
                   ],
                   "color" : [
-                    0.40999999999999998,
-                    0.29999999999999999,
+                    0.41,
+                    0.3,
                     0.5
                   ],
                   "pattern" : "solid",
                   "repeatCM" : 5,
                   "transparency" : {
                     "sheer" : {
-                      "opacity" : 0.40000000000000002
+                      "opacity" : 0.4
                     }
                   },
                   "version" : 3
@@ -130,12 +150,12 @@
             }
           },
           "parameters" : [
+            "waistbandDepth",
+            3,
             "length",
             70,
             "looseness",
-            48,
-            "waistbandDepth",
-            3
+            48
           ],
           "pattern" : "garment-maker.peignoir",
           "templateVersion" : 1
@@ -143,19 +163,19 @@
       },
       "recipe" : {
         "ancestry" : {
-          "african" : 0.33000000000000002,
-          "asian" : 0.33000000000000002,
-          "caucasian" : 0.33000000000000002
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
         },
         "macros" : {
-          "age" : 0.56000000000000005,
+          "age" : 0.56,
           "cupsize" : 0.5,
           "firmness" : 0.5,
           "gender" : 0,
           "height" : 0.5,
-          "muscle" : 0.40000000000000002,
-          "proportions" : 0.65000000000000002,
-          "weight" : 0.34000000000000002
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
         },
         "modifiers" : {
 
@@ -163,41 +183,39 @@
         "regionalMultipliers" : {
 
         },
-        "scale" : 0.10675999999999999
+        "scale" : 0.10676
       },
       "skinColor" : {
-        "blue" : 0.55000000000000004,
-        "green" : 0.55000000000000004,
-        "red" : 0.55000000000000004
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
       }
     },
-    "id" : "DADF505D-195B-408D-8646-DE80A8828D6F",
+    "id" : "75FE34B7-4451-44DC-B98F-50F295B6C5FB",
     "name" : "Peignoir",
     "schemaVersion" : 78,
-    "updatedAt" : 818530608
+    "updatedAt" : 818769022
   },
-  "id" : "garment-maker.peignoir",
   "label" : "Peignoir",
-  "materialOverrides" : "None; picker defaults",
   "shader" : {
-    "byteCount" : 29240,
+    "byteCount" : 42316,
     "path" : "Contents\/Resources\/MessCharacterPreview_MessCharacterPreview.bundle\/Contents\/Resources\/default.metallib",
-    "sha256" : "3c0367c32870ad778a0deb651471bf8736c138dace20bc9180b1d6a2852b6bb6"
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
   },
   "shots" : [
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.78908739999999999,
-        0.058940947
+        8.940697e-08,
+        0.7890874,
+        0.045444705
       ],
       "filename" : "front.png",
       "halfExtent" : [
-        0.33768779999999998,
-        0.67537559999999996,
-        0.33768779999999998
+        0.3376878,
+        0.6753756,
+        0.3376878
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -212,22 +230,22 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "923def665fb6bdb6a1ace3233e9f1d955819313a8ffee4b9f1888180d4d1bcb7",
+      "sha256" : "d177c534a4c89908ad12f699f075ac69ac561d178203b5bca68e77e943e0bb5b",
       "yaw" : 2.3561945
     },
     {
       "center" : [
-        2.9802322000000001e-08,
-        0.78908739999999999,
-        0.058940947
+        8.940697e-08,
+        0.7890874,
+        0.045444705
       ],
       "filename" : "rear.png",
       "halfExtent" : [
-        0.33768779999999998,
-        0.67537559999999996,
-        0.33768779999999998
+        0.3376878,
+        0.6753756,
+        0.3376878
       ],
-      "pitch" : 0.040000000000000001,
+      "pitch" : 0.04,
       "pixels" : 1024,
       "poseDegrees" : {
         "upperarm_l" : [
@@ -242,8 +260,10 @@
         ]
       },
       "preset" : "Creator thumbnail v1: CoMotion orbit, Inspection Gray, default lighting and background, no appearance overrides",
-      "sha256" : "4a2ead2080e5cbe890d1f2051184b9648b0aaeff6fc8a9885d6108952f50617b",
-      "yaw" : 0.78539809999999999
+      "sha256" : "07f0847174c9f4ea112aa0670e625bfb34bac95df04b923b601f8f1acf58ba36",
+      "yaw" : 0.7853981
     }
-  ]
+  ],
+  "templateID" : "garment-maker.peignoir",
+  "version" : 1
 }
