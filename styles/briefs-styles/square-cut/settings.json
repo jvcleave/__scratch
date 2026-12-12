@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "briefs",
+    "garment": {
+      "color": [
+        0.23,
+        0.3,
+        0.44
+      ],
+      "components": [
+        "body",
+        "squareCut"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "waistbandDepth",
+        3,
+        "looseness",
+        10,
+        "waistHeight",
+        0
+      ],
+      "pattern": "garment-maker.briefs",
+      "templateVersion": 1
+    },
+    "label": "SQUARE-CUT TRUNKS",
+    "styleID": "squareCut",
+    "templateID": "garment-maker.briefs"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.1606684e-07,
+        0.8253878,
+        0.024304323
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.11348359,
+        0.22696719,
+        0.11348359
+      ],
+      "pixels": 1024,
+      "sha256": "41e9db3950785fe97968939e543e3b4cf9f17e5af56760400fe82027e6d93b42",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.1606684e-07,
+        0.8253878,
+        0.024304323
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.11348359,
+        0.22696719,
+        0.11348359
+      ],
+      "pixels": 1024,
+      "sha256": "0312d70322d54c0de85fad6056e7f635e7e84a2b7154c59800e4a5e5fe5b1c27",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Briefs",
+  "label": "Square-Cut Trunks",
+  "templateID": "garment-maker.briefs",
+  "styleID": "squareCut",
+  "version": 1
+}

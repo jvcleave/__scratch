@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.oneShoulder"
+      ],
+      "parameters": [
+        "strapEase",
+        0,
+        "cupDepth",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "ONE-SHOULDER",
+    "styleID": "swim-top.oneShoulder",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        0.00448516,
+        1.2890353,
+        0.051900387
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.09946001,
+        0.19892003,
+        0.09946001
+      ],
+      "pixels": 1024,
+      "sha256": "a18dc1e412b416924fc6306ab5d0c926ac437618fbe9573f3669725e1ba01b72",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        0.00448516,
+        1.2890353,
+        0.051900387
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.09946001,
+        0.19892003,
+        0.09946001
+      ],
+      "pixels": 1024,
+      "sha256": "b115d1aaad381e0d22f2f543b7474f03c3faeff2201156b726e9e42e4d53f00e",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "One-Shoulder",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.oneShoulder",
+  "version": 1
+}

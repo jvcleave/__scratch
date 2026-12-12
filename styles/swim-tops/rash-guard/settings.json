@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.rashGuard"
+      ],
+      "parameters": [
+        "cupDepth",
+        0,
+        "strapEase",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "RASH GUARD",
+    "styleID": "swim-top.rashGuard",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.9802322e-08,
+        1.1968212,
+        0.048723806
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.2700199,
+        0.5400398,
+        0.2700199
+      ],
+      "pixels": 1024,
+      "sha256": "ec6de89bdeaa17335ba6b0cf16c3b48153809d156378e0a1ce274f27821a3fbf",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.9802322e-08,
+        1.1968212,
+        0.048723806
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.2700199,
+        0.5400398,
+        0.2700199
+      ],
+      "pixels": 1024,
+      "sha256": "b36e7e34d7ec4e8468e2515bfc5ca9682db9ec2afef80ac021e49198064ffa5c",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Rash Guard",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.rashGuard",
+  "version": 1
+}

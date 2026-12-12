@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.underwire"
+      ],
+      "parameters": [
+        "cupDepth",
+        0,
+        "strapEase",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "UNDERWIRE",
+    "styleID": "swim-top.underwire",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.2839713,
+        0.05268643
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.09538847,
+        0.19077694,
+        0.09538847
+      ],
+      "pixels": 1024,
+      "sha256": "3ab3a139384cef96a9128a0782c0079c99cea8ccb23c80dcabdb8ec638c5daa9",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        0,
+        1.2839713,
+        0.05268643
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.09538847,
+        0.19077694,
+        0.09538847
+      ],
+      "pixels": 1024,
+      "sha256": "85aa9008ad0063cde804b1a9e5b1cc92eb7ff06f0c6f4b924e35ed0f6ef4a059",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Underwire",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.underwire",
+  "version": 1
+}

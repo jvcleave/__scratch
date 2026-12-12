@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.highCut"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "HIGH-CUT",
+    "styleID": "swimsuit.highCut",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.425909e-05,
+        1.115968,
+        0.03688162
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.16596857,
+        0.33193713,
+        0.16596857
+      ],
+      "pixels": 1024,
+      "sha256": "dd89411f8805aee83c47a347c61cdade6c786861e0304f2822031b3374db293b",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.425909e-05,
+        1.115968,
+        0.03688162
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.16596857,
+        0.33193713,
+        0.16596857
+      ],
+      "pixels": 1024,
+      "sha256": "4da0ce6771f223864f9f255598a4eb24ca296ef8bba58abeaa750747ead589b3",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "High-Cut",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.highCut",
+  "version": 1
+}

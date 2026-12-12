@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "briefs",
+    "garment": {
+      "color": [
+        0.23,
+        0.3,
+        0.44
+      ],
+      "components": [
+        "body",
+        "gString"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "waistbandDepth",
+        3,
+        "waistHeight",
+        0,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.briefs",
+      "templateVersion": 1
+    },
+    "label": "G-STRING",
+    "styleID": "gString",
+    "templateID": "garment-maker.briefs"
+  },
+  "shots": [
+    {
+      "center": [
+        8.560717e-06,
+        0.86953974,
+        0.019465383
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.10578756,
+        0.21157512,
+        0.10578756
+      ],
+      "pixels": 1024,
+      "sha256": "4f926934242d3bee61165520f1fd22e462d1ee560234972f789348ae5fe141f6",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        8.560717e-06,
+        0.86953974,
+        0.019465383
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.10578756,
+        0.21157512,
+        0.10578756
+      ],
+      "pixels": 1024,
+      "sha256": "316b98e7e8f46a2c38dafba50ea05faa8d60f4cffde253bcc5fc0d266f715dba",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Briefs",
+  "label": "G-String",
+  "templateID": "garment-maker.briefs",
+  "styleID": "gString",
+  "version": 1
+}

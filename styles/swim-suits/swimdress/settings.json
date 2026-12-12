@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.swimdress"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "SWIMDRESS",
+    "styleID": "swimsuit.swimdress",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        2.9802322e-08,
+        1.0678838,
+        0.046742246
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.21389544,
+        0.42779088,
+        0.21389544
+      ],
+      "pixels": 1024,
+      "sha256": "e7891231d5ab66e1037f77d65ce5fb64cc115e0d2014dae6c78414d5c8b9efc0",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        2.9802322e-08,
+        1.0678838,
+        0.046742246
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.21389544,
+        0.42779088,
+        0.21389544
+      ],
+      "pixels": 1024,
+      "sha256": "9865fd8e22ac643edcf639e02f46e9e3420b31fc230e0d3c558b8861d09a2e1a",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Swimdress",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.swimdress",
+  "version": 1
+}

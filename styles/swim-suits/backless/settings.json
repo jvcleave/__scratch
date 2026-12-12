@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.backless"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "BACKLESS",
+    "styleID": "swimsuit.backless",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        1.1794269e-05,
+        1.115968,
+        0.03688162
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.16596857,
+        0.33193713,
+        0.16596857
+      ],
+      "pixels": 1024,
+      "sha256": "51064cb52c64aecb9424638abcd6d5ca8e31573d1be93425c34c85aa3291f0c9",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        1.1794269e-05,
+        1.115968,
+        0.03688162
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.16596857,
+        0.33193713,
+        0.16596857
+      ],
+      "pixels": 1024,
+      "sha256": "30ef45edccd39b3dc7026dcc2846dd411fccfb3af13d6856b6e7596fd8483f73",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Backless",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.backless",
+  "version": 1
+}

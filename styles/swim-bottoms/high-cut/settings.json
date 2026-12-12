@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-bottom.high-cut"
+      ],
+      "parameters": [
+        "tieLength",
+        0,
+        "waistHeight",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "HIGH-CUT",
+    "styleID": "swim-bottom.high-cut",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        -4.6268106e-06,
+        0.89163965,
+        0.024698634
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.106733166,
+        0.21346633,
+        0.106733166
+      ],
+      "pixels": 1024,
+      "sha256": "9d35c234b43ed2b541a1c3042eca884106cfa24385ffe5e67a356aaf445ac023",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -4.6268106e-06,
+        0.89163965,
+        0.024698634
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.106733166,
+        0.21346633,
+        0.106733166
+      ],
+      "pixels": 1024,
+      "sha256": "039d78220094adf32bbb1dfc9f08d63778a6beafbf3083092d667396412735cf",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "High-Cut",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "swim-bottom.high-cut",
+  "version": 1
+}

@@ -1,0 +1,78 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {},
+  "settings": {
+    "eyewear": {
+      "design": {
+        "armWidthMM": 4,
+        "bridgeMM": 18,
+        "doubleBridge": false,
+        "frameColor": [
+          0.015,
+          0.021,
+          0.035
+        ],
+        "heightMM": 42,
+        "lensColor": [
+          0.025,
+          0.18,
+          0.46
+        ],
+        "rimMM": 3.5,
+        "shape": "panto",
+        "tint": 24,
+        "tipLengthMM": 24,
+        "version": 1,
+        "widthMM": 49
+      },
+      "fit": {
+        "forwardMM": 0,
+        "heightMM": 0,
+        "tiltDegrees": 5
+      }
+    },
+    "family": "shapes",
+    "label": "panto",
+    "styleID": "panto",
+    "templateID": "eyewear-maker.full-rim"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "d95f5a59022d77e5bb490cebe2a79e3974e4f43431a705d33f0e616fb569e6b8",
+      "yaw": 3.1415925
+    },
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "angle.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "5bf0b5aad8a8a508529e7ff0c88186b727b99cb5684e81990cdbef0a86f93039",
+      "yaw": 2.136283
+    }
+  ],
+  "family": "Starting shapes",
+  "label": "Panto",
+  "templateID": "eyewear-maker.full-rim",
+  "styleID": "panto",
+  "version": 1
+}

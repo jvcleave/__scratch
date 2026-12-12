@@ -1,0 +1,78 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {},
+  "settings": {
+    "eyewear": {
+      "design": {
+        "armWidthMM": 4,
+        "bridgeMM": 18,
+        "doubleBridge": false,
+        "frameColor": [
+          0.015,
+          0.021,
+          0.035
+        ],
+        "heightMM": 32,
+        "lensColor": [
+          0.025,
+          0.18,
+          0.46
+        ],
+        "rimMM": 2,
+        "shape": "oval",
+        "tint": 24,
+        "tipLengthMM": 24,
+        "version": 1,
+        "widthMM": 51
+      },
+      "fit": {
+        "forwardMM": 0,
+        "heightMM": 0,
+        "tiltDegrees": 5
+      }
+    },
+    "family": "shapes",
+    "label": "oval",
+    "styleID": "oval",
+    "templateID": "eyewear-maker.full-rim"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "bfe631178debcd0a462a838799dd4be3fac0af1a1a04b8e1f4b3cdd40040bd3a",
+      "yaw": 3.1415925
+    },
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "angle.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "9910eacda0882adc7b1c815157a85d04b325df2f4f88f6e8c50eb84f6e010e21",
+      "yaw": 2.136283
+    }
+  ],
+  "family": "Starting shapes",
+  "label": "Oval",
+  "templateID": "eyewear-maker.full-rim",
+  "styleID": "oval",
+  "version": 1
+}

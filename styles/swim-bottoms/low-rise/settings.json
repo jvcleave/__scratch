@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-bottom.low-rise"
+      ],
+      "parameters": [
+        "waistHeight",
+        0,
+        "tieLength",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "LOW-RISE",
+    "styleID": "swim-bottom.low-rise",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        -1.4975667e-06,
+        0.8732356,
+        0.024092883
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.108110905,
+        0.21622181,
+        0.108110905
+      ],
+      "pixels": 1024,
+      "sha256": "6d4927de9adfa7bc303dd3c03c734e370696449a4c3f29e15d9cc6beef0b86c5",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -1.4975667e-06,
+        0.8732356,
+        0.024092883
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.108110905,
+        0.21622181,
+        0.108110905
+      ],
+      "pixels": 1024,
+      "sha256": "4145cd43bee3309e52e64740115a02e00a861d2b06bf807ebcf3e803f103e21f",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "Low-Rise",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "swim-bottom.low-rise",
+  "version": 1
+}

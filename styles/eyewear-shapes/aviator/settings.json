@@ -1,0 +1,78 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {},
+  "settings": {
+    "eyewear": {
+      "design": {
+        "armWidthMM": 4,
+        "bridgeMM": 18,
+        "doubleBridge": true,
+        "frameColor": [
+          0.55,
+          0.31,
+          0.09
+        ],
+        "heightMM": 46,
+        "lensColor": [
+          0.014,
+          0.048,
+          0.031
+        ],
+        "rimMM": 1.5,
+        "shape": "aviator",
+        "tint": 70,
+        "tipLengthMM": 24,
+        "version": 1,
+        "widthMM": 55
+      },
+      "fit": {
+        "forwardMM": 0,
+        "heightMM": 0,
+        "tiltDegrees": 5
+      }
+    },
+    "family": "shapes",
+    "label": "aviator",
+    "styleID": "aviator",
+    "templateID": "eyewear-maker.full-rim"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "97cc53a86c28f26a35a48a0716faa244e77d9f0a821e6cb8133b627297101ea5",
+      "yaw": 3.1415925
+    },
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "angle.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "1aa80e641de1c79870999ad5685474858b77f56bfc563a7a242b66e61f8975dc",
+      "yaw": 2.136283
+    }
+  ],
+  "family": "Starting shapes",
+  "label": "Aviator",
+  "templateID": "eyewear-maker.full-rim",
+  "styleID": "aviator",
+  "version": 1
+}

@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.sliding"
+      ],
+      "parameters": [
+        "strapEase",
+        0,
+        "cupDepth",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "SLIDING TRIANGLE",
+    "styleID": "swim-top.sliding",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.2921629,
+        0.06492534
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.090036556,
+        0.18007311,
+        0.090036556
+      ],
+      "pixels": 1024,
+      "sha256": "f16159306e3441fcf303aab248ac81d81ccf2956943084d63917776a85b19d46",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        0,
+        1.2921629,
+        0.06492534
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.090036556,
+        0.18007311,
+        0.090036556
+      ],
+      "pixels": 1024,
+      "sha256": "a8e07f9cc951d699baeef7e5626b9305e0d93cbdebcc8bfe2f2ac8d8938d8ae1",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Sliding Triangle",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.sliding",
+  "version": 1
+}

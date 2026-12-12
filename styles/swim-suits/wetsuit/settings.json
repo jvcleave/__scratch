@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.wetsuit"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "WETSUIT",
+    "styleID": "swimsuit.wetsuit",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        0.7781588,
+        0.037984684
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.3450488,
+        0.6900976,
+        0.3450488
+      ],
+      "pixels": 1024,
+      "sha256": "c63db866585b7ae817f9d4914754f847994d5f31c0b263cf6606b8358d1980f5",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        0,
+        0.7781588,
+        0.037984684
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.3450488,
+        0.6900976,
+        0.3450488
+      ],
+      "pixels": 1024,
+      "sha256": "e3492c86a3975fb10ba9f8552c896855d50a45ce3586a3897a02a37f46ecd350",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Wetsuit",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.wetsuit",
+  "version": 1
+}

@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "squareCut"
+      ],
+      "parameters": [
+        "waistHeight",
+        0,
+        "tieLength",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "SQUARE-CUT TRUNKS",
+    "styleID": "squareCut",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.0861626e-07,
+        0.82535255,
+        0.02429916
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.11277399,
+        0.22554798,
+        0.11277399
+      ],
+      "pixels": 1024,
+      "sha256": "e708edab3dd3bab4c1a137209d7b9ba0ce549e3c6232224a7f6c20d94dd490b3",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.0861626e-07,
+        0.82535255,
+        0.02429916
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.11277399,
+        0.22554798,
+        0.11277399
+      ],
+      "pixels": 1024,
+      "sha256": "35485c75d73b40544550c77a888f9be05dcd05779468c0dfa965127655630251",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "Square-Cut Trunks",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "squareCut",
+  "version": 1
+}

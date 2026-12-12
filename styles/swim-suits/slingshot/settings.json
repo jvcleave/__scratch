@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.slingshot"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "SLINGSHOT",
+    "styleID": "swimsuit.slingshot",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.220273e-06,
+        1.1155996,
+        0.03688162
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.16578436,
+        0.33156872,
+        0.16578436
+      ],
+      "pixels": 1024,
+      "sha256": "ed4d49e0014d1467511a3d60bf8c6332223a640713453ae979da24e019eca638",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.220273e-06,
+        1.1155996,
+        0.03688162
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.16578436,
+        0.33156872,
+        0.16578436
+      ],
+      "pixels": 1024,
+      "sha256": "c3e33d2ab3cb88740de5f16521e13fc8922d28ec3ed4bdb18c41a7245204f899",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Slingshot",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.slingshot",
+  "version": 1
+}

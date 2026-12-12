@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.strapless"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "STRAPLESS",
+    "styleID": "swimsuit.strapless",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        1.5005469e-05,
+        1.0408821,
+        0.03688162
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.1284256,
+        0.2568512,
+        0.1284256
+      ],
+      "pixels": 1024,
+      "sha256": "dfa9ab65042f634c17c3b228e87ca2aefdd923fdbf472c349b7e77db10579e01",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        1.5005469e-05,
+        1.0408821,
+        0.03688162
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.1284256,
+        0.2568512,
+        0.1284256
+      ],
+      "pixels": 1024,
+      "sha256": "d5d7e02c690c03b9051d8c4019b84d233cf0c0669454efb422d632916f67d342",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Strapless",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.strapless",
+  "version": 1
+}

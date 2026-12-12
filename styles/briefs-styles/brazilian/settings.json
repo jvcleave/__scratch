@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "briefs",
+    "garment": {
+      "color": [
+        0.23,
+        0.3,
+        0.44
+      ],
+      "components": [
+        "body",
+        "brazilian"
+      ],
+      "parameters": [
+        "waistHeight",
+        0,
+        "waistbandDepth",
+        3,
+        "legCut",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.briefs",
+      "templateVersion": 1
+    },
+    "label": "BRAZILIAN",
+    "styleID": "brazilian",
+    "templateID": "garment-maker.briefs"
+  },
+  "shots": [
+    {
+      "center": [
+        7.793307e-06,
+        0.8694463,
+        0.019537754
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.10880432,
+        0.21760865,
+        0.10880432
+      ],
+      "pixels": 1024,
+      "sha256": "282f5b39dcbbfe9de0bd015a47cca87a27a07e40eb4004728457f5bf3abcd281",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        7.793307e-06,
+        0.8694463,
+        0.019537754
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.10880432,
+        0.21760865,
+        0.10880432
+      ],
+      "pixels": 1024,
+      "sha256": "cbc4ceb92e893f94a286ec947a45596c10ad7b3e04ffa439cd105e26bc63070e",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Briefs",
+  "label": "Brazilian",
+  "templateID": "garment-maker.briefs",
+  "styleID": "brazilian",
+  "version": 1
+}

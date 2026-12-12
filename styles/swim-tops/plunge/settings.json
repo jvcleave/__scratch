@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.plunge"
+      ],
+      "parameters": [
+        "cupDepth",
+        0,
+        "strapEase",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "PLUNGE",
+    "styleID": "swim-top.plunge",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        -7.450581e-09,
+        1.285576,
+        0.052049924
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.09756819,
+        0.19513638,
+        0.09756819
+      ],
+      "pixels": 1024,
+      "sha256": "91aabe6406338b1aac8fca852d51f0b478e290bca5ce424290c8883ea6e14439",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -7.450581e-09,
+        1.285576,
+        0.052049924
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.09756819,
+        0.19513638,
+        0.09756819
+      ],
+      "pixels": 1024,
+      "sha256": "d5e799a8b92874015d224febdce59f8403c24f5539f5d81a18b587de7aa7baa0",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Plunge",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.plunge",
+  "version": 1
+}

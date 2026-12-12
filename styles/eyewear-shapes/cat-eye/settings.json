@@ -1,0 +1,78 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {},
+  "settings": {
+    "eyewear": {
+      "design": {
+        "armWidthMM": 4,
+        "bridgeMM": 18,
+        "doubleBridge": false,
+        "frameColor": [
+          0.18,
+          0.012,
+          0.024
+        ],
+        "heightMM": 39,
+        "lensColor": [
+          0.025,
+          0.18,
+          0.46
+        ],
+        "rimMM": 4,
+        "shape": "catEye",
+        "tint": 24,
+        "tipLengthMM": 24,
+        "version": 1,
+        "widthMM": 54
+      },
+      "fit": {
+        "forwardMM": 0,
+        "heightMM": 0,
+        "tiltDegrees": 5
+      }
+    },
+    "family": "shapes",
+    "label": "catEye",
+    "styleID": "catEye",
+    "templateID": "eyewear-maker.full-rim"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "73314262da5de782b8e2c5527ef2cadb0c4909a659b31cb68930c6074c5bd0ef",
+      "yaw": 3.1415925
+    },
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "angle.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "c6c389c20f938daa732310cd666fbc86435cb7c308924eaec725be78b9dd1732",
+      "yaw": 2.136283
+    }
+  ],
+  "family": "Starting shapes",
+  "label": "Cat-eye",
+  "templateID": "eyewear-maker.full-rim",
+  "styleID": "catEye",
+  "version": 1
+}

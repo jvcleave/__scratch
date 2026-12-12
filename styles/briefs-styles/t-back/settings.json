@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "briefs",
+    "garment": {
+      "color": [
+        0.23,
+        0.3,
+        0.44
+      ],
+      "components": [
+        "body",
+        "tBack"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "waistbandDepth",
+        3,
+        "waistHeight",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.briefs",
+      "templateVersion": 1
+    },
+    "label": "T-BACK",
+    "styleID": "tBack",
+    "templateID": "garment-maker.briefs"
+  },
+  "shots": [
+    {
+      "center": [
+        8.560717e-06,
+        0.86953974,
+        0.019465383
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.10578756,
+        0.21157512,
+        0.10578756
+      ],
+      "pixels": 1024,
+      "sha256": "4f926934242d3bee61165520f1fd22e462d1ee560234972f789348ae5fe141f6",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        8.560717e-06,
+        0.86953974,
+        0.019465383
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.10578756,
+        0.21157512,
+        0.10578756
+      ],
+      "pixels": 1024,
+      "sha256": "c517da7545df0de9c476da5ae1c4f98685afce3476a825a6c8f8c1cf2ff6265c",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Briefs",
+  "label": "T-Back",
+  "templateID": "garment-maker.briefs",
+  "styleID": "tBack",
+  "version": 1
+}

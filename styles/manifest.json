@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "eyewear-shapes-rectangle",
+    "label": "Rectangle",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "rectangle",
+    "shots": [
+      "styles/eyewear-shapes/rectangle/front.png",
+      "styles/eyewear-shapes/rectangle/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/rectangle/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-shapes-round",
+    "label": "Round",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "round",
+    "shots": [
+      "styles/eyewear-shapes/round/front.png",
+      "styles/eyewear-shapes/round/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/round/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-shapes-oval",
+    "label": "Oval",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "oval",
+    "shots": [
+      "styles/eyewear-shapes/oval/front.png",
+      "styles/eyewear-shapes/oval/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/oval/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-shapes-square",
+    "label": "Square",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "square",
+    "shots": [
+      "styles/eyewear-shapes/square/front.png",
+      "styles/eyewear-shapes/square/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/square/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-shapes-panto",
+    "label": "Panto",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "panto",
+    "shots": [
+      "styles/eyewear-shapes/panto/front.png",
+      "styles/eyewear-shapes/panto/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/panto/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-shapes-cat-eye",
+    "label": "Cat-eye",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "catEye",
+    "shots": [
+      "styles/eyewear-shapes/cat-eye/front.png",
+      "styles/eyewear-shapes/cat-eye/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/cat-eye/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-shapes-aviator",
+    "label": "Aviator",
+    "family": "Starting shapes",
+    "group": "eyewear-shapes",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "aviator",
+    "shots": [
+      "styles/eyewear-shapes/aviator/front.png",
+      "styles/eyewear-shapes/aviator/angle.png"
+    ],
+    "sidecar": "styles/eyewear-shapes/aviator/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-full-rim",
+    "label": "Full Rim",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "fullRim",
+    "shots": [
+      "styles/eyewear-frames/full-rim/front.png",
+      "styles/eyewear-frames/full-rim/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/full-rim/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-browline",
+    "label": "Browline",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "browline",
+    "shots": [
+      "styles/eyewear-frames/browline/front.png",
+      "styles/eyewear-frames/browline/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/browline/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-semi-rimless",
+    "label": "Semi-Rimless",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "semiRimless",
+    "shots": [
+      "styles/eyewear-frames/semi-rimless/front.png",
+      "styles/eyewear-frames/semi-rimless/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/semi-rimless/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-rimless",
+    "label": "Rimless",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "rimless",
+    "shots": [
+      "styles/eyewear-frames/rimless/front.png",
+      "styles/eyewear-frames/rimless/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/rimless/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-wraparound",
+    "label": "Wraparound",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "wraparound",
+    "shots": [
+      "styles/eyewear-frames/wraparound/front.png",
+      "styles/eyewear-frames/wraparound/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/wraparound/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-shield",
+    "label": "Shield",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "shield",
+    "shots": [
+      "styles/eyewear-frames/shield/front.png",
+      "styles/eyewear-frames/shield/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/shield/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-goggles",
+    "label": "Goggles",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "goggles",
+    "shots": [
+      "styles/eyewear-frames/goggles/front.png",
+      "styles/eyewear-frames/goggles/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/goggles/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-frames-pince-nez",
+    "label": "Pince-nez",
+    "family": "Frame constructions",
+    "group": "eyewear-frames",
+    "templateID": "eyewear-maker.full-rim",
+    "styleID": "pinceNez",
+    "shots": [
+      "styles/eyewear-frames/pince-nez/front.png",
+      "styles/eyewear-frames/pince-nez/angle.png"
+    ],
+    "sidecar": "styles/eyewear-frames/pince-nez/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-catalog-sagerfrogs-01",
+    "label": "Sagerfrogs 01",
+    "family": "Sagerfrogs glasses",
+    "group": "eyewear-catalog",
+    "templateID": "glasses01.spamrakuen_sagerfrogs_glasses_01",
+    "styleID": "sagerfrogs-01",
+    "shots": [
+      "styles/eyewear-catalog/sagerfrogs-01/front.png",
+      "styles/eyewear-catalog/sagerfrogs-01/angle.png"
+    ],
+    "sidecar": "styles/eyewear-catalog/sagerfrogs-01/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-catalog-sagerfrogs-02",
+    "label": "Sagerfrogs 02",
+    "family": "Sagerfrogs glasses",
+    "group": "eyewear-catalog",
+    "templateID": "glasses01.spamrakuen_sagerfrogs_glasses_02",
+    "styleID": "sagerfrogs-02",
+    "shots": [
+      "styles/eyewear-catalog/sagerfrogs-02/front.png",
+      "styles/eyewear-catalog/sagerfrogs-02/angle.png"
+    ],
+    "sidecar": "styles/eyewear-catalog/sagerfrogs-02/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-catalog-sagerfrogs-03",
+    "label": "Sagerfrogs 03",
+    "family": "Sagerfrogs glasses",
+    "group": "eyewear-catalog",
+    "templateID": "glasses01.spamrakuen_sagerfrogs_glasses_03",
+    "styleID": "sagerfrogs-03",
+    "shots": [
+      "styles/eyewear-catalog/sagerfrogs-03/front.png",
+      "styles/eyewear-catalog/sagerfrogs-03/angle.png"
+    ],
+    "sidecar": "styles/eyewear-catalog/sagerfrogs-03/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "eyewear-catalog-sagerfrogs-04",
+    "label": "Sagerfrogs 04",
+    "family": "Sagerfrogs glasses",
+    "group": "eyewear-catalog",
+    "templateID": "glasses01.spamrakuen_sagerfrogs_glasses_04",
+    "styleID": "sagerfrogs-04",
+    "shots": [
+      "styles/eyewear-catalog/sagerfrogs-04/front.png",
+      "styles/eyewear-catalog/sagerfrogs-04/angle.png"
+    ],
+    "sidecar": "styles/eyewear-catalog/sagerfrogs-04/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-triangle",
+    "label": "Triangle",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.triangle",
+    "shots": [
+      "styles/swim-tops/triangle/front.png",
+      "styles/swim-tops/triangle/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/triangle/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-sliding",
+    "label": "Sliding Triangle",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.sliding",
+    "shots": [
+      "styles/swim-tops/sliding/front.png",
+      "styles/swim-tops/sliding/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/sliding/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-halter",
+    "label": "Halter",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.halter",
+    "shots": [
+      "styles/swim-tops/halter/front.png",
+      "styles/swim-tops/halter/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/halter/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-bandeau",
+    "label": "Bandeau",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.bandeau",
+    "shots": [
+      "styles/swim-tops/bandeau/front.png",
+      "styles/swim-tops/bandeau/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/bandeau/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-sport",
+    "label": "Sport",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.sport",
+    "shots": [
+      "styles/swim-tops/sport/front.png",
+      "styles/swim-tops/sport/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/sport/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-micro",
+    "label": "Micro",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.micro",
+    "shots": [
+      "styles/swim-tops/micro/front.png",
+      "styles/swim-tops/micro/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/micro/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-underwire",
+    "label": "Underwire",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.underwire",
+    "shots": [
+      "styles/swim-tops/underwire/front.png",
+      "styles/swim-tops/underwire/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/underwire/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-balconette",
+    "label": "Balconette",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.balconette",
+    "shots": [
+      "styles/swim-tops/balconette/front.png",
+      "styles/swim-tops/balconette/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/balconette/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-bralette",
+    "label": "Bralette",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.bralette",
+    "shots": [
+      "styles/swim-tops/bralette/front.png",
+      "styles/swim-tops/bralette/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/bralette/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-scoop",
+    "label": "Scoop Neck",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.scoop",
+    "shots": [
+      "styles/swim-tops/scoop/front.png",
+      "styles/swim-tops/scoop/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/scoop/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-plunge",
+    "label": "Plunge",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.plunge",
+    "shots": [
+      "styles/swim-tops/plunge/front.png",
+      "styles/swim-tops/plunge/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/plunge/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-one-shoulder",
+    "label": "One-Shoulder",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.oneShoulder",
+    "shots": [
+      "styles/swim-tops/one-shoulder/front.png",
+      "styles/swim-tops/one-shoulder/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/one-shoulder/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-cross-back",
+    "label": "Cross-Back",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.crossBack",
+    "shots": [
+      "styles/swim-tops/cross-back/front.png",
+      "styles/swim-tops/cross-back/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/cross-back/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-tankini",
+    "label": "Tankini",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.tankini",
+    "shots": [
+      "styles/swim-tops/tankini/front.png",
+      "styles/swim-tops/tankini/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/tankini/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-tops-rash-guard",
+    "label": "Rash Guard",
+    "family": "Swim Tops",
+    "group": "swim-tops",
+    "templateID": "garment-maker.swim-top",
+    "styleID": "swim-top.rashGuard",
+    "shots": [
+      "styles/swim-tops/rash-guard/front.png",
+      "styles/swim-tops/rash-guard/rear.png"
+    ],
+    "sidecar": "styles/swim-tops/rash-guard/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-tie-side",
+    "label": "Tie-Side",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swim-bottom.tie-side",
+    "shots": [
+      "styles/swim-bottoms/tie-side/front.png",
+      "styles/swim-bottoms/tie-side/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/tie-side/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-string",
+    "label": "String",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swim-bottom.string",
+    "shots": [
+      "styles/swim-bottoms/string/front.png",
+      "styles/swim-bottoms/string/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/string/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-classic",
+    "label": "Classic",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swim-bottom.classic",
+    "shots": [
+      "styles/swim-bottoms/classic/front.png",
+      "styles/swim-bottoms/classic/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/classic/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-low-rise",
+    "label": "Low-Rise",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swim-bottom.low-rise",
+    "shots": [
+      "styles/swim-bottoms/low-rise/front.png",
+      "styles/swim-bottoms/low-rise/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/low-rise/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-high-cut",
+    "label": "High-Cut",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swim-bottom.high-cut",
+    "shots": [
+      "styles/swim-bottoms/high-cut/front.png",
+      "styles/swim-bottoms/high-cut/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/high-cut/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-high-waisted",
+    "label": "High-Waisted",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swim-bottom.high-waisted",
+    "shots": [
+      "styles/swim-bottoms/high-waisted/front.png",
+      "styles/swim-bottoms/high-waisted/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/high-waisted/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-cheeky",
+    "label": "Cheeky",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "cheeky",
+    "shots": [
+      "styles/swim-bottoms/cheeky/front.png",
+      "styles/swim-bottoms/cheeky/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/cheeky/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-brazilian",
+    "label": "Brazilian",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "brazilian",
+    "shots": [
+      "styles/swim-bottoms/brazilian/front.png",
+      "styles/swim-bottoms/brazilian/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/brazilian/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-thong",
+    "label": "Thong",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "thong",
+    "shots": [
+      "styles/swim-bottoms/thong/front.png",
+      "styles/swim-bottoms/thong/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/thong/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-g-string",
+    "label": "G-String",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "gString",
+    "shots": [
+      "styles/swim-bottoms/g-string/front.png",
+      "styles/swim-bottoms/g-string/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/g-string/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-t-back",
+    "label": "T-Back",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "tBack",
+    "shots": [
+      "styles/swim-bottoms/t-back/front.png",
+      "styles/swim-bottoms/t-back/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/t-back/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-v-string",
+    "label": "V-String",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "vString",
+    "shots": [
+      "styles/swim-bottoms/v-string/front.png",
+      "styles/swim-bottoms/v-string/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/v-string/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-boyshorts",
+    "label": "Boyshorts",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "boyshorts",
+    "shots": [
+      "styles/swim-bottoms/boyshorts/front.png",
+      "styles/swim-bottoms/boyshorts/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/boyshorts/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-swim-briefs",
+    "label": "Swim Briefs",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swimBriefs",
+    "shots": [
+      "styles/swim-bottoms/swim-briefs/front.png",
+      "styles/swim-bottoms/swim-briefs/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/swim-briefs/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-square-cut",
+    "label": "Square-Cut Trunks",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "squareCut",
+    "shots": [
+      "styles/swim-bottoms/square-cut/front.png",
+      "styles/swim-bottoms/square-cut/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/square-cut/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-swim-shorts",
+    "label": "Swim Shorts",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swimShorts",
+    "shots": [
+      "styles/swim-bottoms/swim-shorts/front.png",
+      "styles/swim-bottoms/swim-shorts/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/swim-shorts/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-trunks",
+    "label": "Swim Trunks",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "trunks",
+    "shots": [
+      "styles/swim-bottoms/trunks/front.png",
+      "styles/swim-bottoms/trunks/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/trunks/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-boardshorts",
+    "label": "Boardshorts",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "boardshorts",
+    "shots": [
+      "styles/swim-bottoms/boardshorts/front.png",
+      "styles/swim-bottoms/boardshorts/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/boardshorts/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-jammers",
+    "label": "Jammers",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "jammers",
+    "shots": [
+      "styles/swim-bottoms/jammers/front.png",
+      "styles/swim-bottoms/jammers/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/jammers/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-bottoms-swim-skirt",
+    "label": "Swim Skirt",
+    "family": "Swim Bottoms",
+    "group": "swim-bottoms",
+    "templateID": "garment-maker.swim-bottom",
+    "styleID": "swimSkirt",
+    "shots": [
+      "styles/swim-bottoms/swim-skirt/front.png",
+      "styles/swim-bottoms/swim-skirt/rear.png"
+    ],
+    "sidecar": "styles/swim-bottoms/swim-skirt/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-original",
+    "label": "Original",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.original",
+    "shots": [
+      "styles/swim-suits/original/front.png",
+      "styles/swim-suits/original/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/original/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-classic",
+    "label": "Classic",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.classic",
+    "shots": [
+      "styles/swim-suits/classic/front.png",
+      "styles/swim-suits/classic/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/classic/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-high-cut",
+    "label": "High-Cut",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.highCut",
+    "shots": [
+      "styles/swim-suits/high-cut/front.png",
+      "styles/swim-suits/high-cut/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/high-cut/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-thong",
+    "label": "Thong",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.thong",
+    "shots": [
+      "styles/swim-suits/thong/front.png",
+      "styles/swim-suits/thong/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/thong/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-plunge",
+    "label": "Plunge",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.plunge",
+    "shots": [
+      "styles/swim-suits/plunge/front.png",
+      "styles/swim-suits/plunge/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/plunge/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-backless",
+    "label": "Backless",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.backless",
+    "shots": [
+      "styles/swim-suits/backless/front.png",
+      "styles/swim-suits/backless/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/backless/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-strapless",
+    "label": "Strapless",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.strapless",
+    "shots": [
+      "styles/swim-suits/strapless/front.png",
+      "styles/swim-suits/strapless/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/strapless/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-monokini",
+    "label": "Monokini",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.monokini",
+    "shots": [
+      "styles/swim-suits/monokini/front.png",
+      "styles/swim-suits/monokini/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/monokini/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-trikini",
+    "label": "Trikini",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.trikini",
+    "shots": [
+      "styles/swim-suits/trikini/front.png",
+      "styles/swim-suits/trikini/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/trikini/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-slingshot",
+    "label": "Slingshot",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.slingshot",
+    "shots": [
+      "styles/swim-suits/slingshot/front.png",
+      "styles/swim-suits/slingshot/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/slingshot/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-cutout",
+    "label": "Cutout",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.cutout",
+    "shots": [
+      "styles/swim-suits/cutout/front.png",
+      "styles/swim-suits/cutout/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/cutout/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-kneeskin",
+    "label": "Kneeskin",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.kneeskin",
+    "shots": [
+      "styles/swim-suits/kneeskin/front.png",
+      "styles/swim-suits/kneeskin/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/kneeskin/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-surf-suit",
+    "label": "Surf Suit",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.surfSuit",
+    "shots": [
+      "styles/swim-suits/surf-suit/front.png",
+      "styles/swim-suits/surf-suit/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/surf-suit/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-wetsuit",
+    "label": "Wetsuit",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.wetsuit",
+    "shots": [
+      "styles/swim-suits/wetsuit/front.png",
+      "styles/swim-suits/wetsuit/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/wetsuit/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-swimdress",
+    "label": "Swimdress",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.swimdress",
+    "shots": [
+      "styles/swim-suits/swimdress/front.png",
+      "styles/swim-suits/swimdress/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/swimdress/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "swim-suits-burkini",
+    "label": "Burkini",
+    "family": "One-piece and full coverage",
+    "group": "swim-suits",
+    "templateID": "garment-maker.one-piece-swimsuit",
+    "styleID": "swimsuit.burkini",
+    "shots": [
+      "styles/swim-suits/burkini/front.png",
+      "styles/swim-suits/burkini/rear.png"
+    ],
+    "sidecar": "styles/swim-suits/burkini/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-cheeky",
+    "label": "Cheeky",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "cheeky",
+    "shots": [
+      "styles/briefs-styles/cheeky/front.png",
+      "styles/briefs-styles/cheeky/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/cheeky/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-brazilian",
+    "label": "Brazilian",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "brazilian",
+    "shots": [
+      "styles/briefs-styles/brazilian/front.png",
+      "styles/briefs-styles/brazilian/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/brazilian/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-thong",
+    "label": "Thong",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "thong",
+    "shots": [
+      "styles/briefs-styles/thong/front.png",
+      "styles/briefs-styles/thong/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/thong/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-g-string",
+    "label": "G-String",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "gString",
+    "shots": [
+      "styles/briefs-styles/g-string/front.png",
+      "styles/briefs-styles/g-string/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/g-string/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-t-back",
+    "label": "T-Back",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "tBack",
+    "shots": [
+      "styles/briefs-styles/t-back/front.png",
+      "styles/briefs-styles/t-back/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/t-back/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-v-string",
+    "label": "V-String",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "vString",
+    "shots": [
+      "styles/briefs-styles/v-string/front.png",
+      "styles/briefs-styles/v-string/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/v-string/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-boyshorts",
+    "label": "Boyshorts",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "boyshorts",
+    "shots": [
+      "styles/briefs-styles/boyshorts/front.png",
+      "styles/briefs-styles/boyshorts/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/boyshorts/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "briefs-styles-square-cut",
+    "label": "Square-Cut Trunks",
+    "family": "Briefs",
+    "group": "briefs-styles",
+    "templateID": "garment-maker.briefs",
+    "styleID": "squareCut",
+    "shots": [
+      "styles/briefs-styles/square-cut/front.png",
+      "styles/briefs-styles/square-cut/rear.png"
+    ],
+    "sidecar": "styles/briefs-styles/square-cut/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "bralette-styles-underwire",
+    "label": "Underwire",
+    "family": "Bralette",
+    "group": "bralette-styles",
+    "templateID": "garment-maker.bralette",
+    "styleID": "swim-top.underwire",
+    "shots": [
+      "styles/bralette-styles/underwire/front.png",
+      "styles/bralette-styles/underwire/rear.png"
+    ],
+    "sidecar": "styles/bralette-styles/underwire/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "bralette-styles-balconette",
+    "label": "Balconette",
+    "family": "Bralette",
+    "group": "bralette-styles",
+    "templateID": "garment-maker.bralette",
+    "styleID": "swim-top.balconette",
+    "shots": [
+      "styles/bralette-styles/balconette/front.png",
+      "styles/bralette-styles/balconette/rear.png"
+    ],
+    "sidecar": "styles/bralette-styles/balconette/settings.json",
+    "status": "captured"
+  }
+]

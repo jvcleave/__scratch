@@ -1,0 +1,49 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {},
+  "settings": {
+    "family": "catalog",
+    "label": "Sagerfrogs 03",
+    "styleID": "sagerfrogs-03",
+    "templateID": "glasses01.spamrakuen_sagerfrogs_glasses_03"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "675a0c294fd8404b6637269d66a7616fe3c64d00b756d3b283594302c8658858",
+      "yaw": 3.1415925
+    },
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "angle.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "d1d9986f6570bbace2b34aa1756751c96b754d279448456014abd5e10946f15b",
+      "yaw": 2.136283
+    }
+  ],
+  "family": "Sagerfrogs glasses",
+  "label": "Sagerfrogs 03",
+  "templateID": "glasses01.spamrakuen_sagerfrogs_glasses_03",
+  "styleID": "sagerfrogs-03",
+  "version": 1
+}

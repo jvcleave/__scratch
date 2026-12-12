@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "briefs",
+    "garment": {
+      "color": [
+        0.23,
+        0.3,
+        0.44
+      ],
+      "components": [
+        "body",
+        "thong"
+      ],
+      "parameters": [
+        "waistbandDepth",
+        3,
+        "looseness",
+        10,
+        "waistHeight",
+        0,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.briefs",
+      "templateVersion": 1
+    },
+    "label": "THONG",
+    "styleID": "thong",
+    "templateID": "garment-maker.briefs"
+  },
+  "shots": [
+    {
+      "center": [
+        3.3721328e-05,
+        0.8694463,
+        0.019537754
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.106490605,
+        0.21298121,
+        0.106490605
+      ],
+      "pixels": 1024,
+      "sha256": "82e568b73193a10a72b1d2e395785869529d5bb248d98cb92ae24c8b014316f9",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        3.3721328e-05,
+        0.8694463,
+        0.019537754
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.106490605,
+        0.21298121,
+        0.106490605
+      ],
+      "pixels": 1024,
+      "sha256": "98c78ec55aed1d9b9969835fc6693e5fc8999898c34f8543f19cac3ebd346959",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Briefs",
+  "label": "Thong",
+  "templateID": "garment-maker.briefs",
+  "styleID": "thong",
+  "version": 1
+}

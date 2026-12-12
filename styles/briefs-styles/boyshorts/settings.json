@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "briefs",
+    "garment": {
+      "color": [
+        0.23,
+        0.3,
+        0.44
+      ],
+      "components": [
+        "body",
+        "boyshorts"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "waistHeight",
+        0,
+        "legCut",
+        0,
+        "waistbandDepth",
+        3
+      ],
+      "pattern": "garment-maker.briefs",
+      "templateVersion": 1
+    },
+    "label": "BOYSHORTS",
+    "styleID": "boyshorts",
+    "templateID": "garment-maker.briefs"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.1606684e-07,
+        0.8411952,
+        0.024304323
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.11348359,
+        0.22696719,
+        0.11348359
+      ],
+      "pixels": 1024,
+      "sha256": "b91a5508788f57f3777bbec336a0936da8581b8843582eae330bb211ca0859f3",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.1606684e-07,
+        0.8411952,
+        0.024304323
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.11348359,
+        0.22696719,
+        0.11348359
+      ],
+      "pixels": 1024,
+      "sha256": "0cdcdde614d9ae2c7e12215b6d9dd1032c3c45e1e521da6f7e10a8da449888df",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Briefs",
+  "label": "Boyshorts",
+  "templateID": "garment-maker.briefs",
+  "styleID": "boyshorts",
+  "version": 1
+}

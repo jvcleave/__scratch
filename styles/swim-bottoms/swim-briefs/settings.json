@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimBriefs"
+      ],
+      "parameters": [
+        "waistHeight",
+        0,
+        "tieLength",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "SWIM BRIEFS",
+    "styleID": "swimBriefs",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        1.1697412e-06,
+        0.89382905,
+        0.02398394
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.109206915,
+        0.21841383,
+        0.109206915
+      ],
+      "pixels": 1024,
+      "sha256": "85780afe6fe338a7a6c3c828b4850d93972090fcc04d8c14ece3b6bfffdf6fe0",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        1.1697412e-06,
+        0.89382905,
+        0.02398394
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.109206915,
+        0.21841383,
+        0.109206915
+      ],
+      "pixels": 1024,
+      "sha256": "f6f1da5a2e3c34dea0fe120cf55f56fb8d60ff85a04911e4b51dd060864824c2",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "Swim Briefs",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "swimBriefs",
+  "version": 1
+}

@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.crossBack"
+      ],
+      "parameters": [
+        "cupDepth",
+        0,
+        "strapEase",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "CROSS-BACK",
+    "styleID": "swim-top.crossBack",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        -7.450581e-09,
+        1.2843761,
+        0.05204283
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.097571954,
+        0.19514391,
+        0.097571954
+      ],
+      "pixels": 1024,
+      "sha256": "0183125700b366abadc3b05f61cc79a55cbd8f94554c4ea650d3b38b7a5132cc",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -7.450581e-09,
+        1.2843761,
+        0.05204283
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.097571954,
+        0.19514391,
+        0.097571954
+      ],
+      "pixels": 1024,
+      "sha256": "7362e9194b89d13b9cd88b3afb72b6085256ca52abc2105e08668f7b434909b5",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Cross-Back",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.crossBack",
+  "version": 1
+}

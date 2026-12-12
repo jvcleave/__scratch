@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.surfSuit"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "SURF SUIT",
+    "styleID": "swimsuit.surfSuit",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        -5.9604645e-08,
+        1.0770442,
+        0.037000272
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.27188903,
+        0.54377806,
+        0.27188903
+      ],
+      "pixels": 1024,
+      "sha256": "906578d033f0b3c675dd1537d7ae12b8e562d326b8132defacd55fdbcdd32b3e",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -5.9604645e-08,
+        1.0770442,
+        0.037000272
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.27188903,
+        0.54377806,
+        0.27188903
+      ],
+      "pixels": 1024,
+      "sha256": "f21d75f85d6e19f90835666240114186fffe7f457b322adc7559877b49f758f2",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Surf Suit",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.surfSuit",
+  "version": 1
+}

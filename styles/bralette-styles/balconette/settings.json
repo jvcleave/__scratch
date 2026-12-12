@@ -1,0 +1,81 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "bralette",
+    "garment": {
+      "color": [
+        0.37,
+        0.21,
+        0.31
+      ],
+      "components": [
+        "body",
+        "swim-top.balconette"
+      ],
+      "parameters": [
+        "waistbandDepth",
+        3,
+        "looseness",
+        10,
+        "strapWidth",
+        0
+      ],
+      "pattern": "garment-maker.bralette",
+      "templateVersion": 1
+    },
+    "label": "BALCONETTE",
+    "styleID": "swim-top.balconette",
+    "templateID": "garment-maker.bralette"
+  },
+  "shots": [
+    {
+      "center": [
+        -7.450581e-09,
+        1.2844753,
+        0.052682195
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.096121594,
+        0.19224319,
+        0.096121594
+      ],
+      "pixels": 1024,
+      "sha256": "8ca94bf0150f26948882e9d439985940f85a5322bdbb1f9212146d9767b37e5f",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -7.450581e-09,
+        1.2844753,
+        0.052682195
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.096121594,
+        0.19224319,
+        0.096121594
+      ],
+      "pixels": 1024,
+      "sha256": "6e58b4986406d207a54594d7e79ca1c634f4a25a3c0fcac0d2235e2352031eb6",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Bralette",
+  "label": "Balconette",
+  "templateID": "garment-maker.bralette",
+  "styleID": "swim-top.balconette",
+  "version": 1
+}

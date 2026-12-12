@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.halter"
+      ],
+      "parameters": [
+        "cupDepth",
+        0,
+        "strapEase",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "HALTER",
+    "styleID": "swim-top.halter",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        7.450581e-09,
+        1.2921629,
+        0.06492534
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.09351713,
+        0.18703426,
+        0.09351713
+      ],
+      "pixels": 1024,
+      "sha256": "6b812c1520f516c3824429786de75e56a645bae89bbc84b311433b4e2901480b",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        7.450581e-09,
+        1.2921629,
+        0.06492534
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.09351713,
+        0.18703426,
+        0.09351713
+      ],
+      "pixels": 1024,
+      "sha256": "2220c66c2861bad52763b9ea64d66c7a433f863a5d18633241ef4c3f2143e52e",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Halter",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.halter",
+  "version": 1
+}

@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.burkini"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "BURKINI",
+    "styleID": "swimsuit.burkini",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        0.77584445,
+        0.04534377
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.34317803,
+        0.68635607,
+        0.34317803
+      ],
+      "pixels": 1024,
+      "sha256": "80b4467c4707a8efedbadcb09dfb5bc11cbf141799181b484ec4f54916b7566c",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        0,
+        0.77584445,
+        0.04534377
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.34317803,
+        0.68635607,
+        0.34317803
+      ],
+      "pixels": 1024,
+      "sha256": "d0cb9e1da4a9f6b9c9c01f75f06b7670f6c8eee2e226958de75ca0539710541b",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Burkini",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.burkini",
+  "version": 1
+}

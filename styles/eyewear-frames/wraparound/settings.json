@@ -1,0 +1,108 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {},
+  "settings": {
+    "eyewear": {
+      "design": {
+        "armWidthMM": 4,
+        "bridgeMM": 18,
+        "details": {
+          "accentColor": [
+            0.68,
+            0.25,
+            0.044
+          ],
+          "browCurveMM": 0,
+          "construction": "wraparound",
+          "cushionMM": 6,
+          "finish": "tortoiseshell",
+          "graphic": "none",
+          "hardware": "rivets",
+          "hardwareColor": [
+            0.65,
+            0.43,
+            0.17
+          ],
+          "hookDropMM": 20,
+          "keyhole": false,
+          "lensEffect": "gradient",
+          "lowerCurveMM": 0,
+          "metalness": 0,
+          "outerLiftMM": 0,
+          "padLengthMM": 6,
+          "padSpacingMM": 0,
+          "profile": "beveled",
+          "roughness": 0.23,
+          "strapWidthMM": 15,
+          "wrapMM": 16
+        },
+        "doubleBridge": false,
+        "frameColor": [
+          0.015,
+          0.021,
+          0.035
+        ],
+        "heightMM": 42,
+        "lensColor": [
+          0.025,
+          0.18,
+          0.46
+        ],
+        "rimMM": 3.5,
+        "shape": "panto",
+        "tint": 50,
+        "tipLengthMM": 24,
+        "version": 2,
+        "widthMM": 49
+      },
+      "fit": {
+        "forwardMM": 0,
+        "heightMM": 0,
+        "tiltDegrees": 5
+      }
+    },
+    "family": "frames",
+    "label": "wraparound",
+    "styleID": "wraparound",
+    "templateID": "eyewear-maker.full-rim"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "acf19edd865021e4df4bf118c0047616b43580b2fabbf33e059b0ba4be5b80a2",
+      "yaw": 3.1415925
+    },
+    {
+      "center": [
+        0,
+        1.5670648,
+        0.060980335
+      ],
+      "filename": "angle.png",
+      "halfExtent": [
+        0.086670235,
+        0.13295817,
+        0.105580196
+      ],
+      "pixels": 1024,
+      "sha256": "8fa6b11309a3794cde9606013dd6a3122a6f14a95c9734f07ce5e80ff5dc7c42",
+      "yaw": 2.136283
+    }
+  ],
+  "family": "Frame constructions",
+  "label": "Wraparound",
+  "templateID": "eyewear-maker.full-rim",
+  "styleID": "wraparound",
+  "version": 1
+}

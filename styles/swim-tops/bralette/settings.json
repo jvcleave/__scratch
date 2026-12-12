@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-top",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-top.bralette"
+      ],
+      "parameters": [
+        "cupDepth",
+        0,
+        "strapEase",
+        0
+      ],
+      "pattern": "garment-maker.swim-top",
+      "templateVersion": 1
+    },
+    "label": "BRALETTE",
+    "styleID": "swim-top.bralette",
+    "templateID": "garment-maker.swim-top"
+  },
+  "shots": [
+    {
+      "center": [
+        0,
+        1.2839713,
+        0.05268643
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.09405488,
+        0.18810976,
+        0.09405488
+      ],
+      "pixels": 1024,
+      "sha256": "8143382a3322dd2eebc90606207b05a998e1196954e52c077bb7c67901a4c939",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        0,
+        1.2839713,
+        0.05268643
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.09405488,
+        0.18810976,
+        0.09405488
+      ],
+      "pixels": 1024,
+      "sha256": "f68e855988b07446dc425224f74a4b5dc188f7e53be83654fb6d8eed36d83468",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Tops",
+  "label": "Bralette",
+  "templateID": "garment-maker.swim-top",
+  "styleID": "swim-top.bralette",
+  "version": 1
+}

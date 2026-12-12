@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.thong"
+      ],
+      "parameters": [
+        "looseness",
+        10,
+        "legCut",
+        0
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "THONG",
+    "styleID": "swimsuit.thong",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        -2.1621585e-05,
+        1.115968,
+        0.03688162
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.16596857,
+        0.33193713,
+        0.16596857
+      ],
+      "pixels": 1024,
+      "sha256": "d3a00841a029d8aed22466ced16398bf81536030b75e420c10ff79bd81053be4",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -2.1621585e-05,
+        1.115968,
+        0.03688162
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.16596857,
+        0.33193713,
+        0.16596857
+      ],
+      "pixels": 1024,
+      "sha256": "5b2b4e878636c6a4a6e51bd88ed4a0feede9e1ebdb760a0c341b657c852249f2",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Thong",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.thong",
+  "version": 1
+}

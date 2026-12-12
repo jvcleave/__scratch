@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "one-piece-swimsuit",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swimsuit.kneeskin"
+      ],
+      "parameters": [
+        "legCut",
+        0,
+        "looseness",
+        10
+      ],
+      "pattern": "garment-maker.one-piece-swimsuit",
+      "templateVersion": 1
+    },
+    "label": "KNEESKIN",
+    "styleID": "swimsuit.kneeskin",
+    "templateID": "garment-maker.one-piece-swimsuit"
+  },
+  "shots": [
+    {
+      "center": [
+        -1.4387071e-05,
+        0.9866878,
+        0.037000272
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.2306087,
+        0.4612174,
+        0.2306087
+      ],
+      "pixels": 1024,
+      "sha256": "6f7b81788ebc7a6d4248acc74f06682896ece736e659980fed1dd5776840685b",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -1.4387071e-05,
+        0.9866878,
+        0.037000272
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.2306087,
+        0.4612174,
+        0.2306087
+      ],
+      "pixels": 1024,
+      "sha256": "7bd3c86febe5fb0b97ebfdbf4cf12c1c2401fdf0fd23d6914559ec4ea552b2fe",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "One-piece and full coverage",
+  "label": "Kneeskin",
+  "templateID": "garment-maker.one-piece-swimsuit",
+  "styleID": "swimsuit.kneeskin",
+  "version": 1
+}

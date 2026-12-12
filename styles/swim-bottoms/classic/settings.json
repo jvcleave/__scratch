@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "swim-bottom.classic"
+      ],
+      "parameters": [
+        "waistHeight",
+        0,
+        "tieLength",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "CLASSIC",
+    "styleID": "swim-bottom.classic",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        -1.4565885e-05,
+        0.88589066,
+        0.024252336
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.10752004,
+        0.21504007,
+        0.10752004
+      ],
+      "pixels": 1024,
+      "sha256": "3e872a283877b354450b281efac8cee95af8d14bd7753f364711ebcdd4f37271",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        -1.4565885e-05,
+        0.88589066,
+        0.024252336
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.10752004,
+        0.21504007,
+        0.10752004
+      ],
+      "pixels": 1024,
+      "sha256": "af47599cac9bb75a9aa98990669b533ba31350a64f52d815eab01b6d4789a232",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "Classic",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "swim-bottom.classic",
+  "version": 1
+}

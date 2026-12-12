@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "cheeky"
+      ],
+      "parameters": [
+        "tieLength",
+        0,
+        "waistHeight",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "CHEEKY",
+    "styleID": "cheeky",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        6.6310167e-06,
+        0.86977684,
+        0.019537538
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.10807679,
+        0.21615358,
+        0.10807679
+      ],
+      "pixels": 1024,
+      "sha256": "825c8b5199718921c2995263ae9940f9df7b530e7f81717f7f6425172248dba9",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        6.6310167e-06,
+        0.86977684,
+        0.019537538
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.10807679,
+        0.21615358,
+        0.10807679
+      ],
+      "pixels": 1024,
+      "sha256": "3d68075fdb5b1668318ea3c1af3a766a4502f9cbada521174febf2dc339353f8",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "Cheeky",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "cheeky",
+  "version": 1
+}

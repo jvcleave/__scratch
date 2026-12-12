@@ -1,0 +1,79 @@
+{
+  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      -45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "swim-bottom",
+    "garment": {
+      "color": [
+        0.025,
+        0.32,
+        0.38
+      ],
+      "components": [
+        "body",
+        "vString"
+      ],
+      "parameters": [
+        "tieLength",
+        0,
+        "waistHeight",
+        0
+      ],
+      "pattern": "garment-maker.swim-bottom",
+      "templateVersion": 1
+    },
+    "label": "V-STRING",
+    "styleID": "vString",
+    "templateID": "garment-maker.swim-bottom"
+  },
+  "shots": [
+    {
+      "center": [
+        7.0482492e-06,
+        0.8698727,
+        0.019463245
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.10505986,
+        0.21011972,
+        0.10505986
+      ],
+      "pixels": 1024,
+      "sha256": "50ff9788e4d7b52723e1732d64c6d554cacbe707c658703a48f9b658ea229671",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        7.0482492e-06,
+        0.8698727,
+        0.019463245
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.10505986,
+        0.21011972,
+        0.10505986
+      ],
+      "pixels": 1024,
+      "sha256": "26b85711662ee867d642ff7c94468f2ac74bde290082a289c93637f4a8344b42",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Swim Bottoms",
+  "label": "V-String",
+  "templateID": "garment-maker.swim-bottom",
+  "styleID": "vString",
+  "version": 1
+}
