@@ -1,5 +1,5 @@
 {
-  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "checkoutRevision": "3d955d6c75aec7a31533e9586ed17cd826e65f35",
   "poseDegrees": {},
   "settings": {
     "eyewear": {
@@ -80,7 +80,7 @@
         0.10592079
       ],
       "pixels": 1024,
-      "sha256": "bc10ebb734d63b50d29994e707af3f217bc307ac1cab41c7300328bceaa5e5e4",
+      "sha256": "38157639049ba153f9c9b3a80ec6159ba3b1fb7765e891124ea88e40d47fd1b1",
       "yaw": 3.1415925
     },
     {
@@ -96,7 +96,7 @@
         0.10592079
       ],
       "pixels": 1024,
-      "sha256": "866a5b1dc9191e61936dcfb3404a859cabadf17401fe87ff7214b6d64f771f32",
+      "sha256": "1c0e47dc6a5013aba15594061f4572f6b71224c9a07727c76ee068772436a363",
       "yaw": 2.136283
     }
   ],

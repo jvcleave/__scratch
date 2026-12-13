@@ -1,5 +1,5 @@
 {
-  "checkoutRevision": "402701e5db9a36a10d80488090d2c8df005f5bd8",
+  "checkoutRevision": "3d955d6c75aec7a31533e9586ed17cd826e65f35",
   "poseDegrees": {
     "upperarm_l": [
       0,
@@ -51,7 +51,7 @@
         0.16596857
       ],
       "pixels": 1024,
-      "sha256": "93f720b9c3aa70f99e93a17ec0fd53c3ff35ccb61a0d7d650fcbe4aa01c5a719",
+      "sha256": "87b2744cf138fad53ed4d959f3276845eb97ba4599a748f5f8f042ba5d47d47d",
       "yaw": 2.9216812
     },
     {
@@ -67,7 +67,7 @@
         0.16596857
       ],
       "pixels": 1024,
-      "sha256": "2013e91ba409772fcb9c86c9494f0dc3d83d477fc89d52251c6c8c98ec6037d9",
+      "sha256": "4e6763822b52bd09b59fe3f88956ba773a5f78925e58a355afae5a4ea947b52a",
       "yaw": 0.21991147
     }
   ],
