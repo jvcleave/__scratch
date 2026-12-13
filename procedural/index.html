@@ -62,6 +62,7 @@ body:has(dialog[open]){overflow:hidden}
 .bar{margin-bottom:13px}
 .bar small{font-size:13px;color:var(--mint);margin-right:5px}
 .icon{font-size:20px;line-height:22px;min-width:40px}
+button:disabled{opacity:.35;cursor:default;color:inherit}
 #stage{justify-content:center;border-radius:7px;overflow:hidden;background:transparent}
 #stage figure{max-width:min(800px,calc(100vh - 188px),85vw)}
 #stage img{height:auto;max-height:calc(100vh - 188px);cursor:zoom-in}
@@ -1300,7 +1301,13 @@ function render(){
  }).join('')
  $('more').textContent=full?'See cuts and poses →':'Back to templates ↑'
 }
+function navigation(entry){
+ return entries.filter(e=>e.primary===entry.primary&&(!gallery.family||entry.category!==gallery.family||e.category===gallery.family))
+}
 function show(entry,angle,mode,fabric){
+ const single=navigation(entry).length<2
+ $('prev').disabled=single
+ $('next').disabled=single
  current={entry,angle:entry.views.includes(angle)?angle:entry.best,mode,fabric}
  const cuts=entries.filter(e=>e.name===entry.name)
  $('cut').replaceChildren(...cuts.map(e=>new Option(e.cut,e.id)))
@@ -1317,7 +1324,8 @@ function show(entry,angle,mode,fabric){
 }
 function step(n){
  const {entry,angle,mode,fabric}=current
- const list=entries.filter(e=>e.primary===entry.primary&&(!gallery.family||entry.category!==gallery.family||e.category===gallery.family))
+ const list=navigation(entry)
+ if(list.length<2)return
  const other=list[(list.indexOf(entry)+list.length+n)%list.length]
  show(other,gallery.angle==='auto'&&angle===entry.best?other.best:angle,mode,fabric)
 }
