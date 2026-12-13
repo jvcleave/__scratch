@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedural wardrobe · Garment Maker</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;background:#13181e;color:#f2f5f7;font:15px/1.45 system-ui,sans-serif;--mint:#a0e8df;--line:#343d47;--light:#b9c5d1}
+body{max-width:1900px;padding:0 clamp(16px,3vw,60px);margin:auto}
+a,button,select{color:inherit;cursor:pointer;text-decoration:none;font:inherit}
+button,select{border:0;border-radius:7px;background:none;padding:7px 12px;white-space:nowrap}
+button:hover,a:hover{color:var(--mint)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+header,nav,.bar,.row,footer,.strip,.title,figcaption,.tools{display:flex;align-items:center;gap:12px}
+header,nav,.bar,footer,.title,figcaption{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:15px 0;font-weight:590}
+header a,footer a{color:var(--mint);font-size:14px}
+.brand{display:flex;gap:10px;align-items:center;letter-spacing:-.01em}
+.brand svg{width:27px;color:var(--mint)}
+h1,h2,h3,figure{margin:0}
+h1{font-size:clamp(30px,3vw,51px);letter-spacing:-.035em;font-weight:650;line-height:1.15}
+.title{margin:24px 0 9px;align-items:baseline}
+.title span,footer,small{color:var(--light)}
+nav{position:sticky;top:0;background:#13181ef7;z-index:2;padding:13px 0 15px;flex-wrap:wrap}
+nav,.bar,.strip,select,button{font-size:14px;font-weight:520}
+.row,.tools{gap:9px;flex-wrap:wrap}
+.strip{padding:3px;gap:2px;border:1px solid var(--line);background:#0d1217;border-radius:10px}
+.strip button{color:var(--light)}
+.strip button:hover{background:#242c34;color:white}
+.strip [aria-pressed=true]{background:#394551;color:white}
+#sections button[aria-pressed=true]{background:var(--mint);color:#102827}
+select,.icon{border:1px solid #404b57;background:#202831;padding:8px 12px}
+select{max-width:100%}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid.paired{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{min-width:0;overflow:hidden;border-radius:11px;display:flex;flex-direction:column;background:#222932;border:1px solid #313a43}
+.card:hover{border-color:var(--mint)}
+.images{display:flex;gap:2px;background:#14191f;align-items:center}
+figure{flex:1;min-width:0}
+img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#343c45}
+figcaption{justify-content:center;color:var(--light);background:#29323b;font-size:13px;padding:5px 10px}
+.name{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:12px 15px 14px;flex:1}
+.name span{min-width:0}
+.name small{display:block;font-size:12px;line-height:1.5;margin-bottom:2px;color:var(--light)}
+.name strong{font-weight:610;font-size:17px;letter-spacing:-.018em}
+.name svg{width:16px;flex-shrink:0;color:var(--mint)}
+h2{letter-spacing:-.02em;font-size:22px;font-weight:610}
+h3{font-size:15px;margin:18px 0 10px}
+section+section{margin-top:28px}
+footer{padding:26px 0 34px;font-size:13px;gap:12px;flex-wrap:wrap}
+footer button{color:var(--mint)}
+dialog{border:1px solid #46505a;color:inherit;background:#161c23;border-radius:14px;padding:14px 18px;margin:auto;width:max-content;max-width:97vw;max-height:97vh}
+dialog::backdrop{background:#06090ded}
+body:has(dialog[open]){overflow:hidden}
+.bar,.tools{gap:12px;flex-wrap:wrap}
+.bar{margin-bottom:13px}
+.bar small{font-size:13px;color:var(--mint);margin-right:5px}
+.icon{font-size:20px;line-height:22px;min-width:40px}
+#stage{justify-content:center;border-radius:7px;overflow:hidden;background:transparent}
+#stage figure{max-width:min(800px,calc(100vh - 188px),85vw)}
+#stage img{height:auto;max-height:calc(100vh - 188px);cursor:zoom-in}
+#stage a:hover figcaption{color:var(--mint)}
+.tools{justify-content:center;margin-top:13px}
+#views{flex-wrap:wrap;justify-content:center}
+#cut{max-width:280px}
+#cut[hidden]{display:none}
+@media(max-width:1150px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}nav{position:static}.tools{gap:6px}.strip button{padding-inline:9px}}
+@media(max-width:840px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.paired{grid-template-columns:1fr}.title{flex-wrap:wrap}.bar{gap:8px}.title span{font-size:13px}.row{gap:6px}#views button{padding:6px}.strip button{font-size:13px}.name strong{font-size:15px}.name{padding:9px 10px}.name svg{display:none}}
+@media(max-width:520px){.title span,header a{font-size:12px}.grid{gap:9px}#stage img{max-height:56vh}.name small{font-size:11px}dialog{padding:10px}.bar .row{flex-wrap:nowrap}#cut{max-width:50vw}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 8a4 4 0 1 1 6 3.5c-2 1-2 1-2 3M15 14.5 3 21a1.5 1.5 0 0 0 .7 2.9h22.6A1.5 1.5 0 0 0 27 21L15 14.5Z"/></svg>Garment Maker</div>
+ <a href="../">All galleries ↗</a>
+</header>
+<div class="title"><h1>Procedural wardrobe</h1><span>12 templates &nbsp;·&nbsp; 8 categories</span></div>
+<nav aria-label="Gallery">
+ <div class="strip" id="sections" role="group" aria-label="Collection"></div>
+ <div class="row">
+  <div class="strip" id="mode" role="group" aria-label="Version"></div>
+  <div class="strip" id="fabric" role="group" aria-label="Material"></div>
+  <select aria-label="Angle" id="camera"><option value="auto">Gallery view</option><option value="front">Front</option><option value="angle">Three-quarter</option><option value="side">Side</option><option value="back">Back</option></select>
+ </div>
+</nav>
+<main><div class="grid">
+<a class="card" href="updated/t-shirt/creator-angle.png"><img alt="T-Shirt" src="updated/t-shirt/creator-angle.png"><div class="name">T-Shirt</div></a>
+<a class="card" href="updated/skirt/creator-angle.png"><img alt="Skirt" src="updated/skirt/creator-angle.png"><div class="name">Skirt</div></a>
+<a class="card" href="updated/trousers/creator-front.png"><img alt="Trousers" src="updated/trousers/creator-front.png"><div class="name">Trousers</div></a>
+<a class="card" href="updated/dress/creator-angle.png"><img alt="Dress" src="updated/dress/creator-angle.png"><div class="name">Dress</div></a>
+<a class="card" href="updated/nightdress/creator-angle.png"><img alt="Nightdress/Chemise" src="updated/nightdress/creator-angle.png"><div class="name">Nightdress/Chemise</div></a>
+<a class="card" href="updated/one-piece-swimsuit/creator-angle.png"><img alt="One-Piece Swimsuit" src="updated/one-piece-swimsuit/creator-angle.png"><div class="name">One-Piece Swimsuit</div></a>
+<a class="card" href="updated/briefs/creator-front.png"><img alt="Briefs" src="updated/briefs/creator-front.png"><div class="name">Briefs</div></a>
+<a class="card" href="updated/camisole/creator-angle.png"><img alt="Camisole" src="updated/camisole/creator-angle.png"><div class="name">Camisole</div></a>
+<a class="card" href="updated/riding-boots/creator-angle.png"><img alt="Riding Boots" src="updated/riding-boots/creator-angle.png"><div class="name">Riding Boots</div></a>
+<a class="card" href="updated/gloves/creator-side.png"><img alt="Full-Finger Gloves" src="updated/gloves/creator-side.png"><div class="name">Full-Finger Gloves</div></a>
+<a class="card" href="updated/brimmed-hat/creator-front.png"><img alt="Brimmed Hat" src="updated/brimmed-hat/creator-front.png"><div class="name">Brimmed Hat</div></a>
+<a class="card" href="updated/lower-face-mask/creator-angle.png"><img alt="Lower-Face Mask" src="updated/lower-face-mask/creator-angle.png"><div class="name">Lower-Face Mask</div></a>
+</div></main>
+<footer><span>Design previews &nbsp;·&nbsp; December 13, 2026</span><button id="more">See cuts and poses →</button></footer>
+<dialog aria-labelledby="title" id="lightbox">
+ <div class="bar">
+  <div><small id="category"></small><h2 id="title"></h2></div>
+  <div class="row">
+   <select id="cut" aria-label="Cut and pose"></select>
+   <button class="icon" id="prev" aria-label="Previous look">←</button>
+   <button class="icon" id="next" aria-label="Next look">→</button>
+   <button class="icon" id="close" aria-label="Close">×</button>
+  </div>
+ </div>
+ <div class="images" id="stage"></div>
+ <div class="tools">
+  <div class="strip" id="views" role="group" aria-label="View"></div>
+  <div class="strip" id="version" role="group" aria-label="Version"></div>
+  <div class="strip" id="material" role="group" aria-label="Material"></div>
+ </div>
+</dialog>
+<script>
+const entries=[
+ {
+  "id": "t-shirt",
+  "name": "T-Shirt",
+  "cut": "Short sleeves",
+  "category": "Tops",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "skirt",
+  "name": "Skirt",
+  "cut": "Straight",
+  "category": "Bottoms",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "skirt_pleats",
+  "name": "Skirt",
+  "cut": "Pleated",
+  "category": "Bottoms",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "skirt_tiers",
+  "name": "Skirt",
+  "cut": "Tiered",
+  "category": "Bottoms",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "trousers",
+  "name": "Trousers",
+  "cut": "Straight leg",
+  "category": "Bottoms",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "dress",
+  "name": "Dress",
+  "cut": "Scoop neck",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "dress_scoop-up",
+  "name": "Dress",
+  "cut": "Scoop · arms raised",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "dress_halter",
+  "name": "Dress",
+  "cut": "Halter · arms down",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "dress_halter-up",
+  "name": "Dress",
+  "cut": "Halter · arms raised",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "nightdress",
+  "name": "Nightdress/Chemise",
+  "cut": "Straps · 35% Looseness",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "nightdress_fitted",
+  "name": "Nightdress/Chemise",
+  "cut": "Fitted · 0% Looseness",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "nightdress_loose",
+  "name": "Nightdress/Chemise",
+  "cut": "Loose · 55% Looseness",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "nightdress_strap",
+  "name": "Nightdress/Chemise",
+  "cut": "1.2 cm straps",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "nightdress_strap-up",
+  "name": "Nightdress/Chemise",
+  "cut": "1.2 cm · arms raised",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "nightdress_halter",
+  "name": "Nightdress/Chemise",
+  "cut": "Halter · 35%, arms down",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "nightdress_halter-up",
+  "name": "Nightdress/Chemise",
+  "cut": "Halter · 35%, arms raised",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "nightdress_halter-loose-up",
+  "name": "Nightdress/Chemise",
+  "cut": "Halter · 45%, raised · unchanged",
+  "category": "Outfits",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "one-piece-swimsuit",
+  "name": "One-Piece Swimsuit",
+  "cut": "Original cut",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "briefs",
+  "name": "Briefs",
+  "cut": "Classic cut",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "camisole",
+  "name": "Camisole",
+  "cut": "Scoop neck",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "camisole_halter",
+  "name": "Camisole",
+  "cut": "Halter · arms down",
+  "category": "Underwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "camisole_halter-up",
+  "name": "Camisole",
+  "cut": "Halter · arms raised",
+  "category": "Underwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "riding-boots",
+  "name": "Riding Boots",
+  "cut": "Knee high",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "gloves",
+  "name": "Full-Finger Gloves",
+  "cut": "Short cuff",
+  "category": "Gloves",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "side"
+ },
+ {
+  "id": "brimmed-hat",
+  "name": "Brimmed Hat",
+  "cut": "Default brim",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "lower-face-mask",
+  "name": "Lower-Face Mask",
+  "cut": "Ear loops",
+  "category": "Masks",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ }
+]
+const byId=new Map(entries.map(e=>[e.id,e]))
+const versions={updated:'Procedural',original:'Original',both:'Side by Side'}
+const materials={creator:'Creator',matte:'Matte'}
+const cameras={front:'Front',angle:'Three-quarter',side:'Side',back:'Back',detail:'Shoulder'}
+const $=id=>document.getElementById(id)
+const modal=$('lightbox')
+const gallery={collection:'templates',mode:'updated',fabric:'creator',angle:'auto'}
+let current
+function select(id,options,value,change){
+ const group=$(id)
+ group.replaceChildren()
+ for(const [key,label] of Object.entries(options)){
+  const b=document.createElement('button')
+  b.textContent=label
+  b.dataset.key=key
+  b.setAttribute('aria-pressed',key===value)
+  b.onclick=()=>{change(key);group.querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
+  group.appendChild(b)
+ }
+}
+function photos(entry,state,large){
+ const angle=state.angle==='auto'?entry.best:state.angle
+ const builds=state.mode==='both'?['original','updated']:[state.mode]
+ return builds.map(build=>{
+  const src=build+'/'+entry.id+'/'+state.fabric+'-'+angle+'.png'
+  const desc=[entry.name,entry.cut,versions[build],cameras[angle],materials[state.fabric]].join(' · ')
+  const img='<img width="800" height="800" style="height:auto" src="'+src+'" alt="'+desc+'">'
+  const caption=state.mode==='both'?'<figcaption>'+versions[build]+'</figcaption>':''
+  return '<figure>'+(large?'<a target="_blank" rel="noopener" href="'+src+'">'+img+caption+'</a>':img+caption)+'</figure>'
+ }).join('')
+}
+function collection(){return entries.filter(e=>e.primary===(gallery.collection==='templates'))}
+function render(){
+ const full=gallery.collection==='templates'
+ select('sections',{templates:'Templates',cuts:'Cuts & poses'},gallery.collection,k=>{gallery.collection=k;render();scrollTo(0,0)})
+ select('mode',versions,gallery.mode,k=>{gallery.mode=k;render()})
+ select('fabric',materials,gallery.fabric,k=>{gallery.fabric=k;render()})
+ const groups=new Map()
+ for(const e of collection()){
+  const key=full?'':e.name
+  if(!groups.has(key))groups.set(key,[])
+  groups.get(key).push(e)
+ }
+ document.querySelector('main').innerHTML=Array.from(groups,([key,list])=>{
+  const cards=list.map(e=>{
+   const sub=full?e.category:e.name
+   const name=full?e.name:e.cut
+   return '<a class="card" href="#'+e.id+'"><div class="images">'+photos(e,gallery,false)+'</div><div class="name"><span><small>'+sub+'</small><strong>'+name+'</strong></span><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div></a>'
+  }).join('')
+  return '<section>'+(key?'<h2>'+key+'</h2>':'')+'<div class="grid'+(gallery.mode==='both'?' paired':'')+'">'+cards+'</div></section>'
+ }).join('')
+ $('more').textContent=full?'See cuts and poses →':'Back to templates ↑'
+}
+function show(entry,angle,mode,fabric){
+ current={entry,angle:entry.views.includes(angle)?angle:entry.best,mode,fabric}
+ const cuts=entries.filter(e=>e.name===entry.name)
+ $('cut').replaceChildren(...cuts.map(e=>new Option(e.cut,e.id)))
+ $('cut').value=entry.id
+ $('cut').hidden=cuts.length<2
+ $('title').textContent=entry.name
+ $('category').textContent=entry.category
+ select('views',Object.fromEntries(entry.views.map(v=>[v,cameras[v]])),current.angle,k=>show(entry,k,mode,fabric))
+ select('version',versions,mode,k=>show(entry,current.angle,k,fabric))
+ select('material',materials,fabric,k=>show(entry,current.angle,mode,k))
+ $('stage').innerHTML=photos(entry,current,true)
+ if(!modal.open){modal.showModal();$('close').focus()}
+ if(location.hash!=='#'+entry.id)history.replaceState(null,'','#'+entry.id)
+}
+function step(n){
+ const {entry,angle,mode,fabric}=current
+ const list=entries.filter(e=>e.primary===entry.primary)
+ const other=list[(list.indexOf(entry)+list.length+n)%list.length]
+ show(other,gallery.angle==='auto'&&angle===entry.best?other.best:angle,mode,fabric)
+}
+function openLink(){
+ const e=byId.get(location.hash.slice(1))
+ if(e)show(e,gallery.angle,gallery.mode,gallery.fabric)
+ else if(modal.open)modal.close()
+}
+$('camera').onchange=e=>{gallery.angle=e.target.value;render()}
+$('more').onclick=()=>{gallery.collection=gallery.collection==='templates'?'cuts':'templates';render();scrollTo(0,0)}
+$('prev').onclick=()=>step(-1)
+$('next').onclick=()=>step(1)
+$('close').onclick=()=>modal.close()
+$('cut').onchange=e=>show(byId.get(e.target.value),current.angle,current.mode,current.fabric)
+modal.onclose=()=>{if(location.hash)history.replaceState(null,'',location.href.split('#')[0])}
+modal.onkeydown=e=>{
+ if(e.target.tagName==='SELECT')return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+}
+modal.onclick=e=>{
+ if(e.target!==modal)return
+ const r=modal.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()
+}
+document.querySelector('main').onclick=e=>{
+ const a=e.target.closest('a.card')
+ if(!a||e.metaKey||e.shiftKey||e.ctrlKey||e.altKey)return
+ e.preventDefault()
+ show(byId.get(a.hash.slice(1)),gallery.angle,gallery.mode,gallery.fabric)
+}
+window.addEventListener('hashchange',openLink)
+render()
+openLink()
+</script>
+</body>
+</html>
