@@ -1,0 +1,87 @@
+{
+  "checkoutRevision": "f1b4309a206dab97ea084b5252bf92af0ade5f71",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      -45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "armholes",
+    "garment": {
+      "bodice": {
+        "depthCM": 11,
+        "strapWidthCM": 1.2
+      },
+      "color": [
+        0.25,
+        0.37,
+        0.18
+      ],
+      "components": [
+        "neckline",
+        "t-shirt.straps",
+        "body",
+        "skirt.a-line"
+      ],
+      "parameters": [
+        "looseness",
+        35,
+        "length",
+        52,
+        "flare",
+        20
+      ],
+      "pattern": "garment-maker.nightdress",
+      "templateVersion": 1
+    },
+    "label": "Nightdress/Chemise · 1.2 cm straps",
+    "styleID": "straps",
+    "templateID": "garment-maker.nightdress"
+  },
+  "shots": [
+    {
+      "center": [
+        2.9802322e-08,
+        0.94403774,
+        0.045444705
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.23621407,
+        0.47242814,
+        0.23621407
+      ],
+      "pixels": 1024,
+      "sha256": "417cdad5724ddbbdc532671e7786fc47e22232869999ea9d699189900335abf1",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        2.9802322e-08,
+        0.94403774,
+        0.045444705
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.23621407,
+        0.47242814,
+        0.23621407
+      ],
+      "pixels": 1024,
+      "sha256": "0a0ecb7363b6cc84fef975d62da190be1c00720f9b37d2e8dc7edf139444b376",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Armhole fit",
+  "label": "Nightdress/Chemise · 1.2 cm straps",
+  "templateID": "garment-maker.nightdress",
+  "styleID": "straps",
+  "version": 1
+}

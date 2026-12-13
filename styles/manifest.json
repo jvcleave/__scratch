@@ -1118,5 +1118,89 @@
     ],
     "sidecar": "styles/bralette-styles/balconette/settings.json",
     "status": "captured"
+  },
+  {
+    "id": "armholes-dress",
+    "label": "Halter Dress",
+    "family": "Armhole fit",
+    "group": "armholes",
+    "templateID": "garment-maker.dress",
+    "styleID": "dress",
+    "shots": [
+      "styles/armholes/dress/front.png",
+      "styles/armholes/dress/rear.png"
+    ],
+    "sidecar": "styles/armholes/dress/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "armholes-camisole",
+    "label": "Halter Camisole",
+    "family": "Armhole fit",
+    "group": "armholes",
+    "templateID": "garment-maker.camisole",
+    "styleID": "camisole",
+    "shots": [
+      "styles/armholes/camisole/front.png",
+      "styles/armholes/camisole/rear.png"
+    ],
+    "sidecar": "styles/armholes/camisole/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "armholes-full-slip",
+    "label": "Halter Full Slip",
+    "family": "Armhole fit",
+    "group": "armholes",
+    "templateID": "garment-maker.full-slip",
+    "styleID": "full-slip",
+    "shots": [
+      "styles/armholes/full-slip/front.png",
+      "styles/armholes/full-slip/rear.png"
+    ],
+    "sidecar": "styles/armholes/full-slip/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "armholes-nightdress",
+    "label": "Halter Nightdress/Chemise",
+    "family": "Armhole fit",
+    "group": "armholes",
+    "templateID": "garment-maker.nightdress",
+    "styleID": "nightdress",
+    "shots": [
+      "styles/armholes/nightdress/front.png",
+      "styles/armholes/nightdress/rear.png"
+    ],
+    "sidecar": "styles/armholes/nightdress/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "armholes-layered",
+    "label": "Dress over Full Slip",
+    "family": "Armhole fit",
+    "group": "armholes",
+    "templateID": "garment-maker.dress",
+    "styleID": "layered",
+    "shots": [
+      "styles/armholes/layered/front.png",
+      "styles/armholes/layered/rear.png"
+    ],
+    "sidecar": "styles/armholes/layered/settings.json",
+    "status": "captured"
+  },
+  {
+    "id": "armholes-straps",
+    "label": "Nightdress/Chemise · 1.2 cm straps",
+    "family": "Armhole fit",
+    "group": "armholes",
+    "templateID": "garment-maker.nightdress",
+    "styleID": "straps",
+    "shots": [
+      "styles/armholes/straps/front.png",
+      "styles/armholes/straps/rear.png"
+    ],
+    "sidecar": "styles/armholes/straps/settings.json",
+    "status": "captured"
   }
 ]

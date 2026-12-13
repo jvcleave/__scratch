@@ -1,0 +1,83 @@
+{
+  "checkoutRevision": "f1b4309a206dab97ea084b5252bf92af0ade5f71",
+  "poseDegrees": {
+    "upperarm_l": [
+      0,
+      -45,
+      0
+    ],
+    "upperarm_r": [
+      0,
+      45,
+      0
+    ]
+  },
+  "settings": {
+    "family": "armholes",
+    "garment": {
+      "color": [
+        0.31,
+        0.22,
+        0.39
+      ],
+      "components": [
+        "neckline",
+        "t-shirt.halter",
+        "body",
+        "skirt.a-line"
+      ],
+      "parameters": [
+        "flare",
+        20,
+        "length",
+        52,
+        "looseness",
+        35
+      ],
+      "pattern": "garment-maker.nightdress",
+      "templateVersion": 1
+    },
+    "label": "Halter Nightdress/Chemise",
+    "styleID": "nightdress",
+    "templateID": "garment-maker.nightdress"
+  },
+  "shots": [
+    {
+      "center": [
+        2.9802322e-08,
+        0.9566522,
+        0.045444705
+      ],
+      "filename": "front.png",
+      "halfExtent": [
+        0.24252132,
+        0.48504263,
+        0.24252132
+      ],
+      "pixels": 1024,
+      "sha256": "3ebb167026a0666b1e7a6837ff6470d45c8e7eb49c27c6a1a8554ce18d6da2b8",
+      "yaw": 2.9216812
+    },
+    {
+      "center": [
+        2.9802322e-08,
+        0.9566522,
+        0.045444705
+      ],
+      "filename": "rear.png",
+      "halfExtent": [
+        0.24252132,
+        0.48504263,
+        0.24252132
+      ],
+      "pixels": 1024,
+      "sha256": "dfb30bb0fa582381d9505a4830743d42a0e32aae7689d60090993c5cfda8ad43",
+      "yaw": 0.21991147
+    }
+  ],
+  "family": "Armhole fit",
+  "label": "Halter Nightdress/Chemise",
+  "templateID": "garment-maker.nightdress",
+  "styleID": "nightdress",
+  "version": 1
+}
