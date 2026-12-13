@@ -47,7 +47,12 @@ figcaption{justify-content:center;color:var(--light);background:#29323b;font-siz
 .name svg{width:16px;flex-shrink:0;color:var(--mint)}
 h2{letter-spacing:-.02em;font-size:22px;font-weight:610}
 h3{font-size:15px;margin:18px 0 10px}
-section+section{margin-top:28px}
+section+section{margin-top:32px}
+section h2{display:flex;align-items:baseline;gap:10px;margin:6px 0 14px}
+section h2 span{font-size:14px;font-weight:480;color:var(--light)}
+section h2:after{content:"";height:1px;align-self:center;flex:1;background:var(--line);margin-left:6px}
+.name small{margin:1px 0 0;color:var(--mint)}
+.name{min-height:67px}
 footer{padding:26px 0 34px;font-size:13px;gap:12px;flex-wrap:wrap}
 footer button{color:var(--mint)}
 dialog{border:1px solid #46505a;color:inherit;background:#161c23;border-radius:14px;padding:14px 18px;margin:auto;width:max-content;max-width:97vw;max-height:97vh}
@@ -68,6 +73,21 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:1150px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}nav{position:static}.tools{gap:6px}.strip button{padding-inline:9px}}
 @media(max-width:840px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.paired{grid-template-columns:1fr}.title{flex-wrap:wrap}.bar{gap:8px}.title span{font-size:13px}.row{gap:6px}#views button{padding:6px}.strip button{font-size:13px}.name strong{font-size:15px}.name{padding:9px 10px}.name svg{display:none}}
 @media(max-width:520px){.title span,header a{font-size:12px}.grid{gap:9px}#stage img{max-height:56vh}.name small{font-size:11px}dialog{padding:10px}.bar .row{flex-wrap:nowrap}#cut{max-width:50vw}}
+@media(max-width:560px){
+ nav>.row{width:100%;justify-content:space-between}
+ nav>.row:last-child #mode{width:100%}
+ #mode button{flex:1}
+ #family{flex:1;min-width:0;width:110px}
+ .bar .row{width:100%;gap:4px}
+ #cut{flex:1;min-width:0;max-width:none}
+ .bar .icon{padding-inline:6px;min-width:32px}
+ .bar #prev{margin-left:auto}
+ .name{min-height:58px}
+ .name strong{overflow-wrap:anywhere}
+ #views{gap:0}
+ #views button{padding-inline:5px}
+}
+@media(max-width:380px){#views button,nav button,.strip button{padding-inline:5px;font-size:12px}select{padding-inline:6px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -75,9 +95,12 @@ body:has(dialog[open]){overflow:hidden}
  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 8a4 4 0 1 1 6 3.5c-2 1-2 1-2 3M15 14.5 3 21a1.5 1.5 0 0 0 .7 2.9h22.6A1.5 1.5 0 0 0 27 21L15 14.5Z"/></svg>Garment Maker</div>
  <a href="../">All galleries ↗</a>
 </header>
-<div class="title"><h1>Procedural wardrobe</h1><span>12 templates &nbsp;·&nbsp; 8 categories</span></div>
+<div class="title"><h1>Procedural wardrobe</h1><span>49 templates &nbsp;·&nbsp; 8 categories &nbsp;·&nbsp; 25 cuts and poses</span></div>
 <nav aria-label="Gallery">
- <div class="strip" id="sections" role="group" aria-label="Collection"></div>
+ <div class="row">
+  <div class="strip" id="sections" role="group" aria-label="Collection"></div>
+  <select aria-label="Category" id="family"></select>
+ </div>
  <div class="row">
   <div class="strip" id="mode" role="group" aria-label="Version"></div>
   <div class="strip" id="fabric" role="group" aria-label="Material"></div>
@@ -85,20 +108,57 @@ body:has(dialog[open]){overflow:hidden}
  </div>
 </nav>
 <main><div class="grid">
-<a class="card" href="updated/t-shirt/creator-angle.png"><img alt="T-Shirt" src="updated/t-shirt/creator-angle.png"><div class="name">T-Shirt</div></a>
-<a class="card" href="updated/skirt/creator-angle.png"><img alt="Skirt" src="updated/skirt/creator-angle.png"><div class="name">Skirt</div></a>
-<a class="card" href="updated/trousers/creator-front.png"><img alt="Trousers" src="updated/trousers/creator-front.png"><div class="name">Trousers</div></a>
-<a class="card" href="updated/dress/creator-angle.png"><img alt="Dress" src="updated/dress/creator-angle.png"><div class="name">Dress</div></a>
-<a class="card" href="updated/nightdress/creator-angle.png"><img alt="Nightdress/Chemise" src="updated/nightdress/creator-angle.png"><div class="name">Nightdress/Chemise</div></a>
-<a class="card" href="updated/one-piece-swimsuit/creator-angle.png"><img alt="One-Piece Swimsuit" src="updated/one-piece-swimsuit/creator-angle.png"><div class="name">One-Piece Swimsuit</div></a>
-<a class="card" href="updated/briefs/creator-front.png"><img alt="Briefs" src="updated/briefs/creator-front.png"><div class="name">Briefs</div></a>
-<a class="card" href="updated/camisole/creator-angle.png"><img alt="Camisole" src="updated/camisole/creator-angle.png"><div class="name">Camisole</div></a>
-<a class="card" href="updated/riding-boots/creator-angle.png"><img alt="Riding Boots" src="updated/riding-boots/creator-angle.png"><div class="name">Riding Boots</div></a>
-<a class="card" href="updated/gloves/creator-side.png"><img alt="Full-Finger Gloves" src="updated/gloves/creator-side.png"><div class="name">Full-Finger Gloves</div></a>
-<a class="card" href="updated/brimmed-hat/creator-front.png"><img alt="Brimmed Hat" src="updated/brimmed-hat/creator-front.png"><div class="name">Brimmed Hat</div></a>
-<a class="card" href="updated/lower-face-mask/creator-angle.png"><img alt="Lower-Face Mask" src="updated/lower-face-mask/creator-angle.png"><div class="name">Lower-Face Mask</div></a>
+<a class="card" href="updated/sweatshirt/creator-angle.png"><img alt="Sweatshirt" loading="lazy" src="updated/sweatshirt/creator-angle.png"><div class="name">Sweatshirt</div></a>
+<a class="card" href="updated/t-shirt/creator-angle.png"><img alt="T-Shirt" loading="lazy" src="updated/t-shirt/creator-angle.png"><div class="name">T-Shirt</div></a>
+<a class="card" href="updated/collared-shirt/creator-angle.png"><img alt="Collared Shirt" loading="lazy" src="updated/collared-shirt/creator-angle.png"><div class="name">Collared Shirt</div></a>
+<a class="card" href="updated/open-front-jacket/creator-angle.png"><img alt="Jacket" loading="lazy" src="updated/open-front-jacket/creator-angle.png"><div class="name">Jacket</div></a>
+<a class="card" href="updated/swim-top/creator-front.png"><img alt="Swim Top" loading="lazy" src="updated/swim-top/creator-front.png"><div class="name">Swim Top</div></a>
+<a class="card" href="updated/pajama-top/creator-angle.png"><img alt="Pajama Top" loading="lazy" src="updated/pajama-top/creator-angle.png"><div class="name">Pajama Top</div></a>
+<a class="card" href="updated/skirt/creator-angle.png"><img alt="Skirt" loading="lazy" src="updated/skirt/creator-angle.png"><div class="name">Skirt</div></a>
+<a class="card" href="updated/trousers/creator-front.png"><img alt="Trousers" loading="lazy" src="updated/trousers/creator-front.png"><div class="name">Trousers</div></a>
+<a class="card" href="updated/swim-bottom/creator-front.png"><img alt="Swim Bottom" loading="lazy" src="updated/swim-bottom/creator-front.png"><div class="name">Swim Bottom</div></a>
+<a class="card" href="updated/pajama-bottoms/creator-front.png"><img alt="Pajama Bottoms" loading="lazy" src="updated/pajama-bottoms/creator-front.png"><div class="name">Pajama Bottoms</div></a>
+<a class="card" href="updated/dress/creator-angle.png"><img alt="Dress" loading="lazy" src="updated/dress/creator-angle.png"><div class="name">Dress</div></a>
+<a class="card" href="updated/jumpsuit/creator-front.png"><img alt="Jumpsuit" loading="lazy" src="updated/jumpsuit/creator-front.png"><div class="name">Jumpsuit</div></a>
+<a class="card" href="updated/overalls/creator-front.png"><img alt="Overalls" loading="lazy" src="updated/overalls/creator-front.png"><div class="name">Overalls</div></a>
+<a class="card" href="updated/bodysuit/creator-angle.png"><img alt="Bodysuit" loading="lazy" src="updated/bodysuit/creator-angle.png"><div class="name">Bodysuit</div></a>
+<a class="card" href="updated/one-piece-swimsuit/creator-angle.png"><img alt="One-Piece Swimsuit" loading="lazy" src="updated/one-piece-swimsuit/creator-angle.png"><div class="name">One-Piece Swimsuit</div></a>
+<a class="card" href="updated/nightdress/creator-angle.png"><img alt="Nightdress/Chemise" loading="lazy" src="updated/nightdress/creator-angle.png"><div class="name">Nightdress/Chemise</div></a>
+<a class="card" href="updated/babydoll/creator-angle.png"><img alt="Babydoll" loading="lazy" src="updated/babydoll/creator-angle.png"><div class="name">Babydoll</div></a>
+<a class="card" href="updated/dressing-gown/creator-angle.png"><img alt="Dressing Gown" loading="lazy" src="updated/dressing-gown/creator-angle.png"><div class="name">Dressing Gown</div></a>
+<a class="card" href="updated/peignoir/creator-angle.png"><img alt="Peignoir" loading="lazy" src="updated/peignoir/creator-angle.png"><div class="name">Peignoir</div></a>
+<a class="card" href="updated/briefs/creator-front.png"><img alt="Briefs" loading="lazy" src="updated/briefs/creator-front.png"><div class="name">Briefs</div></a>
+<a class="card" href="updated/bralette/creator-angle.png"><img alt="Bralette" loading="lazy" src="updated/bralette/creator-angle.png"><div class="name">Bralette</div></a>
+<a class="card" href="updated/camisole/creator-angle.png"><img alt="Camisole" loading="lazy" src="updated/camisole/creator-angle.png"><div class="name">Camisole</div></a>
+<a class="card" href="updated/full-slip/creator-angle.png"><img alt="Full Slip" loading="lazy" src="updated/full-slip/creator-angle.png"><div class="name">Full Slip</div></a>
+<a class="card" href="updated/half-slip/creator-angle.png"><img alt="Half Slip" loading="lazy" src="updated/half-slip/creator-angle.png"><div class="name">Half Slip</div></a>
+<a class="card" href="updated/stockings/creator-angle.png"><img alt="Footed Stockings" loading="lazy" src="updated/stockings/creator-angle.png"><div class="name">Footed Stockings</div></a>
+<a class="card" href="updated/arm-sleeves/creator-front.png"><img alt="Arm Sleeves" loading="lazy" src="updated/arm-sleeves/creator-front.png"><div class="name">Arm Sleeves</div></a>
+<a class="card" href="updated/stiletto-boots/creator-angle.png"><img alt="Stiletto Booties" loading="lazy" src="updated/stiletto-boots/creator-angle.png"><div class="name">Stiletto Booties</div></a>
+<a class="card" href="updated/platform-boots/creator-angle.png"><img alt="Platform Boots" loading="lazy" src="updated/platform-boots/creator-angle.png"><div class="name">Platform Boots</div></a>
+<a class="card" href="updated/ballet-flats/creator-angle.png"><img alt="Ballet Flats" loading="lazy" src="updated/ballet-flats/creator-angle.png"><div class="name">Ballet Flats</div></a>
+<a class="card" href="updated/sneakers/creator-angle.png"><img alt="Sneakers" loading="lazy" src="updated/sneakers/creator-angle.png"><div class="name">Sneakers</div></a>
+<a class="card" href="updated/riding-boots/creator-angle.png"><img alt="Riding Boots" loading="lazy" src="updated/riding-boots/creator-angle.png"><div class="name">Riding Boots</div></a>
+<a class="card" href="updated/boots/creator-angle.png"><img alt="Ankle Boots" loading="lazy" src="updated/boots/creator-angle.png"><div class="name">Ankle Boots</div></a>
+<a class="card" href="updated/sandals/creator-angle.png"><img alt="Sandals" loading="lazy" src="updated/sandals/creator-angle.png"><div class="name">Sandals</div></a>
+<a class="card" href="updated/gloves/creator-side.png"><img alt="Full-Finger Gloves" loading="lazy" src="updated/gloves/creator-side.png"><div class="name">Full-Finger Gloves</div></a>
+<a class="card" href="updated/fingerless/creator-side.png"><img alt="Fingerless Gloves" loading="lazy" src="updated/fingerless/creator-side.png"><div class="name">Fingerless Gloves</div></a>
+<a class="card" href="updated/gauntlets/creator-side.png"><img alt="Gauntlets" loading="lazy" src="updated/gauntlets/creator-side.png"><div class="name">Gauntlets</div></a>
+<a class="card" href="updated/bicycle-helmet/creator-angle.png"><img alt="Bicycle Helmet" loading="lazy" src="updated/bicycle-helmet/creator-angle.png"><div class="name">Bicycle Helmet</div></a>
+<a class="card" href="updated/flat-cap/creator-angle.png"><img alt="Flat Cap" loading="lazy" src="updated/flat-cap/creator-angle.png"><div class="name">Flat Cap</div></a>
+<a class="card" href="updated/newsboy-cap/creator-angle.png"><img alt="Newsboy Cap" loading="lazy" src="updated/newsboy-cap/creator-angle.png"><div class="name">Newsboy Cap</div></a>
+<a class="card" href="updated/sports-visor/creator-angle.png"><img alt="Sports Visor" loading="lazy" src="updated/sports-visor/creator-angle.png"><div class="name">Sports Visor</div></a>
+<a class="card" href="updated/sherpa-hat/creator-front.png"><img alt="Sherpa Hat" loading="lazy" src="updated/sherpa-hat/creator-front.png"><div class="name">Sherpa Hat</div></a>
+<a class="card" href="updated/draped-hood/creator-front.png"><img alt="Draped Hood" loading="lazy" src="updated/draped-hood/creator-front.png"><div class="name">Draped Hood</div></a>
+<a class="card" href="updated/veil/creator-back.png"><img alt="Veil" loading="lazy" src="updated/veil/creator-back.png"><div class="name">Veil</div></a>
+<a class="card" href="updated/beanie/creator-angle.png"><img alt="Beanie" loading="lazy" src="updated/beanie/creator-angle.png"><div class="name">Beanie</div></a>
+<a class="card" href="updated/baseball-cap/creator-angle.png"><img alt="Baseball Cap" loading="lazy" src="updated/baseball-cap/creator-angle.png"><div class="name">Baseball Cap</div></a>
+<a class="card" href="updated/brimmed-hat/creator-front.png"><img alt="Brimmed Hat" loading="lazy" src="updated/brimmed-hat/creator-front.png"><div class="name">Brimmed Hat</div></a>
+<a class="card" href="updated/lower-face-mask/creator-angle.png"><img alt="Lower-Face Mask" loading="lazy" src="updated/lower-face-mask/creator-angle.png"><div class="name">Lower-Face Mask</div></a>
+<a class="card" href="updated/eye-mask/creator-angle.png"><img alt="Eye Mask" loading="lazy" src="updated/eye-mask/creator-angle.png"><div class="name">Eye Mask</div></a>
+<a class="card" href="updated/full-face-mask/creator-angle.png"><img alt="Full-Face Mask" loading="lazy" src="updated/full-face-mask/creator-angle.png"><div class="name">Full-Face Mask</div></a>
 </div></main>
-<footer><span>Design previews &nbsp;·&nbsp; December 13, 2026</span><button id="more">See cuts and poses →</button></footer>
+<footer><span>Original ec0c4c8 &nbsp;·&nbsp; Procedural preview 1d96f98 &nbsp;·&nbsp; December 13, 2026</span><button id="more">See cuts and poses →</button></footer>
 <dialog aria-labelledby="title" id="lightbox">
  <div class="bar">
   <div><small id="category"></small><h2 id="title"></h2></div>
@@ -119,9 +179,127 @@ body:has(dialog[open]){overflow:hidden}
 <script>
 const entries=[
  {
+  "id": "sweatshirt",
+  "name": "Sweatshirt",
+  "cut": "Crew neck",
+  "category": "Tops",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "sweatshirt_hood",
+  "name": "Sweatshirt",
+  "cut": "Hood and kangaroo pocket",
+  "category": "Tops",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "front"
+ },
+ {
   "id": "t-shirt",
   "name": "T-Shirt",
   "cut": "Short sleeves",
+  "category": "Tops",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "collared-shirt",
+  "name": "Collared Shirt",
+  "cut": "Default",
+  "category": "Tops",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "open-front-jacket",
+  "name": "Jacket",
+  "cut": "Open · hip length",
+  "category": "Tops",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "open-front-jacket_long",
+  "name": "Jacket",
+  "cut": "Buttoned longline",
+  "category": "Tops",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "swim-top",
+  "name": "Swim Top",
+  "cut": "Halter",
+  "category": "Tops",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "swim-top_sport",
+  "name": "Swim Top",
+  "cut": "Sport",
+  "category": "Tops",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "pajama-top",
+  "name": "Pajama Top",
+  "cut": "Default",
   "category": "Tops",
   "primary": true,
   "views": [
@@ -179,6 +357,62 @@ const entries=[
   "id": "trousers",
   "name": "Trousers",
   "cut": "Straight leg",
+  "category": "Bottoms",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "trousers_joggers",
+  "name": "Trousers",
+  "cut": "Joggers with pockets",
+  "category": "Bottoms",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "swim-bottom",
+  "name": "Swim Bottom",
+  "cut": "Side ties",
+  "category": "Bottoms",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "swim-bottom_shorts",
+  "name": "Swim Bottom",
+  "cut": "Swim shorts",
+  "category": "Bottoms",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "pajama-bottoms",
+  "name": "Pajama Bottoms",
+  "cut": "Default",
   "category": "Bottoms",
   "primary": true,
   "views": [
@@ -248,6 +482,62 @@ const entries=[
    "detail"
   ],
   "best": "detail"
+ },
+ {
+  "id": "jumpsuit",
+  "name": "Jumpsuit",
+  "cut": "Default",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "overalls",
+  "name": "Overalls",
+  "cut": "Default",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "bodysuit",
+  "name": "Bodysuit",
+  "cut": "Default",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "one-piece-swimsuit",
+  "name": "One-Piece Swimsuit",
+  "cut": "Original cut",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
  },
  {
   "id": "nightdress",
@@ -370,9 +660,37 @@ const entries=[
   "best": "detail"
  },
  {
-  "id": "one-piece-swimsuit",
-  "name": "One-Piece Swimsuit",
-  "cut": "Original cut",
+  "id": "babydoll",
+  "name": "Babydoll",
+  "cut": "Default",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "dressing-gown",
+  "name": "Dressing Gown",
+  "cut": "Default",
+  "category": "Outfits",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "peignoir",
+  "name": "Peignoir",
+  "cut": "Default",
   "category": "Outfits",
   "primary": true,
   "views": [
@@ -396,6 +714,34 @@ const entries=[
    "back"
   ],
   "best": "front"
+ },
+ {
+  "id": "bralette",
+  "name": "Bralette",
+  "cut": "Sport",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "bralette_bandeau",
+  "name": "Bralette",
+  "cut": "Bandeau",
+  "category": "Underwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
  },
  {
   "id": "camisole",
@@ -443,9 +789,208 @@ const entries=[
   "best": "detail"
  },
  {
+  "id": "full-slip",
+  "name": "Full Slip",
+  "cut": "Straps",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "full-slip_halter",
+  "name": "Full Slip",
+  "cut": "Halter · arms down",
+  "category": "Underwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "full-slip_halter-up",
+  "name": "Full Slip",
+  "cut": "Halter · arms raised",
+  "category": "Underwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back",
+   "detail"
+  ],
+  "best": "detail"
+ },
+ {
+  "id": "half-slip",
+  "name": "Half Slip",
+  "cut": "Straight",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "half-slip_tiers",
+  "name": "Half Slip",
+  "cut": "Tiered",
+  "category": "Underwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "stockings",
+  "name": "Footed Stockings",
+  "cut": "Default",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "arm-sleeves",
+  "name": "Arm Sleeves",
+  "cut": "Default",
+  "category": "Underwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "stiletto-boots",
+  "name": "Stiletto Booties",
+  "cut": "Default",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "platform-boots",
+  "name": "Platform Boots",
+  "cut": "Default",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "ballet-flats",
+  "name": "Ballet Flats",
+  "cut": "Default",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "sneakers",
+  "name": "Sneakers",
+  "cut": "Default",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
   "id": "riding-boots",
   "name": "Riding Boots",
   "cut": "Knee high",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "riding-boots_turned",
+  "name": "Riding Boots",
+  "cut": "Turned cuff",
+  "category": "Shoes",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "boots",
+  "name": "Ankle Boots",
+  "cut": "Default",
+  "category": "Shoes",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "sandals",
+  "name": "Sandals",
+  "cut": "Default",
   "category": "Shoes",
   "primary": true,
   "views": [
@@ -471,6 +1016,174 @@ const entries=[
   "best": "side"
  },
  {
+  "id": "fingerless",
+  "name": "Fingerless Gloves",
+  "cut": "Default",
+  "category": "Gloves",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "side"
+ },
+ {
+  "id": "gauntlets",
+  "name": "Gauntlets",
+  "cut": "Default",
+  "category": "Gloves",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "side"
+ },
+ {
+  "id": "bicycle-helmet",
+  "name": "Bicycle Helmet",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "flat-cap",
+  "name": "Flat Cap",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "newsboy-cap",
+  "name": "Newsboy Cap",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "sports-visor",
+  "name": "Sports Visor",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "sherpa-hat",
+  "name": "Sherpa Hat",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "draped-hood",
+  "name": "Draped Hood",
+  "cut": "Raised",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "front"
+ },
+ {
+  "id": "draped-hood_lowered",
+  "name": "Draped Hood",
+  "cut": "Lowered",
+  "category": "Headwear",
+  "primary": false,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "veil",
+  "name": "Veil",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "back"
+ },
+ {
+  "id": "beanie",
+  "name": "Beanie",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "baseball-cap",
+  "name": "Baseball Cap",
+  "cut": "Default",
+  "category": "Headwear",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
   "id": "brimmed-hat",
   "name": "Brimmed Hat",
   "cut": "Default brim",
@@ -488,6 +1201,34 @@ const entries=[
   "id": "lower-face-mask",
   "name": "Lower-Face Mask",
   "cut": "Ear loops",
+  "category": "Masks",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "eye-mask",
+  "name": "Eye Mask",
+  "cut": "Default",
+  "category": "Masks",
+  "primary": true,
+  "views": [
+   "front",
+   "angle",
+   "side",
+   "back"
+  ],
+  "best": "angle"
+ },
+ {
+  "id": "full-face-mask",
+  "name": "Full-Face Mask",
+  "cut": "Default",
   "category": "Masks",
   "primary": true,
   "views": [
@@ -525,30 +1266,37 @@ function photos(entry,state,large){
  return builds.map(build=>{
   const src=build+'/'+entry.id+'/'+state.fabric+'-'+angle+'.png'
   const desc=[entry.name,entry.cut,versions[build],cameras[angle],materials[state.fabric]].join(' · ')
-  const img='<img width="800" height="800" style="height:auto" src="'+src+'" alt="'+desc+'">'
+  const img='<img '+(large?'':'loading="lazy" ')+'width="800" height="800" style="height:auto" src="'+src+'" alt="'+desc+'">'
   const caption=state.mode==='both'?'<figcaption>'+versions[build]+'</figcaption>':''
   return '<figure>'+(large?'<a target="_blank" rel="noopener" href="'+src+'">'+img+caption+'</a>':img+caption)+'</figure>'
  }).join('')
 }
-function collection(){return entries.filter(e=>e.primary===(gallery.collection==='templates'))}
+function collection(){
+ return entries.filter(e=>e.primary===(gallery.collection==='templates')&&(!gallery.family||e.category===gallery.family))
+}
 function render(){
  const full=gallery.collection==='templates'
  select('sections',{templates:'Templates',cuts:'Cuts & poses'},gallery.collection,k=>{gallery.collection=k;render();scrollTo(0,0)})
  select('mode',versions,gallery.mode,k=>{gallery.mode=k;render()})
  select('fabric',materials,gallery.fabric,k=>{gallery.fabric=k;render()})
+ const families=[...new Set(entries.filter(e=>e.primary===full).map(e=>e.category))]
+ if(!families.includes(gallery.family))gallery.family=''
+ $('family').replaceChildren(new Option('All categories',''),...families.map(f=>new Option(f,f)))
+ $('family').value=gallery.family
  const groups=new Map()
  for(const e of collection()){
-  const key=full?'':e.name
+  const key=full?e.category:e.name
   if(!groups.has(key))groups.set(key,[])
   groups.get(key).push(e)
  }
  document.querySelector('main').innerHTML=Array.from(groups,([key,list])=>{
   const cards=list.map(e=>{
-   const sub=full?e.category:e.name
+   const count=entries.filter(other=>other.name===e.name&&!other.primary).length
+   const sub=full?(count?count+' more '+(count===1?'look':'looks'):''):e.category
    const name=full?e.name:e.cut
-   return '<a class="card" href="#'+e.id+'"><div class="images">'+photos(e,gallery,false)+'</div><div class="name"><span><small>'+sub+'</small><strong>'+name+'</strong></span><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div></a>'
+   return '<a class="card" href="#'+e.id+'"><div class="images">'+photos(e,gallery,false)+'</div><div class="name"><span><strong>'+name+'</strong>'+(sub?'<small>'+sub+'</small>':'')+'</span><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div></a>'
   }).join('')
-  return '<section>'+(key?'<h2>'+key+'</h2>':'')+'<div class="grid'+(gallery.mode==='both'?' paired':'')+'">'+cards+'</div></section>'
+  return '<section><h2>'+key+' <span>'+list.length+'</span></h2>'+'<div class="grid'+(gallery.mode==='both'?' paired':'')+'">'+cards+'</div></section>'
  }).join('')
  $('more').textContent=full?'See cuts and poses →':'Back to templates ↑'
 }
@@ -569,7 +1317,7 @@ function show(entry,angle,mode,fabric){
 }
 function step(n){
  const {entry,angle,mode,fabric}=current
- const list=entries.filter(e=>e.primary===entry.primary)
+ const list=entries.filter(e=>e.primary===entry.primary&&(!gallery.family||entry.category!==gallery.family||e.category===gallery.family))
  const other=list[(list.indexOf(entry)+list.length+n)%list.length]
  show(other,gallery.angle==='auto'&&angle===entry.best?other.best:angle,mode,fabric)
 }
@@ -578,6 +1326,7 @@ function openLink(){
  if(e)show(e,gallery.angle,gallery.mode,gallery.fabric)
  else if(modal.open)modal.close()
 }
+$('family').onchange=e=>{gallery.family=e.target.value;render();scrollTo(0,0)}
 $('camera').onchange=e=>{gallery.angle=e.target.value;render()}
 $('more').onclick=()=>{gallery.collection=gallery.collection==='templates'?'cuts':'templates';render();scrollTo(0,0)}
 $('prev').onclick=()=>step(-1)
