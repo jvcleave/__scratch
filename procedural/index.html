@@ -60,141 +60,737 @@ body:has(dialog[open]){overflow:hidden}
  .bar .row{width:100%}#close{margin-left:auto}
  #tools select{flex:1;min-width:0}
 }
+#filters{width:100%}
+#choices{width:100%}
+#template{margin-right:auto;max-width:100%}
+.name small{display:block;margin-top:2px;letter-spacing:0}
+.name div{min-width:0;overflow-wrap:anywhere}
+#title{overflow-wrap:anywhere}
+@media(max-width:560px){
+ #template{width:100%}
+ #choices select:not(#template){flex:1;min-width:0}
+ .name small{font-size:12px}
+ #title{font-size:16px}
+ #photo{width:min(80vw,calc(100dvh - 246px))}
+}
 </style>
 <header>
  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 8a4 4 0 1 1 6 3.5c-2 1-2 1-2 3M15 14.5 3 21a1.5 1.5 0 0 0 .7 2.9h22.6A1.5 1.5 0 0 0 27 21L15 14.5Z"/></svg>Character Creator</div>
-<span id="count" aria-live="polite">27 looks</span>
+<span id="count" aria-live="polite">225 looks</span>
 </header>
 <h1>Native geometry</h1>
 <nav aria-label="Gallery">
  <div class="row" id="filters">
-  <button data-group="all">All looks</button><button data-group="tops">Swim Tops and Camisole</button>
-  <button data-group="fabric">Fabric and sleeves</button><button data-group="footwear">Footwear</button>
-  <button data-group="accessories">Accessories</button><button data-group="eyewear">Eyewear Maker</button>
+<button data-group="all">All looks</button>
+  <button data-group="shirts">Tops</button>
+  <button data-group="bottoms">Bottoms</button>
+  <button data-group="outfits">Outfits</button>
+  <button data-group="underwear">Underwear</button>
+  <button data-group="shoes">Shoes</button>
+  <button data-group="hands">Gloves</button>
+  <button data-group="headwear">Headwear</button>
+  <button data-group="masks">Masks</button>
+  <button data-group="eyewear">Eyewear Maker</button>
  </div>
- <div class="row">
+ <div class="row" id="choices">
+  <select aria-label="Template or review group" id="template"><option value="all">All templates</option><optgroup label="Tops"><option value="template-sweatshirt">Sweatshirt (3)</option><option value="template-t-shirt">T-Shirt (9)</option><option value="template-collared-shirt">Collared Shirt (2)</option><option value="template-open-front-jacket">Jacket (3)</option><option value="swim-tops">Swim Top (15)</option><option value="template-pajama-top">Pajama Top (2)</option></optgroup><optgroup label="Bottoms"><option value="template-skirt">Skirt (6)</option><option value="template-trousers">Trousers (7)</option><option value="swim-bottoms">Swim Bottom (20)</option><option value="template-pajama-bottoms">Pajama Bottoms (4)</option></optgroup><optgroup label="Outfits"><option value="template-dress">Dress (15)</option><option value="template-jumpsuit">Jumpsuit (5)</option><option value="template-overalls">Overalls (4)</option><option value="template-bodysuit">Bodysuit (3)</option><option value="swim-suits">One-Piece Swimsuit (16)</option><option value="template-nightdress">Nightdress/Chemise (13)</option><option value="template-babydoll">Babydoll (1)</option><option value="template-dressing-gown">Dressing Gown (1)</option><option value="template-peignoir">Peignoir (1)</option></optgroup><optgroup label="Underwear"><option value="briefs-styles">Briefs (9)</option><option value="bralette-styles">Bralette (5)</option><option value="template-camisole">Camisole (9)</option><option value="template-full-slip">Full Slip (9)</option><option value="template-half-slip">Half Slip (6)</option><option value="template-stockings">Footed Stockings (5)</option><option value="template-arm-sleeves">Arm Sleeves (3)</option></optgroup><optgroup label="Shoes"><option value="template-stiletto-boots">Stiletto Booties (1)</option><option value="template-platform-boots">Platform Boots (1)</option><option value="template-ballet-flats">Ballet Flats (5)</option><option value="template-sneakers">Sneakers (2)</option><option value="template-riding-boots">Riding Boots (3)</option><option value="template-boots">Ankle Boots (1)</option><option value="template-sandals">Sandals (2)</option></optgroup><optgroup label="Gloves"><option value="template-gloves">Full-Finger Gloves (1)</option><option value="template-fingerless">Fingerless Gloves (1)</option><option value="template-gauntlets">Gauntlets (2)</option></optgroup><optgroup label="Headwear"><option value="template-bicycle-helmet">Bicycle Helmet (1)</option><option value="template-flat-cap">Flat Cap (1)</option><option value="template-newsboy-cap">Newsboy Cap (1)</option><option value="template-sports-visor">Sports Visor (1)</option><option value="template-sherpa-hat">Sherpa Hat (1)</option><option value="template-draped-hood">Draped Hood (3)</option><option value="template-veil">Veil (1)</option><option value="template-beanie">Beanie (1)</option><option value="template-baseball-cap">Baseball Cap (1)</option><option value="template-brimmed-hat">Brimmed Hat (1)</option></optgroup><optgroup label="Masks"><option value="template-lower-face-mask">Lower-Face Mask (1)</option><option value="template-eye-mask">Eye Mask (1)</option><option value="template-full-face-mask">Full-Face Mask (1)</option></optgroup><optgroup label="Review groups"><option value="tops">Swim Tops and Camisole</option><option value="fabric">Fabric and sleeves</option><option value="footwear">Riding Boots and Sneakers</option><option value="frames">Frames and accessories</option><option value="accessories">Eye Mask and Gloves</option><option value="pair">Underwire and Balconette</option></optgroup></select>
   <select aria-label="Material" id="material"><option value="matte">Matte</option><option value="creator">Creator</option></select>
   <select aria-label="Gallery view" id="camera"><option value="auto">Gallery view</option><option value="pair">Front + back</option><option value="front">Front</option><option value="angle">Three-quarter</option><option value="side">Side</option><option value="back">Back</option><option value="isolated">Isolated</option><option value="profile">Isolated angle</option><option value="inside">Interior</option><option value="wire">Wireframe</option></select>
  </div>
 </nav>
 <p id="notice" hidden>This selection is outside the current gallery. Showing all native looks.</p>
 <main>
-<section data-group="tops"><h2>Swim Tops and Camisole <span>16</span></h2><div class="grid">
- <a class="card" href="#camisole_straps" data-base="tops/cups/camisole_straps" data-angle="angle">
-  <div class="images"><img loading="lazy" src="tops/cups/camisole_straps/matte-angle.png" alt="Camisole"></div>
-  <div class="name">Camisole<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<section data-group="shirts"><h2>Tops <span>34</span></h2><div class="grid">
+<a class="card" href="#sweatshirt" data-base="updated/sweatshirt" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sweatshirt<small>Crew neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-underwire" data-base="tops/cups/swim-top_style-underwire" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-underwire/matte-front.png" alt="Underwire"></div>
-  <div class="name">Underwire<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#sweatshirt_hood" data-base="updated/sweatshirt_hood" data-angle="front" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sweatshirt<small>Hood and kangaroo pocket</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-balconette" data-base="tops/cups/swim-top_style-balconette" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-balconette/matte-front.png" alt="Balconette"></div>
-  <div class="name">Balconette<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#sweatshirt_short" data-base="updated/sweatshirt_short" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sweatshirt<small>Shortened sleeves</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-bralette" data-base="tops/cups/swim-top_style-bralette" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-bralette/matte-front.png" alt="Bralette"></div>
-  <div class="name">Bralette<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt" data-base="fabric/relaxed/t-shirt" data-angle="angle" data-details="{&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;hem&quot;:&quot;Hem&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;cap&quot;:&quot;Sleeve cap&quot;,&quot;underarm&quot;:&quot;Underarm&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Crew neck · short sleeves</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top" data-base="tops/cups/swim-top" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top/matte-front.png" alt="Triangle"></div>
-  <div class="name">Triangle<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_crew" data-base="updated/t-shirt_crew" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Crew neck · sleeveless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-sliding" data-base="tops/cups/swim-top_style-sliding" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-sliding/matte-front.png" alt="Sliding Triangle"></div>
-  <div class="name">Sliding Triangle<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_scoop" data-base="updated/t-shirt_scoop" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Scoop neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-micro" data-base="tops/cups/swim-top_style-micro" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-micro/matte-front.png" alt="Micro"></div>
-  <div class="name">Micro<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_vneck" data-base="updated/t-shirt_vneck" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>V-neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-halter" data-base="tops/cups/swim-top_style-halter" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-halter/matte-front.png" alt="Halter"></div>
-  <div class="name">Halter<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_straps" data-base="updated/t-shirt_straps" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Strap top</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-scoop" data-base="tops/cups/swim-top_style-scoop" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-scoop/matte-front.png" alt="Scoop Neck"></div>
-  <div class="name">Scoop Neck<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_halter" data-base="updated/t-shirt_halter" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Halter</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-plunge" data-base="tops/cups/swim-top_style-plunge" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-plunge/matte-front.png" alt="Plunge"></div>
-  <div class="name">Plunge<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_strapless" data-base="updated/t-shirt_strapless" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Strapless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_sport" data-base="tops/cups/swim-top_sport" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_sport/matte-front.png" alt="Sport"></div>
-  <div class="name">Sport<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_keyhole" data-base="updated/t-shirt_keyhole" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Keyhole</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-bandeau" data-base="tops/cups/swim-top_style-bandeau" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-bandeau/matte-front.png" alt="Bandeau"></div>
-  <div class="name">Bandeau<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#t-shirt_cropped" data-base="updated/t-shirt_cropped" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>T-Shirt<small>Cropped</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-one-shoulder" data-base="tops/cups/swim-top_style-one-shoulder" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-one-shoulder/matte-front.png" alt="One-Shoulder"></div>
-  <div class="name">One-Shoulder<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#collared-shirt" data-base="updated/collared-shirt" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Collared Shirt<small>Plain front</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-cross-back" data-base="tops/cups/swim-top_style-cross-back" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-cross-back/matte-front.png" alt="Cross-Back"></div>
-  <div class="name">Cross-Back<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#collared-shirt_pocket" data-base="updated/collared-shirt_pocket" data-angle="front" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Collared Shirt<small>Chest pocket</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-tankini" data-base="tops/cups/swim-top_style-tankini" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-tankini/matte-front.png" alt="Tankini"></div>
-  <div class="name">Tankini<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#open-front-jacket" data-base="updated/open-front-jacket" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jacket<small>Open · hip length</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#swim-top_style-rash-guard" data-base="tops/cups/swim-top_style-rash-guard" data-angle="front">
-  <div class="images"><img loading="lazy" src="tops/cups/swim-top_style-rash-guard/matte-front.png" alt="Rash Guard"></div>
-  <div class="name">Rash Guard<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#open-front-jacket_long" data-base="updated/open-front-jacket_long" data-angle="front" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jacket<small>Buttoned longline</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-</div></section>
-<section data-group="fabric"><h2>Fabric and sleeves <span>2</span></h2><div class="grid">
- <a class="card" href="#skirt_tiers" data-base="fabric/relaxed/skirt_tiers" data-angle="angle">
-  <div class="images"><img loading="lazy" src="fabric/relaxed/skirt_tiers/matte-angle.png" alt="Tiered Skirt"></div>
-  <div class="name">Tiered Skirt<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#open-front-jacket_utility" data-base="updated/open-front-jacket_utility" data-angle="front" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jacket<small>Zipped · thigh length, utility collar and flaps</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#t-shirt" data-base="fabric/relaxed/t-shirt" data-angle="angle">
-  <div class="images"><img loading="lazy" src="fabric/relaxed/t-shirt/matte-angle.png" alt="T-Shirt"></div>
-  <div class="name">T-Shirt<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top" data-base="tops/cups/swim-top" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Triangle</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-</div></section>
-<section data-group="footwear"><h2>Footwear <span>5</span></h2><div class="grid">
- <a class="card" href="#riding-boots" data-base="footwear/new/riding-boots" data-angle="angle">
-  <div class="images"><img loading="lazy" src="footwear/new/riding-boots/matte-angle.png" alt="Riding Boots · Knee"></div>
-  <div class="name">Riding Boots · Knee<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_style-sliding" data-base="tops/cups/swim-top_style-sliding" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Sliding Triangle</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#riding-boots_turned" data-base="footwear/new/riding-boots_turned" data-angle="angle">
-  <div class="images"><img loading="lazy" src="footwear/new/riding-boots_turned/matte-angle.png" alt="Riding Boots · Turned cuff"></div>
-  <div class="name">Riding Boots · Turned cuff<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_style-halter" data-base="tops/cups/swim-top_style-halter" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Halter</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#riding-boots_calf" data-base="footwear/new/riding-boots_calf" data-angle="angle">
-  <div class="images"><img loading="lazy" src="footwear/new/riding-boots_calf/matte-angle.png" alt="Riding Boots · Calf"></div>
-  <div class="name">Riding Boots · Calf<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_style-bandeau" data-base="tops/cups/swim-top_style-bandeau" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Bandeau</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#sneakers" data-base="footwear/new/sneakers" data-angle="angle">
-  <div class="images"><img loading="lazy" src="footwear/new/sneakers/matte-angle.png" alt="Sneakers"></div>
-  <div class="name">Sneakers<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_sport" data-base="tops/cups/swim-top_sport" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Sport</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#sneakers_laces" data-base="footwear/new/sneakers_laces" data-angle="angle">
-  <div class="images"><img loading="lazy" src="footwear/new/sneakers_laces/matte-angle.png" alt="Sneakers · Laced"></div>
-  <div class="name">Sneakers · Laced<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_style-micro" data-base="tops/cups/swim-top_style-micro" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Micro</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-</div></section>
-<section data-group="accessories"><h2>Accessories <span>2</span></h2><div class="grid">
- <a class="card" href="#eye-mask" data-base="accessories/new/eye-mask" data-angle="angle">
-  <div class="images"><img loading="lazy" src="accessories/new/eye-mask/matte-angle.png" alt="Eye Mask"></div>
-  <div class="name">Eye Mask<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_style-underwire" data-base="tops/cups/swim-top_style-underwire" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Underwire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#gloves" data-base="accessories/new/gloves" data-angle="angle">
-  <div class="images"><img loading="lazy" src="accessories/new/gloves/matte-angle.png" alt="Full-Finger Gloves"></div>
-  <div class="name">Full-Finger Gloves<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#swim-top_style-balconette" data-base="tops/cups/swim-top_style-balconette" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Balconette</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-bralette" data-base="tops/cups/swim-top_style-bralette" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Bralette</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-scoop" data-base="tops/cups/swim-top_style-scoop" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Scoop Neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-plunge" data-base="tops/cups/swim-top_style-plunge" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Plunge</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-one-shoulder" data-base="tops/cups/swim-top_style-one-shoulder" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>One-Shoulder</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-cross-back" data-base="tops/cups/swim-top_style-cross-back" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Cross-Back</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-tankini" data-base="tops/cups/swim-top_style-tankini" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Tankini</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-top_style-rash-guard" data-base="tops/cups/swim-top_style-rash-guard" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Top<small>Rash Guard</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#pajama-top" data-base="updated/pajama-top" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Pajama Top<small>Plain front</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#pajama-top_pocket" data-base="updated/pajama-top_pocket" data-angle="front" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Pajama Top<small>Chest pocket</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 </div></section>
-<section data-group="eyewear"><h2>Eyewear Maker <span>2</span></h2><div class="grid">
- <a class="card" href="#cat-eye" data-base="accessories/new/cat-eye" data-angle="angle">
-  <div class="images"><img loading="lazy" src="accessories/new/cat-eye/matte-angle.png" alt="Cat-eye"></div>
-  <div class="name">Cat-eye<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<section data-group="bottoms"><h2>Bottoms <span>37</span></h2><div class="grid">
+<a class="card" href="#skirt" data-base="updated/skirt" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Skirt<small>Straight</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
- <a class="card" href="#cat-eye_rivets" data-base="accessories/new/cat-eye_rivets" data-angle="angle">
-  <div class="images"><img loading="lazy" src="accessories/new/cat-eye_rivets/matte-angle.png" alt="Cat-eye with rivets"></div>
-  <div class="name">Cat-eye with rivets<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+<a class="card" href="#skirt_pleats" data-base="updated/skirt_pleats" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Skirt<small>Pleated</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#skirt_tiers" data-base="fabric/relaxed/skirt_tiers" data-angle="angle" data-details="{&quot;hem&quot;:&quot;Hem&quot;,&quot;waist&quot;:&quot;Waistband&quot;,&quot;upper&quot;:&quot;First tier seam&quot;,&quot;lower&quot;:&quot;Second tier seam&quot;,&quot;below&quot;:&quot;From below&quot;}">
+  <div class="images"></div><div class="name"><div>Skirt<small>Tiered</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#skirt_a-line" data-base="updated/skirt_a-line" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Skirt<small>A-line</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#skirt_asymmetric" data-base="updated/skirt_asymmetric" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Skirt<small>Asymmetric</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#skirt_ruffled" data-base="updated/skirt_ruffled" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Skirt<small>Ruffled</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers" data-base="updated/trousers" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Straight leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers_joggers" data-base="updated/trousers_joggers" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Joggers with pockets</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers_tapered" data-base="updated/trousers_tapered" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Tapered leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers_wide" data-base="updated/trousers_wide" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Wide leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers_cargo-left" data-base="updated/trousers_cargo-left" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Left cargo pocket</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers_cargo-right" data-base="updated/trousers_cargo-right" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Right cargo pocket</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#trousers_cargo-pair" data-base="updated/trousers_cargo-pair" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Trousers<small>Paired cargo pockets, fly and belt loops</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom" data-base="updated/swim-bottom" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Tie-Side</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-string" data-base="updated/swim-bottom_style-string" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>String</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-classic" data-base="updated/swim-bottom_style-classic" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Classic</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-low-rise" data-base="updated/swim-bottom_style-low-rise" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Low-Rise</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-high-cut" data-base="updated/swim-bottom_style-high-cut" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>High-Cut</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-high-waisted" data-base="updated/swim-bottom_style-high-waisted" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>High-Waisted</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-cheeky" data-base="updated/swim-bottom_style-cheeky" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Cheeky</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-brazilian" data-base="updated/swim-bottom_style-brazilian" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Brazilian</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-thong" data-base="updated/swim-bottom_style-thong" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Thong</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-g-string" data-base="updated/swim-bottom_style-g-string" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>G-String</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-t-back" data-base="updated/swim-bottom_style-t-back" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>T-Back</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-v-string" data-base="updated/swim-bottom_style-v-string" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>V-String</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-boyshorts" data-base="updated/swim-bottom_style-boyshorts" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Boyshorts</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-swim-briefs" data-base="updated/swim-bottom_style-swim-briefs" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Swim Briefs</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-square-cut" data-base="updated/swim-bottom_style-square-cut" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Square-Cut Trunks</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_shorts" data-base="updated/swim-bottom_shorts" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Swim Shorts</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-trunks" data-base="updated/swim-bottom_style-trunks" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Swim Trunks</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-boardshorts" data-base="updated/swim-bottom_style-boardshorts" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Boardshorts</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-jammers" data-base="updated/swim-bottom_style-jammers" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Jammers</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#swim-bottom_style-swim-skirt" data-base="updated/swim-bottom_style-swim-skirt" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Swim Bottom<small>Swim Skirt</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#pajama-bottoms" data-base="updated/pajama-bottoms" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Pajama Bottoms<small>Wide leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#pajama-bottoms_straight" data-base="updated/pajama-bottoms_straight" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Pajama Bottoms<small>Straight leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#pajama-bottoms_tapered" data-base="updated/pajama-bottoms_tapered" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Pajama Bottoms<small>Tapered leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#pajama-bottoms_jogger" data-base="updated/pajama-bottoms_jogger" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Pajama Bottoms<small>Joggers</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="outfits"><h2>Outfits <span>59</span></h2><div class="grid">
+<a class="card" href="#dress" data-base="updated/dress" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Scoop neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_scoop-up" data-base="updated/dress_scoop-up" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Scoop · arms raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_halter" data-base="updated/dress_halter" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Halter · arms down</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_halter-up" data-base="updated/dress_halter-up" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Halter · arms raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_crew" data-base="updated/dress_crew" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Crew neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_vneck" data-base="updated/dress_vneck" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>V-neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_straps" data-base="updated/dress_straps" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Strap top</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_strapless" data-base="updated/dress_strapless" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Strapless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_keyhole" data-base="updated/dress_keyhole" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Keyhole</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_short" data-base="updated/dress_short" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Short sleeves</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_straight" data-base="updated/dress_straight" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Straight skirt</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_pleated" data-base="updated/dress_pleated" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Pleated</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_tiered" data-base="updated/dress_tiered" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Tiered</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_asymmetric" data-base="updated/dress_asymmetric" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Asymmetric</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dress_ruffled" data-base="updated/dress_ruffled" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dress<small>Ruffled</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#jumpsuit" data-base="updated/jumpsuit" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jumpsuit<small>Straight leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#jumpsuit_tapered" data-base="updated/jumpsuit_tapered" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jumpsuit<small>Tapered leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#jumpsuit_wide" data-base="updated/jumpsuit_wide" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jumpsuit<small>Wide leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#jumpsuit_jogger" data-base="updated/jumpsuit_jogger" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jumpsuit<small>Joggers</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#jumpsuit_shortened-sleeves" data-base="updated/jumpsuit_shortened-sleeves" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Jumpsuit<small>Shortened sleeves</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#overalls" data-base="updated/overalls" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Overalls<small>Straight leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#overalls_tapered" data-base="updated/overalls_tapered" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Overalls<small>Tapered leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#overalls_wide" data-base="updated/overalls_wide" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Overalls<small>Wide leg</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#overalls_jogger" data-base="updated/overalls_jogger" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Overalls<small>Joggers</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bodysuit" data-base="updated/bodysuit" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bodysuit</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bodysuit_full" data-base="updated/bodysuit_full" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bodysuit<small>Full length</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bodysuit_triathlon" data-base="updated/bodysuit_triathlon" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bodysuit<small>Triathlon</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit" data-base="updated/one-piece-swimsuit" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Original cut</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-classic" data-base="updated/one-piece-swimsuit_style-classic" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Classic</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-high-cut" data-base="updated/one-piece-swimsuit_style-high-cut" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>High-Cut</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-thong" data-base="updated/one-piece-swimsuit_style-thong" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Thong</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-plunge" data-base="updated/one-piece-swimsuit_style-plunge" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Plunge</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-backless" data-base="updated/one-piece-swimsuit_style-backless" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Backless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-strapless" data-base="updated/one-piece-swimsuit_style-strapless" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Strapless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-monokini" data-base="updated/one-piece-swimsuit_style-monokini" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Monokini</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-trikini" data-base="updated/one-piece-swimsuit_style-trikini" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Trikini</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-slingshot" data-base="updated/one-piece-swimsuit_style-slingshot" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Slingshot</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-cutout" data-base="updated/one-piece-swimsuit_style-cutout" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Cutout</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-kneeskin" data-base="updated/one-piece-swimsuit_style-kneeskin" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Kneeskin</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-surf-suit" data-base="updated/one-piece-swimsuit_style-surf-suit" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Surf Suit</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-wetsuit" data-base="updated/one-piece-swimsuit_style-wetsuit" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Wetsuit</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-swimdress" data-base="updated/one-piece-swimsuit_style-swimdress" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Swimdress</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#one-piece-swimsuit_style-burkini" data-base="updated/one-piece-swimsuit_style-burkini" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>One-Piece Swimsuit<small>Burkini</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress" data-base="updated/nightdress" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Straps · 35% Looseness</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_fitted" data-base="updated/nightdress_fitted" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Fitted · 0% Looseness</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_loose" data-base="updated/nightdress_loose" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Loose · 55% Looseness</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_strap" data-base="updated/nightdress_strap" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>1.2 cm straps</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_strap-up" data-base="updated/nightdress_strap-up" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>1.2 cm · arms raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_halter" data-base="updated/nightdress_halter" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Halter · 35%, arms down</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_halter-up" data-base="updated/nightdress_halter-up" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Halter · 35%, arms raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_crew" data-base="updated/nightdress_crew" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Crew neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_scoop" data-base="updated/nightdress_scoop" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Scoop neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_vneck" data-base="updated/nightdress_vneck" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>V-neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_strapless" data-base="updated/nightdress_strapless" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Strapless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_keyhole" data-base="updated/nightdress_keyhole" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Keyhole</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#nightdress_straight" data-base="updated/nightdress_straight" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Nightdress/Chemise<small>Straight skirt</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#babydoll" data-base="updated/babydoll" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Babydoll</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#dressing-gown" data-base="updated/dressing-gown" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Dressing Gown</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#peignoir" data-base="updated/peignoir" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Peignoir</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="underwear"><h2>Underwear <span>46</span></h2><div class="grid">
+<a class="card" href="#briefs" data-base="updated/briefs" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>Briefs</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-cheeky" data-base="updated/briefs_style-cheeky" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>Cheeky</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-brazilian" data-base="updated/briefs_style-brazilian" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>Brazilian</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-thong" data-base="updated/briefs_style-thong" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>Thong</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-g-string" data-base="updated/briefs_style-g-string" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>G-String</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-t-back" data-base="updated/briefs_style-t-back" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>T-Back</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-v-string" data-base="updated/briefs_style-v-string" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>V-String</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-boyshorts" data-base="updated/briefs_style-boyshorts" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>Boyshorts</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#briefs_style-square-cut" data-base="updated/briefs_style-square-cut" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Briefs<small>Square-Cut Trunks</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bralette" data-base="updated/bralette" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bralette<small>Sport</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bralette_style-cups" data-base="updated/bralette_style-cups" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bralette<small>Cups</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bralette_bandeau" data-base="updated/bralette_bandeau" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bralette<small>Bandeau</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bralette_style-underwire" data-base="updated/bralette_style-underwire" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bralette<small>Underwire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#bralette_style-balconette" data-base="updated/bralette_style-balconette" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bralette<small>Balconette</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole" data-base="updated/camisole" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Scoop neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_halter" data-base="updated/camisole_halter" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Halter · arms down</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_halter-up" data-base="updated/camisole_halter-up" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Halter · arms raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_crew" data-base="updated/camisole_crew" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Crew neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_vneck" data-base="updated/camisole_vneck" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>V-neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_straps" data-base="tops/cups/camisole_straps" data-angle="angle" data-details="{&quot;creator-detail&quot;:&quot;Creator · Shoulder&quot;,&quot;matte-detail&quot;:&quot;Matte · Shoulder&quot;,&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Strap top</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_strapless" data-base="updated/camisole_strapless" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Strapless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_keyhole" data-base="updated/camisole_keyhole" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Keyhole</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#camisole_cropped" data-base="updated/camisole_cropped" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Camisole<small>Cropped</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip" data-base="updated/full-slip" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Straps</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_halter" data-base="updated/full-slip_halter" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Halter · arms down</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_halter-up" data-base="updated/full-slip_halter-up" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Halter · arms raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_crew" data-base="updated/full-slip_crew" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Crew neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_scoop" data-base="updated/full-slip_scoop" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Scoop neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_vneck" data-base="updated/full-slip_vneck" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>V-neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_strapless" data-base="updated/full-slip_strapless" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Strapless</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_keyhole" data-base="updated/full-slip_keyhole" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>Keyhole</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-slip_a-line" data-base="updated/full-slip_a-line" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full Slip<small>A-line</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#half-slip" data-base="updated/half-slip" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Half Slip<small>Straight</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#half-slip_tiers" data-base="updated/half-slip_tiers" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Half Slip<small>Tiered</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#half-slip_a-line" data-base="updated/half-slip_a-line" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Half Slip<small>A-line</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#half-slip_pleated" data-base="updated/half-slip_pleated" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Half Slip<small>Pleated</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#half-slip_asymmetric" data-base="updated/half-slip_asymmetric" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Half Slip<small>Asymmetric</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#half-slip_ruffled" data-base="updated/half-slip_ruffled" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Half Slip<small>Ruffled</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#stockings" data-base="updated/stockings" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Footed Stockings<small>Thigh high</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#stockings_waist" data-base="updated/stockings_waist" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Footed Stockings<small>Waist high</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#stockings_cuffed" data-base="updated/stockings_cuffed" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Footed Stockings<small>Cuffed</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#stockings_calf" data-base="updated/stockings_calf" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Footed Stockings<small>Calf length</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#stockings_ankle" data-base="updated/stockings_ankle" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Footed Stockings<small>Ankle length</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#arm-sleeves" data-base="updated/arm-sleeves" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Arm Sleeves<small>Upper arm to wrist</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#arm-sleeves_forearm" data-base="updated/arm-sleeves_forearm" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Arm Sleeves<small>Forearm cuff</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#arm-sleeves_above-elbow" data-base="updated/arm-sleeves_above-elbow" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Arm Sleeves<small>Above elbow</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="shoes"><h2>Shoes <span>15</span></h2><div class="grid">
+<a class="card" href="#stiletto-boots" data-base="updated/stiletto-boots" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Stiletto Booties</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#platform-boots" data-base="updated/platform-boots" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Platform Boots</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#ballet-flats" data-base="updated/ballet-flats" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Ballet Flats<small>Plain toe</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#ballet-flats_bow" data-base="updated/ballet-flats_bow" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Ballet Flats<small>Bow</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#ballet-flats_flower" data-base="updated/ballet-flats_flower" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Ballet Flats<small>Flower</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#ballet-flats_buckle" data-base="updated/ballet-flats_buckle" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Ballet Flats<small>Buckle</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#ballet-flats_strap" data-base="updated/ballet-flats_strap" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Ballet Flats<small>Strap</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#sneakers" data-base="footwear/new/sneakers" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Collar and tongue&quot;}">
+  <div class="images"></div><div class="name"><div>Sneakers</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#sneakers_laces" data-base="footwear/new/sneakers_laces" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Collar and tongue&quot;}">
+  <div class="images"></div><div class="name"><div>Sneakers<small>Laces</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#riding-boots" data-base="footwear/new/riding-boots" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
+  <div class="images"></div><div class="name"><div>Riding Boots<small>Knee high</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#riding-boots_turned" data-base="footwear/new/riding-boots_turned" data-angle="front" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
+  <div class="images"></div><div class="name"><div>Riding Boots<small>Turned cuff</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#riding-boots_calf" data-base="footwear/new/riding-boots_calf" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
+  <div class="images"></div><div class="name"><div>Riding Boots<small>Calf length</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#boots" data-base="updated/boots" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Ankle Boots</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#sandals" data-base="updated/sandals" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sandals<small>Parallel straps</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#sandals_crossed" data-base="updated/sandals_crossed" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sandals<small>Crossed straps</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="hands"><h2>Gloves <span>4</span></h2><div class="grid">
+<a class="card" href="#gloves" data-base="accessories/new/gloves" data-angle="side" data-details="{&quot;knuckles&quot;:&quot;Knuckles&quot;,&quot;web&quot;:&quot;Finger roots&quot;,&quot;thumb&quot;:&quot;Thumb&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
+  <div class="images"></div><div class="name"><div>Full-Finger Gloves<small>Short cuff</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#fingerless" data-base="updated/fingerless" data-angle="side" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Fingerless Gloves</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#gauntlets" data-base="updated/gauntlets" data-angle="side" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Gauntlets</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#gauntlets_turned-cuff" data-base="updated/gauntlets_turned-cuff" data-angle="side" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Gauntlets<small>Turned cuff</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="headwear"><h2>Headwear <span>12</span></h2><div class="grid">
+<a class="card" href="#bicycle-helmet" data-base="updated/bicycle-helmet" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Bicycle Helmet</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#flat-cap" data-base="updated/flat-cap" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Flat Cap</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#newsboy-cap" data-base="updated/newsboy-cap" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Newsboy Cap</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#sports-visor" data-base="updated/sports-visor" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sports Visor</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#sherpa-hat" data-base="updated/sherpa-hat" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Sherpa Hat</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#draped-hood" data-base="updated/draped-hood" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Draped Hood<small>Raised</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#draped-hood_lowered" data-base="updated/draped-hood_lowered" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Draped Hood<small>Lowered</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#draped-hood_back" data-base="updated/draped-hood_back" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Draped Hood<small>On back</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#veil" data-base="updated/veil" data-angle="back" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Veil</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#beanie" data-base="updated/beanie" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Beanie</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#baseball-cap" data-base="updated/baseball-cap" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Baseball Cap</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#brimmed-hat" data-base="updated/brimmed-hat" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Brimmed Hat<small>Default brim</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="masks"><h2>Masks <span>3</span></h2><div class="grid">
+<a class="card" href="#lower-face-mask" data-base="updated/lower-face-mask" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Lower-Face Mask<small>Ear loops</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#eye-mask" data-base="accessories/new/eye-mask" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Eye opening&quot;,&quot;bridge&quot;:&quot;Nose bridge&quot;,&quot;strap&quot;:&quot;Strap join&quot;,&quot;band&quot;:&quot;Back of band&quot;}">
+  <div class="images"></div><div class="name"><div>Eye Mask</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#full-face-mask" data-base="updated/full-face-mask" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
+  <div class="images"></div><div class="name"><div>Full-Face Mask</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
+<section data-group="eyewear"><h2>Eyewear Maker <span>15</span></h2><div class="grid">
+<a class="card" href="#cat-eye" data-base="accessories/new/cat-eye" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Cat-eye<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#cat-eye_rivets" data-base="accessories/new/cat-eye_rivets" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Cat-eye with rivets<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_rectangle" data-base="updated/frame_rectangle" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Rectangle<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_round" data-base="updated/frame_round" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Round<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_oval" data-base="updated/frame_oval" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Oval<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_square" data-base="updated/frame_square" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Square<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_panto" data-base="updated/frame_panto" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Panto<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_aviator" data-base="updated/frame_aviator" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Aviator<small>Full rim · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_browline" data-base="updated/frame_browline" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Browline<small>Panto · Beveled</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_semiRimless" data-base="updated/frame_semiRimless" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Semi-rimless<small>Rectangle · Wire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_rimless" data-base="updated/frame_rimless" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Rimless<small>Oval · Wire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_wraparound" data-base="updated/frame_wraparound" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Wraparound<small>Rectangle · Beveled</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_shield" data-base="updated/frame_shield" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Nose cutout&quot;,&quot;hinge&quot;:&quot;Hinge&quot;,&quot;temple&quot;:&quot;Temple&quot;}">
+  <div class="images"></div><div class="name"><div>Shield<small>Rectangle · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_goggles" data-base="updated/frame_goggles" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Strap join&quot;,&quot;temple&quot;:&quot;Strap&quot;}">
+  <div class="images"></div><div class="name"><div>Goggles<small>Oval · Rounded</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#frame_pinceNez" data-base="updated/frame_pinceNez" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Rim&quot;,&quot;bridge&quot;:&quot;Bridge&quot;,&quot;hinge&quot;:&quot;Outer edge&quot;,&quot;temple&quot;:&quot;Nose pads&quot;}">
+  <div class="images"></div><div class="name"><div>Pince-nez<small>Round · Wire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 </div></section>
 </main>
@@ -224,30 +820,9 @@ for(const [type,label] of [['matte','Matte'],['creator','Creator']]){
  for(const [angle,title] of Object.entries(standard)) views[type+'-'+angle]=label+' · '+title
 }
 Object.assign(views,{isolated:'Isolated · Front',profile:'Isolated · Angle',inside:'Interior',wire:'Wireframe'})
-function details(card){
- const id=idOf(card)
- switch(groupOf(card)){
- case 'tops':
-  return {bridge:'Centre front','side-seam':'Side seam','front-strap':'Front neckline','rear-strap':'Back neckline',shoulder:'Shoulder · Profile',above:'Shoulder · Above',
-   ...(id==='camisole_straps'?{'matte-detail':'Matte · Shoulder','creator-detail':'Creator · Shoulder'}:{}),
-   ...(id.endsWith('rash-guard')?{cuff:'Cuff'}:{})}
- case 'fabric':
-  return id==='t-shirt'?{'matte-detail':'Matte · Armhole','creator-detail':'Creator · Armhole',shoulder:'Shoulder',cap:'Sleeve cap',underarm:'Underarm',cuff:'Sleeve opening',hem:'Hem'}:
-   {waist:'Waistband',upper:'First tier seam',lower:'Second tier seam',hem:'Hem',below:'From below'}
- case 'footwear':
-  return {toe:'Toe box',ankle:'Ankle and instep',join:'Upper and sole',below:'Underside',heel:'Heel',rim:id.startsWith('riding-boots')?'Shaft opening':'Collar and tongue'}
- case 'eyewear':
-  return {rim:'Rim',bridge:'Bridge',hinge:'Hinge',temple:'Temple'}
- case 'accessories':
-  return id==='gloves'?{knuckles:'Knuckles',web:'Finger roots',thumb:'Thumb',cuff:'Cuff'}:
-   {rim:'Eye opening',bridge:'Nose bridge',strap:'Strap join',band:'Back of band'}
- }
-}
-const subsets={
- 'swim-tops':card=>idOf(card).startsWith('swim-top'),
- pair:card=>['swim-top_style-underwire','swim-top_style-balconette'].includes(idOf(card)),
- frames:card=>['accessories','eyewear'].includes(groupOf(card))
-}
+const template=$('template')
+const subsets={"template-sweatshirt":["sweatshirt","sweatshirt_hood","sweatshirt_short"],"template-t-shirt":["t-shirt","t-shirt_crew","t-shirt_scoop","t-shirt_vneck","t-shirt_straps","t-shirt_halter","t-shirt_strapless","t-shirt_keyhole","t-shirt_cropped"],"template-collared-shirt":["collared-shirt","collared-shirt_pocket"],"template-open-front-jacket":["open-front-jacket","open-front-jacket_long","open-front-jacket_utility"],"swim-tops":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard"],"template-pajama-top":["pajama-top","pajama-top_pocket"],"template-skirt":["skirt","skirt_pleats","skirt_tiers","skirt_a-line","skirt_asymmetric","skirt_ruffled"],"template-trousers":["trousers","trousers_joggers","trousers_tapered","trousers_wide","trousers_cargo-left","trousers_cargo-right","trousers_cargo-pair"],"swim-bottoms":["swim-bottom","swim-bottom_style-string","swim-bottom_style-classic","swim-bottom_style-low-rise","swim-bottom_style-high-cut","swim-bottom_style-high-waisted","swim-bottom_style-cheeky","swim-bottom_style-brazilian","swim-bottom_style-thong","swim-bottom_style-g-string","swim-bottom_style-t-back","swim-bottom_style-v-string","swim-bottom_style-boyshorts","swim-bottom_style-swim-briefs","swim-bottom_style-square-cut","swim-bottom_shorts","swim-bottom_style-trunks","swim-bottom_style-boardshorts","swim-bottom_style-jammers","swim-bottom_style-swim-skirt"],"template-pajama-bottoms":["pajama-bottoms","pajama-bottoms_straight","pajama-bottoms_tapered","pajama-bottoms_jogger"],"template-dress":["dress","dress_scoop-up","dress_halter","dress_halter-up","dress_crew","dress_vneck","dress_straps","dress_strapless","dress_keyhole","dress_short","dress_straight","dress_pleated","dress_tiered","dress_asymmetric","dress_ruffled"],"template-jumpsuit":["jumpsuit","jumpsuit_tapered","jumpsuit_wide","jumpsuit_jogger","jumpsuit_shortened-sleeves"],"template-overalls":["overalls","overalls_tapered","overalls_wide","overalls_jogger"],"template-bodysuit":["bodysuit","bodysuit_full","bodysuit_triathlon"],"swim-suits":["one-piece-swimsuit","one-piece-swimsuit_style-classic","one-piece-swimsuit_style-high-cut","one-piece-swimsuit_style-thong","one-piece-swimsuit_style-plunge","one-piece-swimsuit_style-backless","one-piece-swimsuit_style-strapless","one-piece-swimsuit_style-monokini","one-piece-swimsuit_style-trikini","one-piece-swimsuit_style-slingshot","one-piece-swimsuit_style-cutout","one-piece-swimsuit_style-kneeskin","one-piece-swimsuit_style-surf-suit","one-piece-swimsuit_style-wetsuit","one-piece-swimsuit_style-swimdress","one-piece-swimsuit_style-burkini"],"template-nightdress":["nightdress","nightdress_fitted","nightdress_loose","nightdress_strap","nightdress_strap-up","nightdress_halter","nightdress_halter-up","nightdress_crew","nightdress_scoop","nightdress_vneck","nightdress_strapless","nightdress_keyhole","nightdress_straight"],"template-babydoll":["babydoll"],"template-dressing-gown":["dressing-gown"],"template-peignoir":["peignoir"],"briefs-styles":["briefs","briefs_style-cheeky","briefs_style-brazilian","briefs_style-thong","briefs_style-g-string","briefs_style-t-back","briefs_style-v-string","briefs_style-boyshorts","briefs_style-square-cut"],"bralette-styles":["bralette","bralette_style-cups","bralette_bandeau","bralette_style-underwire","bralette_style-balconette"],"template-camisole":["camisole","camisole_halter","camisole_halter-up","camisole_crew","camisole_vneck","camisole_straps","camisole_strapless","camisole_keyhole","camisole_cropped"],"template-full-slip":["full-slip","full-slip_halter","full-slip_halter-up","full-slip_crew","full-slip_scoop","full-slip_vneck","full-slip_strapless","full-slip_keyhole","full-slip_a-line"],"template-half-slip":["half-slip","half-slip_tiers","half-slip_a-line","half-slip_pleated","half-slip_asymmetric","half-slip_ruffled"],"template-stockings":["stockings","stockings_waist","stockings_cuffed","stockings_calf","stockings_ankle"],"template-arm-sleeves":["arm-sleeves","arm-sleeves_forearm","arm-sleeves_above-elbow"],"template-stiletto-boots":["stiletto-boots"],"template-platform-boots":["platform-boots"],"template-ballet-flats":["ballet-flats","ballet-flats_bow","ballet-flats_flower","ballet-flats_buckle","ballet-flats_strap"],"template-sneakers":["sneakers","sneakers_laces"],"template-riding-boots":["riding-boots","riding-boots_turned","riding-boots_calf"],"template-boots":["boots"],"template-sandals":["sandals","sandals_crossed"],"template-gloves":["gloves"],"template-fingerless":["fingerless"],"template-gauntlets":["gauntlets","gauntlets_turned-cuff"],"template-bicycle-helmet":["bicycle-helmet"],"template-flat-cap":["flat-cap"],"template-newsboy-cap":["newsboy-cap"],"template-sports-visor":["sports-visor"],"template-sherpa-hat":["sherpa-hat"],"template-draped-hood":["draped-hood","draped-hood_lowered","draped-hood_back"],"template-veil":["veil"],"template-beanie":["beanie"],"template-baseball-cap":["baseball-cap"],"template-brimmed-hat":["brimmed-hat"],"template-lower-face-mask":["lower-face-mask"],"template-eye-mask":["eye-mask"],"template-full-face-mask":["full-face-mask"],"tops":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard","camisole_straps"],"fabric":["skirt_tiers","t-shirt"],"footwear":["sneakers","sneakers_laces","riding-boots","riding-boots_turned","riding-boots_calf"],"accessories":["gloves","eye-mask"],"frames":["gloves","eye-mask","cat-eye","cat-eye_rivets"],"pair":["swim-top_style-underwire","swim-top_style-balconette"]}
+function titleOf(card){return [...card.querySelector('.name div').childNodes].map(n=>n.textContent).join(' · ')}
 let group='all',current,visible=cards
 function imagePath(card,view){return card.dataset.base+'/'+view+'.png'}
 function galleryView(card){
@@ -260,16 +835,17 @@ function render(){
  const layout=document.querySelector('main').classList
  layout.toggle('pair',paired)
  layout.toggle('frames',group==='frames')
- const active=group==='frames'?['accessories','eyewear']:['swim-tops','pair'].includes(group)?['tops']:[group]
+ template.value=Object.hasOwn(subsets,group)?group:'all'
+ const active=Object.hasOwn(subsets,group)?[...new Set(subsets[group].map(key=>groupOf(byId.get(key))))]:[group]
  for(const b of filters)b.setAttribute('aria-pressed',active.includes(b.dataset.group))
  for(const card of cards){
-  card.hidden=group!=='all'&&!(Object.hasOwn(subsets,group)?subsets[group](card):groupOf(card)===group)
+  card.hidden=group!=='all'&&!(Object.hasOwn(subsets,group)?subsets[group].includes(idOf(card)):groupOf(card)===group)
   if(card.hidden)continue
   const photos=paired?[material.value+'-front',material.value+'-back']:[galleryView(card)]
   card.querySelector('.images').replaceChildren(...photos.map(view=>{
    const img=new Image()
    img.loading='lazy'
-   img.alt=card.textContent.trim()+' · '+views[view]
+   img.alt=titleOf(card)+' · '+views[view]
    img.dataset.view=view
    img.src=imagePath(card,view)
    return img
@@ -293,10 +869,10 @@ function choose(key){
 }
 function show(card,view){
  current=card
- const options={...views,...details(card)}
+ const options={...views,...JSON.parse(card.dataset.details)}
  pick.replaceChildren(...Object.entries(options).map(([key,label])=>new Option(label,key)))
  pick.value=Object.hasOwn(options,view)?view:material.value+'-'+card.dataset.angle
- const title=card.textContent.trim()
+ const title=titleOf(card)
  $('title').textContent=title
  $('shot').alt=title+' · '+options[pick.value]
  $('photo').href=$('shot').src=imagePath(card,pick.value)
@@ -313,7 +889,7 @@ function load(){
  const card=byId.get(key)
  $('notice').hidden=true
  if(card){
-  group=subsets.frames(card)?'frames':groupOf(card)
+  group=subsets.frames.includes(key)?'frames':groupOf(card)
   render()
   show(card,view)
   return
@@ -329,6 +905,7 @@ function load(){
  }
  render()
 }
+template.onchange=()=>choose(template.value)
 for(const b of filters)b.onclick=()=>choose(b.dataset.group)
 $('top').onclick=()=>scrollTo(0,0)
 material.onchange=camera.onchange=render
