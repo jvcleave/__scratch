@@ -2,107 +2,12 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fabric and sleeves · Garment Maker</title>
-<style>
-*{box-sizing:border-box}
-:root{color-scheme:dark;background:#13181e;color:#f2f5f7;font:15px/1.45 system-ui,sans-serif;--mint:#a0e8df;--line:#343d47;--light:#b9c5d1}
-body{max-width:1580px;margin:auto;padding:0 clamp(14px,3vw,48px)}
-a{color:var(--mint);text-decoration:none}
-a:hover{text-decoration:underline}
-header,footer,nav,section,figcaption,.group{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-header,footer,figcaption{justify-content:space-between}
-header,footer{padding:16px 0;color:var(--light);font-size:14px}
-header{border-bottom:1px solid var(--line);font-weight:550}
-footer{border-top:1px solid var(--line);margin-top:28px}
-h1{font-size:clamp(28px,3vw,42px);letter-spacing:-.04em;margin:18px 0 13px}
-button,select{color:inherit;font:inherit;cursor:pointer;padding:8px 12px;border-radius:7px;background:#202831;border:1px solid var(--line)}
-button:hover,select:hover{border-color:var(--mint)}
-button[aria-pressed=true]{background:var(--mint);color:#142326}
-:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-nav{gap:6px}nav span{color:var(--light);margin-left:12px;font-size:13px}
-section{margin:16px 0 12px;align-items:flex-end;gap:12px}
-label{color:var(--light);display:grid;gap:4px;font-size:13px}
-select{font-size:15px;color:#f2f5f7}
-p,small{font-size:14px;color:var(--light);font-weight:400}
-p{margin:0 0 20px}
-main{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:24px 15px}
-figure{margin:0;min-width:0}
-figure:only-child{width:min(100%,800px);justify-self:center}
-img{width:100%;aspect-ratio:1;display:block;border-radius:9px;background:#343c45;cursor:zoom-in}
-figcaption{font-size:16px;font-weight:600;padding-bottom:7px}
-[hidden]{display:none!important}
-@media(max-width:1100px){figcaption{flex-direction:column;align-items:flex-start;gap:0}}
-@media(max-width:760px){main{grid-template-columns:1fr}button,select{font-size:14px;padding:7px 9px}nav span{margin-left:0}.group{gap:5px}section{gap:8px}figcaption{flex-direction:row;align-items:baseline}}
-@media(max-width:480px){.group{flex-basis:100%}.group button{flex:1}nav span{flex-basis:100%;margin-top:4px}}
-</style>
-<header><a href="../">‹ Procedural wardrobe</a><span>Garment Maker &nbsp; / &nbsp; Pass 2B</span><a href="../tops/">Swim Tops and Camisole ↗</a></header>
-<h1>Fabric and sleeves</h1>
-<nav aria-label="Look">
-<div class="group"><button id="skirt_tiers">Tiered Skirt</button><button id="t-shirt">T-Shirt</button></div>
-<span>Unchanged controls</span>
-<div class="group"><button id="skirt">Straight Skirt</button><button id="skirt_pleats">Pleated Skirt</button></div>
-</nav>
-<section>
-<label>View<select id="view"></select></label>
-<button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
-<label id="display">Comparison<select id="mode"><option value="study">Previous and new</option><option value="settle">Relaxation off and on</option><option value="all">All revisions</option><option value="solo">New only</option></select></label>
-</section>
-<p id="note"></p>
-<main aria-live="polite"></main>
-<footer><span>Pinned Human · Solid fabrics · Select a render for full size</span><span>Original ec0c4c8 · Previous d20e6ea · New ec9f2ea</span></footer>
+<title>Native geometry · Character Creator</title>
+<a href="../">Open the native geometry gallery</a>
 <script>
-const $=id=>document.getElementById(id),view=$('view'),mode=$('mode'),grid=document.querySelector('main')
-const looks=[...document.querySelectorAll('nav button')]
-const basics={}
-for(const material of ['matte','creator'])for(const [angle,title] of Object.entries({front:'Front',angle:'Three-quarter',side:'Side',back:'Back'}))
- basics[material+'-'+angle]=(material==='matte'?'Matte':'Creator')+' · '+title
-const common={isolated:'Isolated · Front',profile:'Isolated · Angle',inside:'Interior',wire:'Wireframe',hem:'Hem'}
-const skirts={waist:'Waistband',upper:'First tier seam',lower:'Second tier seam',below:'From below'}
-const shirt={shoulder:'Shoulder',cap:'Sleeve cap',underarm:'Underarm',cuff:'Sleeve opening'}
-const names={original:'Original',previous:'Previous study',rest:'Relaxation off',relaxed:'New · Relaxation on'}
-let look
-function draw(angle=view.value){
- const tee=look==='t-shirt',control=look==='skirt'||look==='skirt_pleats'
- for(const b of looks)b.setAttribute('aria-pressed',b.id===look)
- const standard={...basics,...(tee?{'matte-detail':'Matte · Armhole','creator-detail':'Creator · Armhole'}:{})}
- const views={...standard,...common,...(tee?shirt:control?{waist:'Waistband',upper:'Upper panel',lower:'Lower panel',below:'From below'}:skirts)}
- view.replaceChildren(...Object.entries(views).map(([id,title])=>new Option(title,id)))
- view.value=Object.hasOwn(views,angle)?angle:'matte-front'
- const basic=Object.hasOwn(standard,view.value)
- $('display').hidden=control
- const original=basic?['original']:[]
- const versions=control?[...original,'previous']:{study:['previous','relaxed'],settle:['rest','relaxed'],all:[...original,'previous','rest','relaxed'],solo:['relaxed']}[mode.value]
- const message=control?'The control matches the previous study with relaxation off and on.':tee?'Compare the shoulder line, the space under the arm and the turned edges at the sleeve and hem.':'Follow the folds from the waistband through both gathered seams to the hem.'
- $('note').textContent=message+(!basic&&(control||mode.value==='all')?' The original has no matching detail view.':'')
- grid.style.setProperty('--cols',versions.length)
- grid.replaceChildren()
- for(const v of versions){
-  const label=control&&v==='previous'?'Control · Unchanged':names[v]
-  const folder=v==='original'?'../original':v==='previous'&&basic?'../updated':v
-  const src=folder+'/'+look+'/'+view.value+'.png'
-  const figure=document.createElement('figure'),caption=document.createElement('figcaption'),small=document.createElement('small')
-  caption.textContent=label
-  small.textContent=$(look).textContent
-  caption.append(small)
-  const link=document.createElement('a'),img=new Image()
-  link.href=src;link.target='_blank';link.rel='noopener'
-  img.alt=[small.textContent,label,views[view.value]].join(' · ')
-  img.onerror=()=>link.textContent='Unavailable · '+img.alt
-  img.src=src;link.append(img);figure.append(caption,link);grid.append(figure)
- }
- history.replaceState(null,'','#'+[look,view.value,mode.value].join('/'))
-}
-function load(){
- const [key,angle,comparison]=location.hash.slice(1).split('/')
- look=looks.some(b=>b.id===key)?key:'skirt_tiers'
- mode.value=[...mode.options].some(o=>o.value===comparison)?comparison:'study'
- draw(angle||'matte-front')
-}
-for(const b of looks)b.onclick=()=>{look=b.id;draw()}
-view.onchange=mode.onchange=()=>draw()
-function step(d){view.selectedIndex=(view.selectedIndex+view.length+d)%view.length;draw()}
-$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
-onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowRight','ArrowLeft'].includes(e.key))step(e.key==='ArrowRight'?1:-1)}
-onhashchange=load;load()
+const parts=location.hash.slice(1).split('/')
+const [key,view]=parts
+const id=key||'fabric'
+location.replace('../#'+[id,view].filter(Boolean).join('/'))
 </script>
 </html>

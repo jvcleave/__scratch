@@ -2,109 +2,13 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Swim Tops and Camisole · Garment Maker</title>
-<style>
-*{box-sizing:border-box} :root{color-scheme:dark;background:#13181e;color:#f2f5f7;font:15px/1.45 system-ui,sans-serif;--mint:#a0e8df;--line:#343d47;--light:#b9c5d1}
-body{max-width:1580px;padding:0 clamp(14px,3vw,50px);margin:auto}
-a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
-header,nav,footer,section,figcaption{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-header,footer,figcaption{justify-content:space-between}
-header,footer{padding:16px 0;color:var(--light);font-size:14px}
-header{border-bottom:1px solid var(--line)}
-h1{font-size:clamp(27px,3vw,40px);letter-spacing:-.04em;margin:18px 0 0}
-p{color:var(--light);margin:3px 0 18px}
-button,select{color:inherit;font:inherit;cursor:pointer;padding:8px 12px;border-radius:7px;background:#202831;border:1px solid var(--line)}
-button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{background:var(--mint);color:#142326}
-:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-section{margin:14px 0;gap:8px}label{color:var(--light)}nav{gap:6px}
-main{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:16px}
-figure{margin:0}img{width:100%;aspect-ratio:1;display:block;border-radius:9px;background:#343c45;cursor:zoom-in}
-figcaption{padding:0 0 7px;font-weight:600}small{font-weight:450;color:var(--light)}
-footer{border-top:1px solid var(--line);margin-top:20px}
-@media(max-width:700px){main{grid-template-columns:1fr}nav{gap:4px}button,select{font-size:14px;padding:7px 8px}section{gap:6px}label{display:flex;flex-direction:column}#view{max-width:52vw}}
-</style>
-<style>
-[hidden]{display:none!important}
-header a{font-weight:550}
-nav{margin:16px 0}main{gap:24px 15px}
-h1{font-size:clamp(26px,3vw,42px)}
-main.all img{cursor:pointer}main:not(.all) figcaption{align-items:flex-start;flex-direction:column;gap:2px}main:not(.all) figure{min-width:0}main:not(.all) small{font-size:13px}
-select{max-width:100%}figcaption{font-size:16px}
-label{display:grid;gap:4px;font-size:13px;letter-spacing:.01em}
-select{font-size:15px}section{align-items:flex-end;gap:12px}
-#notice{font-size:14px;min-height:22px;color:#c2ced9}
-main.all{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:1100px){main.all{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:800px){main.all{grid-template-columns:repeat(2,minmax(0,1fr))}main:not(.all){grid-template-columns:1fr}section{gap:8px}figcaption{font-size:14px}main.all small{display:none}}
-@media(max-width:420px){main.all{gap:18px 8px}#view{max-width:70vw}select{font-size:14px}}
-</style>
-<header><a href="../">‹ Procedural wardrobe</a><span>Garment Maker &nbsp; / &nbsp; Pass 2A</span><a href="../swim-tops/index.html?build=49169457471">First swim top review ↗</a></header>
-<h1>Swim Tops and Camisole</h1>
-<nav><button id="all">All 16 looks</button><button id="swim">Swim Tops</button><button id="pair">Underwire + Balconette</button><button id="compare">Compare revisions</button></nav>
-<section>
-<label id="pick">Look<select id="style"></select></label>
-<label id="revision">Construction<select id="version"><option value="cups">New construction</option><option value="unbound">Without trim</option><option value="previous">Previous study</option><option value="original">Original</option></select></label>
-<label>View<select id="view"></select></label>
-<button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
-</section>
-<p id="notice"></p>
-<main aria-live="polite"></main>
-<footer><span>Pinned Human · Solid fabrics · Visual review only</span><span>Original ec0c4c8 · Previous d20e6ea · First pair a42d98b · New 299318c</span></footer>
+<title>Native geometry · Character Creator</title>
+<a href="../">Open the native geometry gallery</a>
 <script>
-const looks=[{"id": "camisole_straps", "key": "camisole", "title": "Camisole", "first": false}, {"id": "swim-top_style-underwire", "key": "underwire", "title": "Underwire", "first": true}, {"id": "swim-top_style-balconette", "key": "balconette", "title": "Balconette", "first": true}, {"id": "swim-top_style-bralette", "key": "bralette", "title": "Bralette", "first": false}, {"id": "swim-top", "key": "triangle", "title": "Triangle", "first": false}, {"id": "swim-top_style-sliding", "key": "sliding", "title": "Sliding Triangle", "first": false}, {"id": "swim-top_style-micro", "key": "micro", "title": "Micro", "first": false}, {"id": "swim-top_style-halter", "key": "halter", "title": "Halter", "first": false}, {"id": "swim-top_style-scoop", "key": "scoop", "title": "Scoop Neck", "first": false}, {"id": "swim-top_style-plunge", "key": "plunge", "title": "Plunge", "first": false}, {"id": "swim-top_sport", "key": "sport", "title": "Sport", "first": false}, {"id": "swim-top_style-bandeau", "key": "bandeau", "title": "Bandeau", "first": false}, {"id": "swim-top_style-one-shoulder", "key": "one-shoulder", "title": "One-Shoulder", "first": false}, {"id": "swim-top_style-cross-back", "key": "cross-back", "title": "Cross-Back", "first": false}, {"id": "swim-top_style-tankini", "key": "tankini", "title": "Tankini", "first": false}, {"id": "swim-top_style-rash-guard", "key": "rash-guard", "title": "Rash Guard", "first": false}]
-const $=s=>document.querySelector(s),version=$('#version'),view=$('#view'),grid=$('main'),style=$('#style')
-for(const {key,title} of looks) style.add(new Option(title,key))
-const standard=['front','angle','side','back'],angles=['Front','Three-quarter','Side','Back']
-const views={}
-for(const mode of ['matte','creator']) standard.forEach((v,i)=>views[mode+'-'+v]=(mode==='creator'?'Creator':'Matte')+' · '+angles[i])
-Object.assign(views,{isolated:'Isolated · Front',profile:'Isolated · Angle',inside:'Interior',wire:'Wireframe',bridge:'Centre front','side-seam':'Side seam','front-strap':'Front neckline','rear-strap':'Back neckline',shoulder:'Shoulder · Profile',above:'Shoulder · Above',cuff:'Rash Guard · Cuff','matte-detail':'Camisole · Matte detail','creator-detail':'Camisole · Creator detail'})
-const labels={...Object.fromEntries([...version.options].map(o=>[o.value,o.text])),first:'First pair'}
-let mode='all'
-function draw(selected=view.value){
- const all=mode==='all'||mode==='swim',compare=mode==='compare',look=looks.find(l=>l.key===style.value)
- for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',b.id===mode)
- $('#pick').hidden=!compare;$('#revision').hidden=compare
- const keys=Object.keys(views).filter(k=>(k!=='cuff'||compare&&look.key==='rash-guard')&&(!k.endsWith('detail')||compare&&look.key==='camisole')&&(compare||version.value!=='original'||k.includes('matte-')||k.includes('creator-')))
- view.replaceChildren(...keys.map(k=>new Option(views[k],k)))
- if(keys.includes(selected))view.value=selected
- const basic=/^(matte|creator)-/.test(view.value)
- const versions=compare?[...(basic?['original']:[]),'previous',...(look.first?['first']:[]),'unbound','cups']:[version.value]
- const group=compare?[look]:mode==='all'?looks:mode==='swim'?looks.filter(l=>l.key!=='camisole'):looks.filter(l=>l.first)
- grid.classList.toggle('all',all)
- grid.style.setProperty('--cols',compare?versions.length:2)
- grid.replaceChildren()
- for(const l of group)for(const v of versions){
- const base=v==='original'?'../original':v==='first'?'../swim-tops/cups':v==='previous'&&basic?'../updated':v
- const src=base+'/'+l.id+'/'+view.value+'.png'
- const fig=document.createElement('figure')
- const caption=document.createElement('figcaption')
- caption.textContent=compare?labels[v]:l.title
- const sub=document.createElement('small')
- sub.textContent=compare?l.title:labels[v]
- caption.append(sub)
- const a=document.createElement('a')
- if(all){a.href='#compare/'+l.key+'/'+version.value+'/'+view.value}
- else{a.href=src;a.target='_blank';a.rel='noopener'}
- const img=new Image()
- img.alt=l.title+' · '+labels[v]+' · '+views[view.value]
- img.onerror=()=>{a.textContent='Image unavailable · '+img.alt}
- img.src=src;a.append(img);fig.append(caption,a);grid.append(fig)
- }
- $('#notice').textContent=all?'Select a look to compare revisions. Change the view to see the same angle across the group.':(compare&&!basic?'The original has no matching view. ':'')+(compare&&look.key==='rash-guard'?'Rash Guard keeps the connected sleeves. Compare the wrist opening in the cuff view.':'Select an image to open the full-size render.')
- history.replaceState(null,'','#'+[mode,style.value,version.value,view.value].join('/'))
-}
-function load(){
- const [m,k,v,a]=location.hash.slice(1).split('/')
- mode=['compare','pair','all','swim'].includes(m)?m:'all'
- style.value=looks.some(l=>l.key===k)?k:'camisole'
- version.value=[...version.options].some(o=>o.value===v)?v:'cups'
- draw(a||'matte-front')
-}
-for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{mode=b.id;if(mode==='swim'&&style.value==='camisole')style.value='underwire';draw()}
-style.onchange=version.onchange=view.onchange=()=>draw()
-function step(d){view.selectedIndex=(view.selectedIndex+d+view.length)%view.length;draw()}
-$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1)
-onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowRight','ArrowLeft'].includes(e.key))step(e.key==='ArrowRight'?1:-1)}
-onhashchange=()=>{load();scrollTo(0,0)};load()
+const parts=location.hash.slice(1).split('/')
+const ids={"camisole": "camisole_straps", "underwire": "swim-top_style-underwire", "balconette": "swim-top_style-balconette", "bralette": "swim-top_style-bralette", "triangle": "swim-top", "sliding": "swim-top_style-sliding", "micro": "swim-top_style-micro", "halter": "swim-top_style-halter", "scoop": "swim-top_style-scoop", "plunge": "swim-top_style-plunge", "sport": "swim-top_sport", "bandeau": "swim-top_style-bandeau", "one-shoulder": "swim-top_style-one-shoulder", "cross-back": "swim-top_style-cross-back", "tankini": "swim-top_style-tankini", "rash-guard": "swim-top_style-rash-guard"}
+const [mode,style,,view]=parts
+const id=mode==='compare'&&Object.hasOwn(ids,style)?ids[style]:mode==='pair'?'pair':mode==='swim'?'swim-tops':'tops'
+location.replace('../#'+[id,view].filter(Boolean).join('/'))
 </script>
 </html>
