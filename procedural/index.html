@@ -73,12 +73,17 @@ body:has(dialog[open]){overflow:hidden}
  #title{font-size:16px}
  #photo{width:min(80vw,calc(100dvh - 246px))}
 }
+.review{display:flex;align-items:baseline;justify-content:space-between;gap:0 18px;flex-wrap:wrap}
+.review a{color:var(--mint);font-weight:600;padding:5px 0}
+.review a:hover{text-decoration:underline}
 </style>
 <header>
  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 8a4 4 0 1 1 6 3.5c-2 1-2 1-2 3M15 14.5 3 21a1.5 1.5 0 0 0 .7 2.9h22.6A1.5 1.5 0 0 0 27 21L15 14.5Z"/></svg>Character Creator</div>
 <span id="count" aria-live="polite">225 looks</span>
 </header>
-<h1>Native geometry</h1>
+<div class="review"><h1>Native geometry</h1>
+ <a href="pass-3/">Pass 3 · Fit and motion <span aria-hidden="true">→</span></a>
+</div>
 <nav aria-label="Gallery">
  <div class="row" id="filters">
 <button data-group="all">All looks</button>
