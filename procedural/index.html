@@ -76,6 +76,13 @@ body:has(dialog[open]){overflow:hidden}
 .review{display:flex;align-items:baseline;justify-content:space-between;gap:0 18px;flex-wrap:wrap}
 .review a{color:var(--mint);font-weight:600;padding:5px 0}
 .review a:hover{text-decoration:underline}
+#fitInfo{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;color:var(--light);margin:0 0 16px}
+#fitInfo a{color:var(--mint);font-weight:600}
+#fitInfo a:hover{text-decoration:underline}
+.compare .images{position:relative}
+.compare .images:before,.compare .images:after{position:absolute;top:6px;padding:3px 7px;background:#13181eeb;color:white;font-size:12px;border-radius:5px;pointer-events:none}
+.compare .images:before{content:"Earlier · 2E";left:6px}
+.compare .images:after{content:"Current";left:calc(50% + 7px);color:var(--mint)}
 </style>
 <header>
  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 8a4 4 0 1 1 6 3.5c-2 1-2 1-2 3M15 14.5 3 21a1.5 1.5 0 0 0 .7 2.9h22.6A1.5 1.5 0 0 0 27 21L15 14.5Z"/></svg>Character Creator</div>
@@ -87,6 +94,7 @@ body:has(dialog[open]){overflow:hidden}
 <nav aria-label="Gallery">
  <div class="row" id="filters">
 <button data-group="all">All looks</button>
+  <button data-group="fit-styles">Fit styles</button>
   <button data-group="shirts">Tops</button>
   <button data-group="bottoms">Bottoms</button>
   <button data-group="outfits">Outfits</button>
@@ -99,11 +107,15 @@ body:has(dialog[open]){overflow:hidden}
   <button data-group="hair">Hair Creator</button>
  </div>
  <div class="row" id="choices">
-  <select aria-label="Template or review group" id="template"><option value="all">All templates</option><optgroup label="Tops"><option value="template-sweatshirt">Sweatshirt (3)</option><option value="template-t-shirt">T-Shirt (9)</option><option value="template-collared-shirt">Collared Shirt (2)</option><option value="template-open-front-jacket">Jacket (3)</option><option value="swim-tops">Swim Top (15)</option><option value="template-pajama-top">Pajama Top (2)</option></optgroup><optgroup label="Bottoms"><option value="template-skirt">Skirt (6)</option><option value="template-trousers">Trousers (7)</option><option value="swim-bottoms">Swim Bottom (20)</option><option value="template-pajama-bottoms">Pajama Bottoms (4)</option></optgroup><optgroup label="Outfits"><option value="template-dress">Dress (15)</option><option value="template-jumpsuit">Jumpsuit (5)</option><option value="template-overalls">Overalls (4)</option><option value="template-bodysuit">Bodysuit (3)</option><option value="swim-suits">One-Piece Swimsuit (16)</option><option value="template-nightdress">Nightdress/Chemise (13)</option><option value="template-babydoll">Babydoll (1)</option><option value="template-dressing-gown">Dressing Gown (1)</option><option value="template-peignoir">Peignoir (1)</option></optgroup><optgroup label="Underwear"><option value="briefs-styles">Briefs (9)</option><option value="bralette-styles">Bralette (5)</option><option value="template-camisole">Camisole (9)</option><option value="template-full-slip">Full Slip (9)</option><option value="template-half-slip">Half Slip (6)</option><option value="template-stockings">Footed Stockings (5)</option><option value="template-arm-sleeves">Arm Sleeves (3)</option></optgroup><optgroup label="Shoes"><option value="template-stiletto-boots">Stiletto Booties (1)</option><option value="template-platform-boots">Platform Boots (1)</option><option value="template-ballet-flats">Ballet Flats (5)</option><option value="template-sneakers">Sneakers (2)</option><option value="template-riding-boots">Riding Boots (3)</option><option value="template-boots">Ankle Boots (1)</option><option value="template-sandals">Sandals (2)</option></optgroup><optgroup label="Gloves"><option value="template-gloves">Full-Finger Gloves (1)</option><option value="template-fingerless">Fingerless Gloves (1)</option><option value="template-gauntlets">Gauntlets (2)</option></optgroup><optgroup label="Headwear"><option value="template-bicycle-helmet">Bicycle Helmet (1)</option><option value="template-flat-cap">Flat Cap (1)</option><option value="template-newsboy-cap">Newsboy Cap (1)</option><option value="template-sports-visor">Sports Visor (1)</option><option value="template-sherpa-hat">Sherpa Hat (1)</option><option value="template-draped-hood">Draped Hood (3)</option><option value="template-veil">Veil (1)</option><option value="template-beanie">Beanie (1)</option><option value="template-baseball-cap">Baseball Cap (1)</option><option value="template-brimmed-hat">Brimmed Hat (1)</option></optgroup><optgroup label="Masks"><option value="template-lower-face-mask">Lower-Face Mask (1)</option><option value="template-eye-mask">Eye Mask (1)</option><option value="template-full-face-mask">Full-Face Mask (1)</option></optgroup><optgroup label="Hair Creator"><option value="hair">All hairstyles (64)</option><option value="hair-bases">Editable bases (12)</option><option value="hair-looks">Starting looks (52)</option><option value="hair-family-wavy-bob">Wavy Bob (5)</option><option value="hair-family-textured-crop">Textured Crop (10)</option><option value="hair-family-mullet">Mullet (3)</option><option value="hair-family-mohawk">Mohawk (5)</option><option value="hair-family-swept">Swept (5)</option><option value="hair-family-long-loose">Long (8)</option><option value="hair-family-coily-afro">Coily / Afro (4)</option><option value="hair-family-ponytail">Ponytail (6)</option><option value="hair-family-bun-updo">Bun / Updo (7)</option><option value="hair-family-braids-twists">Braids / Twists (9)</option><option value="hair-family-locs">Locs (1)</option><option value="hair-family-undercut">Undercut / Asymmetric (1)</option></optgroup><optgroup label="Review groups"><option value="tops">Swim Tops and Camisole</option><option value="fabric">Fabric and sleeves</option><option value="footwear">Riding Boots and Sneakers</option><option value="frames">Frames and accessories</option><option value="accessories">Eye Mask and Gloves</option><option value="pair">Underwire and Balconette</option></optgroup></select>
+  <select aria-label="Template or review group" id="template"><option value="all">All templates</option><optgroup label="Fit review"><option value="fit-styles">Named styles (65)</option><option value="fit-all">All wardrobe looks (210)</option></optgroup><optgroup label="Tops"><option value="template-sweatshirt">Sweatshirt (3)</option><option value="template-t-shirt">T-Shirt (9)</option><option value="template-collared-shirt">Collared Shirt (2)</option><option value="template-open-front-jacket">Jacket (3)</option><option value="swim-tops">Swim Top (15)</option><option value="template-pajama-top">Pajama Top (2)</option></optgroup><optgroup label="Bottoms"><option value="template-skirt">Skirt (6)</option><option value="template-trousers">Trousers (7)</option><option value="swim-bottoms">Swim Bottom (20)</option><option value="template-pajama-bottoms">Pajama Bottoms (4)</option></optgroup><optgroup label="Outfits"><option value="template-dress">Dress (15)</option><option value="template-jumpsuit">Jumpsuit (5)</option><option value="template-overalls">Overalls (4)</option><option value="template-bodysuit">Bodysuit (3)</option><option value="swim-suits">One-Piece Swimsuit (16)</option><option value="template-nightdress">Nightdress/Chemise (13)</option><option value="template-babydoll">Babydoll (1)</option><option value="template-dressing-gown">Dressing Gown (1)</option><option value="template-peignoir">Peignoir (1)</option></optgroup><optgroup label="Underwear"><option value="briefs-styles">Briefs (9)</option><option value="bralette-styles">Bralette (5)</option><option value="template-camisole">Camisole (9)</option><option value="template-full-slip">Full Slip (9)</option><option value="template-half-slip">Half Slip (6)</option><option value="template-stockings">Footed Stockings (5)</option><option value="template-arm-sleeves">Arm Sleeves (3)</option></optgroup><optgroup label="Shoes"><option value="template-stiletto-boots">Stiletto Booties (1)</option><option value="template-platform-boots">Platform Boots (1)</option><option value="template-ballet-flats">Ballet Flats (5)</option><option value="template-sneakers">Sneakers (2)</option><option value="template-riding-boots">Riding Boots (3)</option><option value="template-boots">Ankle Boots (1)</option><option value="template-sandals">Sandals (2)</option></optgroup><optgroup label="Gloves"><option value="template-gloves">Full-Finger Gloves (1)</option><option value="template-fingerless">Fingerless Gloves (1)</option><option value="template-gauntlets">Gauntlets (2)</option></optgroup><optgroup label="Headwear"><option value="template-bicycle-helmet">Bicycle Helmet (1)</option><option value="template-flat-cap">Flat Cap (1)</option><option value="template-newsboy-cap">Newsboy Cap (1)</option><option value="template-sports-visor">Sports Visor (1)</option><option value="template-sherpa-hat">Sherpa Hat (1)</option><option value="template-draped-hood">Draped Hood (3)</option><option value="template-veil">Veil (1)</option><option value="template-beanie">Beanie (1)</option><option value="template-baseball-cap">Baseball Cap (1)</option><option value="template-brimmed-hat">Brimmed Hat (1)</option></optgroup><optgroup label="Masks"><option value="template-lower-face-mask">Lower-Face Mask (1)</option><option value="template-eye-mask">Eye Mask (1)</option><option value="template-full-face-mask">Full-Face Mask (1)</option></optgroup><optgroup label="Hair Creator"><option value="hair">All hairstyles (64)</option><option value="hair-bases">Editable bases (12)</option><option value="hair-looks">Starting looks (52)</option><option value="hair-family-wavy-bob">Wavy Bob (5)</option><option value="hair-family-textured-crop">Textured Crop (10)</option><option value="hair-family-mullet">Mullet (3)</option><option value="hair-family-mohawk">Mohawk (5)</option><option value="hair-family-swept">Swept (5)</option><option value="hair-family-long-loose">Long (8)</option><option value="hair-family-coily-afro">Coily / Afro (4)</option><option value="hair-family-ponytail">Ponytail (6)</option><option value="hair-family-bun-updo">Bun / Updo (7)</option><option value="hair-family-braids-twists">Braids / Twists (9)</option><option value="hair-family-locs">Locs (1)</option><option value="hair-family-undercut">Undercut / Asymmetric (1)</option></optgroup><optgroup label="Review groups"><option value="tops">Swim Tops and Camisole</option><option value="fabric">Fabric and sleeves</option><option value="footwear">Riding Boots and Sneakers</option><option value="frames">Frames and accessories</option><option value="accessories">Eye Mask and Gloves</option><option value="pair">Underwire and Balconette</option></optgroup></select>
   <select aria-label="Material" id="material"><option value="matte">Matte</option><option value="creator">Creator</option></select>
-  <select aria-label="Gallery view" id="camera"><option value="auto">Gallery view</option><option value="pair">Front + back</option><option value="front">Front</option><option value="angle">Three-quarter</option><option value="side">Side</option><option value="back">Back</option><option value="isolated">Isolated</option><option value="profile">Isolated angle</option><option value="inside">Interior</option><option value="wire">Wireframe</option></select>
+  <select aria-label="Gallery view" id="camera"><option value="auto">Gallery view</option><option value="fit">Front + side</option><optgroup id="compare" hidden label="Compare with 2E"><option value="compare-front">Front fit</option><option value="compare-side">Side fit</option></optgroup><option value="pair">Front + back</option><option value="front">Front</option><option value="angle">Three-quarter</option><option value="side">Side</option><option value="back">Back</option><option value="isolated">Isolated</option><option value="profile">Isolated angle</option><option value="inside">Interior</option><option value="wire">Wireframe</option></select>
  </div>
 </nav>
+<div id="fitInfo" hidden>
+ <span>Preview geometry · Choose Front fit or Side fit to compare with the previous gallery.</span>
+ <a href="#fit-all" id="fitSwitch">See all 210 wardrobe looks →</a>
+</div>
 <p id="notice" hidden>This selection is outside the current gallery. Showing all native looks.</p>
 <main>
 <section data-group="shirts"><h2>Tops <span>34</span></h2><div class="grid">
@@ -116,7 +128,7 @@ body:has(dialog[open]){overflow:hidden}
 <a class="card" href="#sweatshirt_short" data-base="updated/sweatshirt_short" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
   <div class="images"></div><div class="name"><div>Sweatshirt<small>Shortened sleeves</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#t-shirt" data-base="fabric/relaxed/t-shirt" data-angle="angle" data-details="{&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;hem&quot;:&quot;Hem&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;cap&quot;:&quot;Sleeve cap&quot;,&quot;underarm&quot;:&quot;Underarm&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
+<a class="card" href="#t-shirt" data-base="updated/t-shirt" data-angle="angle" data-details="{&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;hem&quot;:&quot;Hem&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;cap&quot;:&quot;Sleeve cap&quot;,&quot;underarm&quot;:&quot;Underarm&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
   <div class="images"></div><div class="name"><div>T-Shirt<small>Crew neck · short sleeves</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#t-shirt_crew" data-base="updated/t-shirt_crew" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
@@ -158,49 +170,49 @@ body:has(dialog[open]){overflow:hidden}
 <a class="card" href="#open-front-jacket_utility" data-base="updated/open-front-jacket_utility" data-angle="front" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
   <div class="images"></div><div class="name"><div>Jacket<small>Zipped · thigh length, utility collar and flaps</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top" data-base="tops/cups/swim-top" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top" data-base="updated/swim-top" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Triangle</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-sliding" data-base="tops/cups/swim-top_style-sliding" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-sliding" data-base="updated/swim-top_style-sliding" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Sliding Triangle</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-halter" data-base="tops/cups/swim-top_style-halter" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-halter" data-base="updated/swim-top_style-halter" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Halter</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-bandeau" data-base="tops/cups/swim-top_style-bandeau" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-bandeau" data-base="updated/swim-top_style-bandeau" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Bandeau</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_sport" data-base="tops/cups/swim-top_sport" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_sport" data-base="updated/swim-top_sport" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Sport</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-micro" data-base="tops/cups/swim-top_style-micro" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-micro" data-base="updated/swim-top_style-micro" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Micro</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-underwire" data-base="tops/cups/swim-top_style-underwire" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-underwire" data-base="updated/swim-top_style-underwire" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Underwire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-balconette" data-base="tops/cups/swim-top_style-balconette" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-balconette" data-base="updated/swim-top_style-balconette" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Balconette</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-bralette" data-base="tops/cups/swim-top_style-bralette" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-bralette" data-base="updated/swim-top_style-bralette" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Bralette</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-scoop" data-base="tops/cups/swim-top_style-scoop" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-scoop" data-base="updated/swim-top_style-scoop" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Scoop Neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-plunge" data-base="tops/cups/swim-top_style-plunge" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-plunge" data-base="updated/swim-top_style-plunge" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Plunge</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-one-shoulder" data-base="tops/cups/swim-top_style-one-shoulder" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-one-shoulder" data-base="updated/swim-top_style-one-shoulder" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>One-Shoulder</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-cross-back" data-base="tops/cups/swim-top_style-cross-back" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-cross-back" data-base="updated/swim-top_style-cross-back" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Cross-Back</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-tankini" data-base="tops/cups/swim-top_style-tankini" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#swim-top_style-tankini" data-base="updated/swim-top_style-tankini" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Tankini</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#swim-top_style-rash-guard" data-base="tops/cups/swim-top_style-rash-guard" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
+<a class="card" href="#swim-top_style-rash-guard" data-base="updated/swim-top_style-rash-guard" data-angle="front" data-details="{&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
   <div class="images"></div><div class="name"><div>Swim Top<small>Rash Guard</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#pajama-top" data-base="updated/pajama-top" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
@@ -217,7 +229,7 @@ body:has(dialog[open]){overflow:hidden}
 <a class="card" href="#skirt_pleats" data-base="updated/skirt_pleats" data-angle="front" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
   <div class="images"></div><div class="name"><div>Skirt<small>Pleated</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#skirt_tiers" data-base="fabric/relaxed/skirt_tiers" data-angle="angle" data-details="{&quot;hem&quot;:&quot;Hem&quot;,&quot;waist&quot;:&quot;Waistband&quot;,&quot;upper&quot;:&quot;First tier seam&quot;,&quot;lower&quot;:&quot;Second tier seam&quot;,&quot;below&quot;:&quot;From below&quot;}">
+<a class="card" href="#skirt_tiers" data-base="updated/skirt_tiers" data-angle="angle" data-details="{&quot;hem&quot;:&quot;Hem&quot;,&quot;waist&quot;:&quot;Waistband&quot;,&quot;upper&quot;:&quot;First tier seam&quot;,&quot;lower&quot;:&quot;Second tier seam&quot;,&quot;below&quot;:&quot;From below&quot;}">
   <div class="images"></div><div class="name"><div>Skirt<small>Tiered</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#skirt_a-line" data-base="updated/skirt_a-line" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
@@ -560,7 +572,7 @@ body:has(dialog[open]){overflow:hidden}
 <a class="card" href="#camisole_vneck" data-base="updated/camisole_vneck" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
   <div class="images"></div><div class="name"><div>Camisole<small>V-neck</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#camisole_straps" data-base="tops/cups/camisole_straps" data-angle="angle" data-details="{&quot;creator-detail&quot;:&quot;Creator · Shoulder&quot;,&quot;matte-detail&quot;:&quot;Matte · Shoulder&quot;,&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
+<a class="card" href="#camisole_straps" data-base="updated/camisole_straps" data-angle="angle" data-details="{&quot;creator-detail&quot;:&quot;Creator · Shoulder&quot;,&quot;matte-detail&quot;:&quot;Matte · Shoulder&quot;,&quot;bridge&quot;:&quot;Centre front&quot;,&quot;side-seam&quot;:&quot;Side seam&quot;,&quot;front-strap&quot;:&quot;Front neckline&quot;,&quot;rear-strap&quot;:&quot;Back neckline&quot;,&quot;shoulder&quot;:&quot;Shoulder · Profile&quot;,&quot;above&quot;:&quot;Shoulder · Above&quot;}">
   <div class="images"></div><div class="name"><div>Camisole<small>Strap top</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#camisole_strapless" data-base="updated/camisole_strapless" data-angle="angle" data-details="{&quot;matte-detail&quot;:&quot;Matte · Armhole&quot;,&quot;creator-detail&quot;:&quot;Creator · Armhole&quot;,&quot;construction&quot;:&quot;Construction&quot;}">
@@ -664,19 +676,19 @@ body:has(dialog[open]){overflow:hidden}
 <a class="card" href="#ballet-flats_strap" data-base="updated/ballet-flats_strap" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
   <div class="images"></div><div class="name"><div>Ballet Flats<small>Strap</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#sneakers" data-base="footwear/new/sneakers" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Collar and tongue&quot;}">
+<a class="card" href="#sneakers" data-base="updated/sneakers" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Collar and tongue&quot;}">
   <div class="images"></div><div class="name"><div>Sneakers</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#sneakers_laces" data-base="footwear/new/sneakers_laces" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Collar and tongue&quot;}">
+<a class="card" href="#sneakers_laces" data-base="updated/sneakers_laces" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Collar and tongue&quot;}">
   <div class="images"></div><div class="name"><div>Sneakers<small>Laces</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#riding-boots" data-base="footwear/new/riding-boots" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
+<a class="card" href="#riding-boots" data-base="updated/riding-boots" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
   <div class="images"></div><div class="name"><div>Riding Boots<small>Knee high</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#riding-boots_turned" data-base="footwear/new/riding-boots_turned" data-angle="front" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
+<a class="card" href="#riding-boots_turned" data-base="updated/riding-boots_turned" data-angle="front" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
   <div class="images"></div><div class="name"><div>Riding Boots<small>Turned cuff</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#riding-boots_calf" data-base="footwear/new/riding-boots_calf" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
+<a class="card" href="#riding-boots_calf" data-base="updated/riding-boots_calf" data-angle="angle" data-details="{&quot;toe&quot;:&quot;Toe box&quot;,&quot;ankle&quot;:&quot;Ankle and instep&quot;,&quot;join&quot;:&quot;Upper and sole&quot;,&quot;below&quot;:&quot;From below&quot;,&quot;heel&quot;:&quot;Heel&quot;,&quot;rim&quot;:&quot;Shaft opening&quot;}">
   <div class="images"></div><div class="name"><div>Riding Boots<small>Calf length</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#boots" data-base="updated/boots" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
@@ -690,7 +702,7 @@ body:has(dialog[open]){overflow:hidden}
  </a>
 </div></section>
 <section data-group="hands"><h2>Gloves <span>4</span></h2><div class="grid">
-<a class="card" href="#gloves" data-base="accessories/new/gloves" data-angle="side" data-details="{&quot;knuckles&quot;:&quot;Knuckles&quot;,&quot;web&quot;:&quot;Finger roots&quot;,&quot;thumb&quot;:&quot;Thumb&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
+<a class="card" href="#gloves" data-base="updated/gloves" data-angle="side" data-details="{&quot;knuckles&quot;:&quot;Knuckles&quot;,&quot;web&quot;:&quot;Finger roots&quot;,&quot;thumb&quot;:&quot;Thumb&quot;,&quot;cuff&quot;:&quot;Cuff&quot;}">
   <div class="images"></div><div class="name"><div>Full-Finger Gloves<small>Short cuff</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#fingerless" data-base="updated/fingerless" data-angle="side" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
@@ -745,7 +757,7 @@ body:has(dialog[open]){overflow:hidden}
 <a class="card" href="#lower-face-mask" data-base="updated/lower-face-mask" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
   <div class="images"></div><div class="name"><div>Lower-Face Mask<small>Ear loops</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
-<a class="card" href="#eye-mask" data-base="accessories/new/eye-mask" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Eye opening&quot;,&quot;bridge&quot;:&quot;Nose bridge&quot;,&quot;strap&quot;:&quot;Strap join&quot;,&quot;band&quot;:&quot;Back of band&quot;}">
+<a class="card" href="#eye-mask" data-base="updated/eye-mask" data-angle="angle" data-details="{&quot;rim&quot;:&quot;Eye opening&quot;,&quot;bridge&quot;:&quot;Nose bridge&quot;,&quot;strap&quot;:&quot;Strap join&quot;,&quot;band&quot;:&quot;Back of band&quot;}">
   <div class="images"></div><div class="name"><div>Eye Mask</div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 <a class="card" href="#full-face-mask" data-base="updated/full-face-mask" data-angle="angle" data-details="{&quot;construction&quot;:&quot;Construction&quot;}">
@@ -1023,6 +1035,8 @@ Object.assign(views,{isolated:'Isolated · Front',profile:'Isolated · Angle',in
 const template=$('template')
 const subsets={"template-sweatshirt":["sweatshirt","sweatshirt_hood","sweatshirt_short"],"template-t-shirt":["t-shirt","t-shirt_crew","t-shirt_scoop","t-shirt_vneck","t-shirt_straps","t-shirt_halter","t-shirt_strapless","t-shirt_keyhole","t-shirt_cropped"],"template-collared-shirt":["collared-shirt","collared-shirt_pocket"],"template-open-front-jacket":["open-front-jacket","open-front-jacket_long","open-front-jacket_utility"],"swim-tops":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard"],"template-pajama-top":["pajama-top","pajama-top_pocket"],"template-skirt":["skirt","skirt_pleats","skirt_tiers","skirt_a-line","skirt_asymmetric","skirt_ruffled"],"template-trousers":["trousers","trousers_joggers","trousers_tapered","trousers_wide","trousers_cargo-left","trousers_cargo-right","trousers_cargo-pair"],"swim-bottoms":["swim-bottom","swim-bottom_style-string","swim-bottom_style-classic","swim-bottom_style-low-rise","swim-bottom_style-high-cut","swim-bottom_style-high-waisted","swim-bottom_style-cheeky","swim-bottom_style-brazilian","swim-bottom_style-thong","swim-bottom_style-g-string","swim-bottom_style-t-back","swim-bottom_style-v-string","swim-bottom_style-boyshorts","swim-bottom_style-swim-briefs","swim-bottom_style-square-cut","swim-bottom_shorts","swim-bottom_style-trunks","swim-bottom_style-boardshorts","swim-bottom_style-jammers","swim-bottom_style-swim-skirt"],"template-pajama-bottoms":["pajama-bottoms","pajama-bottoms_straight","pajama-bottoms_tapered","pajama-bottoms_jogger"],"template-dress":["dress","dress_scoop-up","dress_halter","dress_halter-up","dress_crew","dress_vneck","dress_straps","dress_strapless","dress_keyhole","dress_short","dress_straight","dress_pleated","dress_tiered","dress_asymmetric","dress_ruffled"],"template-jumpsuit":["jumpsuit","jumpsuit_tapered","jumpsuit_wide","jumpsuit_jogger","jumpsuit_shortened-sleeves"],"template-overalls":["overalls","overalls_tapered","overalls_wide","overalls_jogger"],"template-bodysuit":["bodysuit","bodysuit_full","bodysuit_triathlon"],"swim-suits":["one-piece-swimsuit","one-piece-swimsuit_style-classic","one-piece-swimsuit_style-high-cut","one-piece-swimsuit_style-thong","one-piece-swimsuit_style-plunge","one-piece-swimsuit_style-backless","one-piece-swimsuit_style-strapless","one-piece-swimsuit_style-monokini","one-piece-swimsuit_style-trikini","one-piece-swimsuit_style-slingshot","one-piece-swimsuit_style-cutout","one-piece-swimsuit_style-kneeskin","one-piece-swimsuit_style-surf-suit","one-piece-swimsuit_style-wetsuit","one-piece-swimsuit_style-swimdress","one-piece-swimsuit_style-burkini"],"template-nightdress":["nightdress","nightdress_fitted","nightdress_loose","nightdress_strap","nightdress_strap-up","nightdress_halter","nightdress_halter-up","nightdress_crew","nightdress_scoop","nightdress_vneck","nightdress_strapless","nightdress_keyhole","nightdress_straight"],"template-babydoll":["babydoll"],"template-dressing-gown":["dressing-gown"],"template-peignoir":["peignoir"],"briefs-styles":["briefs","briefs_style-cheeky","briefs_style-brazilian","briefs_style-thong","briefs_style-g-string","briefs_style-t-back","briefs_style-v-string","briefs_style-boyshorts","briefs_style-square-cut"],"bralette-styles":["bralette","bralette_style-cups","bralette_bandeau","bralette_style-underwire","bralette_style-balconette"],"template-camisole":["camisole","camisole_halter","camisole_halter-up","camisole_crew","camisole_vneck","camisole_straps","camisole_strapless","camisole_keyhole","camisole_cropped"],"template-full-slip":["full-slip","full-slip_halter","full-slip_halter-up","full-slip_crew","full-slip_scoop","full-slip_vneck","full-slip_strapless","full-slip_keyhole","full-slip_a-line"],"template-half-slip":["half-slip","half-slip_tiers","half-slip_a-line","half-slip_pleated","half-slip_asymmetric","half-slip_ruffled"],"template-stockings":["stockings","stockings_waist","stockings_cuffed","stockings_calf","stockings_ankle"],"template-arm-sleeves":["arm-sleeves","arm-sleeves_forearm","arm-sleeves_above-elbow"],"template-stiletto-boots":["stiletto-boots"],"template-platform-boots":["platform-boots"],"template-ballet-flats":["ballet-flats","ballet-flats_bow","ballet-flats_flower","ballet-flats_buckle","ballet-flats_strap"],"template-sneakers":["sneakers","sneakers_laces"],"template-riding-boots":["riding-boots","riding-boots_turned","riding-boots_calf"],"template-boots":["boots"],"template-sandals":["sandals","sandals_crossed"],"template-gloves":["gloves"],"template-fingerless":["fingerless"],"template-gauntlets":["gauntlets","gauntlets_turned-cuff"],"template-bicycle-helmet":["bicycle-helmet"],"template-flat-cap":["flat-cap"],"template-newsboy-cap":["newsboy-cap"],"template-sports-visor":["sports-visor"],"template-sherpa-hat":["sherpa-hat"],"template-draped-hood":["draped-hood","draped-hood_lowered","draped-hood_back"],"template-veil":["veil"],"template-beanie":["beanie"],"template-baseball-cap":["baseball-cap"],"template-brimmed-hat":["brimmed-hat"],"template-lower-face-mask":["lower-face-mask"],"template-eye-mask":["eye-mask"],"template-full-face-mask":["full-face-mask"],"tops":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard","camisole_straps"],"fabric":["skirt_tiers","t-shirt"],"footwear":["sneakers","sneakers_laces","riding-boots","riding-boots_turned","riding-boots_calf"],"accessories":["gloves","eye-mask"],"frames":["gloves","eye-mask","cat-eye","cat-eye_rivets"],"pair":["swim-top_style-underwire","swim-top_style-balconette"]}
 Object.assign(subsets,{
+ "fit-styles":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard","swim-bottom","swim-bottom_style-string","swim-bottom_style-classic","swim-bottom_style-low-rise","swim-bottom_style-high-cut","swim-bottom_style-high-waisted","swim-bottom_style-cheeky","swim-bottom_style-brazilian","swim-bottom_style-thong","swim-bottom_style-g-string","swim-bottom_style-t-back","swim-bottom_style-v-string","swim-bottom_style-boyshorts","swim-bottom_style-swim-briefs","swim-bottom_style-square-cut","swim-bottom_shorts","swim-bottom_style-trunks","swim-bottom_style-boardshorts","swim-bottom_style-jammers","swim-bottom_style-swim-skirt","one-piece-swimsuit","one-piece-swimsuit_style-classic","one-piece-swimsuit_style-high-cut","one-piece-swimsuit_style-thong","one-piece-swimsuit_style-plunge","one-piece-swimsuit_style-backless","one-piece-swimsuit_style-strapless","one-piece-swimsuit_style-monokini","one-piece-swimsuit_style-trikini","one-piece-swimsuit_style-slingshot","one-piece-swimsuit_style-cutout","one-piece-swimsuit_style-kneeskin","one-piece-swimsuit_style-surf-suit","one-piece-swimsuit_style-wetsuit","one-piece-swimsuit_style-swimdress","one-piece-swimsuit_style-burkini","briefs","briefs_style-cheeky","briefs_style-brazilian","briefs_style-thong","briefs_style-g-string","briefs_style-t-back","briefs_style-v-string","briefs_style-boyshorts","briefs_style-square-cut","bralette","bralette_style-cups","bralette_bandeau","bralette_style-underwire","bralette_style-balconette"],
+ "fit-all":cards.filter(c=>!['eyewear','hair'].includes(groupOf(c))).map(idOf),
  "hair-bases": [ "hair-wavy-bob", "hair-textured-crop", "hair-mullet", "hair-mohawk", "hair-swept", "hair-long-loose", "hair-coily-afro", "hair-ponytail", "hair-bun-updo", "hair-braids-twists", "hair-locs", "hair-undercut" ],
  "hair-looks": [ "hair-french-crop", "hair-short-quiff", "hair-pixie-cut", "hair-caesar-cut", "hair-bowl-cut", "hair-two-block-cut", "hair-buzz-cut", "hair-crew-cut", "hair-high-and-tight", "hair-low-taper-afro", "hair-short-coily-fade", "hair-flat-top", "hair-ivy-league", "hair-classic-side-part", "hair-slick-back", "hair-pompadour", "hair-center-part-curtains", "hair-hockey-flow", "hair-blunt-bob", "hair-long-bob", "hair-wolf-cut", "hair-shag-cut", "hair-butterfly-cut", "hair-hime-cut", "hair-half-up", "hair-modern-mullet", "hair-classic-mullet", "hair-faux-hawk", "hair-mohawk-mullet", "hair-low-side-ponytail", "hair-space-buns", "hair-braided-pigtails", "hair-bubble-ponytail", "hair-french-braid", "hair-dutch-braid", "hair-cornrows", "hair-crown-braid", "hair-box-braids", "hair-bantu-knots", "hair-french-twist", "hair-victory-rolls", "hair-finger-waves", "hair-liberty-spikes", "hair-low-pigtails", "hair-high-pigtails", "hair-rope-twist-pigtails", "hair-bubble-pigtails", "hair-half-up-top-knot", "hair-half-up-space-buns", "hair-double-dutch-braids", "hair-braided-bun", "hair-mohawk-braided-sides" ],
  "hair-family-wavy-bob": [ "hair-wavy-bob", "hair-center-part-curtains", "hair-hockey-flow", "hair-blunt-bob", "hair-long-bob" ],
@@ -1041,6 +1055,7 @@ Object.assign(subsets,{
 function titleOf(card){return [...card.querySelector('.name div').childNodes].map(n=>n.textContent).join(' · ')}
 let group='all',current,visible=cards,materialChosen=false
 function imagePath(card,view){
+ if(view.startsWith('earlier-'))return 'earlier/'+idOf(card)+'/matte-'+view.slice(8)+'.webp'
  return card.dataset.base+'/'+view+(groupOf(card)==='hair'?'.jpg':'.png')
 }
 function galleryView(card){
@@ -1049,24 +1064,38 @@ function galleryView(card){
 }
 function render(){
  const hair=group==='hair'||group.startsWith('hair-')
- material.disabled=['isolated','profile','inside','wire'].includes(camera.value)
+
  camera.querySelector('[value="inside"]').textContent=hair?'Crown':group==='all'?'Interior / Crown':'Interior'
- const paired=camera.value==='pair'
+ const fitGroup=group==='fit-styles'||group==='fit-all'
+ $('fitInfo').hidden=!fitGroup
+ $('fitSwitch').href=group==='fit-styles'?'#fit-all':'#fit-styles'
+ $('fitSwitch').textContent=group==='fit-styles'?'See all 210 wardrobe looks →':'See 65 named styles →'
+ $('compare').hidden=!fitGroup
+ if(!fitGroup&&camera.value.startsWith('compare-'))camera.value='auto'
+ const compare=camera.value.startsWith('compare-')
+ const angle=camera.value.slice(8)
+ material.disabled=compare||['isolated','profile','inside','wire'].includes(camera.value)
+ const paired=compare||camera.value==='pair'||camera.value==='fit'
  const layout=document.querySelector('main').classList
  layout.toggle('pair',paired)
+ layout.toggle('compare',compare)
  layout.toggle('frames',group==='frames')
  template.value=hair||Object.hasOwn(subsets,group)?group:'all'
  if(!materialChosen)material.value=hair?'creator':'matte'
- const active=Object.hasOwn(subsets,group)?[...new Set(subsets[group].map(key=>groupOf(byId.get(key))))]:[group]
+ if(compare)material.value='matte'
+ const active=fitGroup?['fit-styles']:Object.hasOwn(subsets,group)?[...new Set(subsets[group].map(key=>groupOf(byId.get(key))))]:[group]
  for(const b of filters)b.setAttribute('aria-pressed',active.includes(b.dataset.group))
  for(const card of cards){
   card.hidden=group!=='all'&&!(Object.hasOwn(subsets,group)?subsets[group].includes(idOf(card)):groupOf(card)===group)
   if(card.hidden)continue
-  const photos=paired?[material.value+'-front',material.value+'-back']:[galleryView(card)]
+  let photos
+  if(compare)photos=['earlier-'+angle,'matte-'+angle]
+  else if(paired)photos=[material.value+'-front',material.value+(camera.value==='fit'?'-side':'-back')]
+  else photos=[galleryView(card)]
   card.querySelector('.images').replaceChildren(...photos.map(view=>{
    const img=new Image()
    img.loading='lazy'
-   img.alt=titleOf(card)+' · '+(JSON.parse(card.dataset.details)[view]||views[view])
+   img.alt=titleOf(card)+' · '+(JSON.parse(card.dataset.details)[view]||views[view]||'Earlier · '+standard[angle])
    img.dataset.view=view
    img.src=imagePath(card,view)
    return img
@@ -1083,6 +1112,8 @@ function render(){
 function setHash(value){history.replaceState(null,'',location.pathname+location.search+(value?'#'+value:''))}
 function choose(key){
  $('notice').hidden=true
+ if(key==='fit-styles'||key==='fit-all')camera.value='fit'
+ else if((group==='fit-styles'||group==='fit-all')&&camera.value==='fit'&&['hair','eyewear','all'].includes(key))camera.value='auto'
  group=key
  setHash(key==='all'?'':key)
  render()
@@ -1091,13 +1122,18 @@ function choose(key){
 function show(card,view){
  current=card
  const options={...views,...JSON.parse(card.dataset.details)}
+ if(subsets['fit-all'].includes(idOf(card))){
+  options['earlier-front']='Earlier · Front (2E)'
+  options['earlier-side']='Earlier · Side (2E)'
+ }
  pick.replaceChildren(...Object.entries(options).map(([key,label])=>new Option(label,key)))
  pick.value=Object.hasOwn(options,view)?view:material.value+'-'+card.dataset.angle
  const title=titleOf(card)
  $('title').textContent=title
  $('shot').alt=title+' · '+options[pick.value]
  $('photo').href=$('shot').src=imagePath(card,pick.value)
- setHash(idOf(card)+'/'+pick.value)
+ const fit=group==='fit-styles'||group==='fit-all'
+ setHash(idOf(card)+'/'+pick.value+(fit?'/'+group+'/'+camera.value:''))
  if(!viewer.open){viewer.showModal();$('close').focus()}
 }
 function step(n){
@@ -1106,11 +1142,15 @@ function step(n){
 }
 function change(n){show(current,pick.options[(pick.selectedIndex+n+pick.length)%pick.length].value)}
 function load(){
- const [key,view]=location.hash.slice(1).split('/')
+ const [key,view,context,mode]=location.hash.slice(1).split('/')
  const card=byId.get(key)
  $('notice').hidden=true
  if(card){
   group=subsets.frames.includes(key)?'frames':groupOf(card)
+  if(['fit-styles','fit-all'].includes(context)&&subsets[context].includes(key)){
+   group=context
+   camera.value=[...camera.options].some(o=>o.value===mode)?mode:'fit'
+  }
   render()
   show(card,view)
   return
@@ -1119,6 +1159,10 @@ function load(){
  const known=filters.some(b=>b.dataset.group===key)||Object.hasOwn(subsets,key)
  $('notice').hidden=!key||known
  group=known?key:'all'
+ if(group==='fit-styles'||group==='fit-all'){
+  if(!camera.value.startsWith('compare-'))camera.value='fit'
+  scrollTo(0,0)
+ }
  if(Object.hasOwn(views,view)){
   const [type,angle]=view.split('-')
   if(angle){material.value=type;materialChosen=true}
