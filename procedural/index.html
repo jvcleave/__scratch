@@ -79,7 +79,7 @@ body:has(dialog[open]){overflow:hidden}
 </style>
 <header>
  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 8a4 4 0 1 1 6 3.5c-2 1-2 1-2 3M15 14.5 3 21a1.5 1.5 0 0 0 .7 2.9h22.6A1.5 1.5 0 0 0 27 21L15 14.5Z"/></svg>Character Creator</div>
-<span id="count" aria-live="polite">225 looks</span>
+<span id="count" aria-live="polite">289 looks</span>
 </header>
 <div class="review"><h1>Native geometry</h1>
  <a href="pass-3/">Pass 3 · Fit and motion <span aria-hidden="true">→</span></a>
@@ -96,9 +96,10 @@ body:has(dialog[open]){overflow:hidden}
   <button data-group="headwear">Headwear</button>
   <button data-group="masks">Masks</button>
   <button data-group="eyewear">Eyewear Maker</button>
+  <button data-group="hair">Hair Creator</button>
  </div>
  <div class="row" id="choices">
-  <select aria-label="Template or review group" id="template"><option value="all">All templates</option><optgroup label="Tops"><option value="template-sweatshirt">Sweatshirt (3)</option><option value="template-t-shirt">T-Shirt (9)</option><option value="template-collared-shirt">Collared Shirt (2)</option><option value="template-open-front-jacket">Jacket (3)</option><option value="swim-tops">Swim Top (15)</option><option value="template-pajama-top">Pajama Top (2)</option></optgroup><optgroup label="Bottoms"><option value="template-skirt">Skirt (6)</option><option value="template-trousers">Trousers (7)</option><option value="swim-bottoms">Swim Bottom (20)</option><option value="template-pajama-bottoms">Pajama Bottoms (4)</option></optgroup><optgroup label="Outfits"><option value="template-dress">Dress (15)</option><option value="template-jumpsuit">Jumpsuit (5)</option><option value="template-overalls">Overalls (4)</option><option value="template-bodysuit">Bodysuit (3)</option><option value="swim-suits">One-Piece Swimsuit (16)</option><option value="template-nightdress">Nightdress/Chemise (13)</option><option value="template-babydoll">Babydoll (1)</option><option value="template-dressing-gown">Dressing Gown (1)</option><option value="template-peignoir">Peignoir (1)</option></optgroup><optgroup label="Underwear"><option value="briefs-styles">Briefs (9)</option><option value="bralette-styles">Bralette (5)</option><option value="template-camisole">Camisole (9)</option><option value="template-full-slip">Full Slip (9)</option><option value="template-half-slip">Half Slip (6)</option><option value="template-stockings">Footed Stockings (5)</option><option value="template-arm-sleeves">Arm Sleeves (3)</option></optgroup><optgroup label="Shoes"><option value="template-stiletto-boots">Stiletto Booties (1)</option><option value="template-platform-boots">Platform Boots (1)</option><option value="template-ballet-flats">Ballet Flats (5)</option><option value="template-sneakers">Sneakers (2)</option><option value="template-riding-boots">Riding Boots (3)</option><option value="template-boots">Ankle Boots (1)</option><option value="template-sandals">Sandals (2)</option></optgroup><optgroup label="Gloves"><option value="template-gloves">Full-Finger Gloves (1)</option><option value="template-fingerless">Fingerless Gloves (1)</option><option value="template-gauntlets">Gauntlets (2)</option></optgroup><optgroup label="Headwear"><option value="template-bicycle-helmet">Bicycle Helmet (1)</option><option value="template-flat-cap">Flat Cap (1)</option><option value="template-newsboy-cap">Newsboy Cap (1)</option><option value="template-sports-visor">Sports Visor (1)</option><option value="template-sherpa-hat">Sherpa Hat (1)</option><option value="template-draped-hood">Draped Hood (3)</option><option value="template-veil">Veil (1)</option><option value="template-beanie">Beanie (1)</option><option value="template-baseball-cap">Baseball Cap (1)</option><option value="template-brimmed-hat">Brimmed Hat (1)</option></optgroup><optgroup label="Masks"><option value="template-lower-face-mask">Lower-Face Mask (1)</option><option value="template-eye-mask">Eye Mask (1)</option><option value="template-full-face-mask">Full-Face Mask (1)</option></optgroup><optgroup label="Review groups"><option value="tops">Swim Tops and Camisole</option><option value="fabric">Fabric and sleeves</option><option value="footwear">Riding Boots and Sneakers</option><option value="frames">Frames and accessories</option><option value="accessories">Eye Mask and Gloves</option><option value="pair">Underwire and Balconette</option></optgroup></select>
+  <select aria-label="Template or review group" id="template"><option value="all">All templates</option><optgroup label="Tops"><option value="template-sweatshirt">Sweatshirt (3)</option><option value="template-t-shirt">T-Shirt (9)</option><option value="template-collared-shirt">Collared Shirt (2)</option><option value="template-open-front-jacket">Jacket (3)</option><option value="swim-tops">Swim Top (15)</option><option value="template-pajama-top">Pajama Top (2)</option></optgroup><optgroup label="Bottoms"><option value="template-skirt">Skirt (6)</option><option value="template-trousers">Trousers (7)</option><option value="swim-bottoms">Swim Bottom (20)</option><option value="template-pajama-bottoms">Pajama Bottoms (4)</option></optgroup><optgroup label="Outfits"><option value="template-dress">Dress (15)</option><option value="template-jumpsuit">Jumpsuit (5)</option><option value="template-overalls">Overalls (4)</option><option value="template-bodysuit">Bodysuit (3)</option><option value="swim-suits">One-Piece Swimsuit (16)</option><option value="template-nightdress">Nightdress/Chemise (13)</option><option value="template-babydoll">Babydoll (1)</option><option value="template-dressing-gown">Dressing Gown (1)</option><option value="template-peignoir">Peignoir (1)</option></optgroup><optgroup label="Underwear"><option value="briefs-styles">Briefs (9)</option><option value="bralette-styles">Bralette (5)</option><option value="template-camisole">Camisole (9)</option><option value="template-full-slip">Full Slip (9)</option><option value="template-half-slip">Half Slip (6)</option><option value="template-stockings">Footed Stockings (5)</option><option value="template-arm-sleeves">Arm Sleeves (3)</option></optgroup><optgroup label="Shoes"><option value="template-stiletto-boots">Stiletto Booties (1)</option><option value="template-platform-boots">Platform Boots (1)</option><option value="template-ballet-flats">Ballet Flats (5)</option><option value="template-sneakers">Sneakers (2)</option><option value="template-riding-boots">Riding Boots (3)</option><option value="template-boots">Ankle Boots (1)</option><option value="template-sandals">Sandals (2)</option></optgroup><optgroup label="Gloves"><option value="template-gloves">Full-Finger Gloves (1)</option><option value="template-fingerless">Fingerless Gloves (1)</option><option value="template-gauntlets">Gauntlets (2)</option></optgroup><optgroup label="Headwear"><option value="template-bicycle-helmet">Bicycle Helmet (1)</option><option value="template-flat-cap">Flat Cap (1)</option><option value="template-newsboy-cap">Newsboy Cap (1)</option><option value="template-sports-visor">Sports Visor (1)</option><option value="template-sherpa-hat">Sherpa Hat (1)</option><option value="template-draped-hood">Draped Hood (3)</option><option value="template-veil">Veil (1)</option><option value="template-beanie">Beanie (1)</option><option value="template-baseball-cap">Baseball Cap (1)</option><option value="template-brimmed-hat">Brimmed Hat (1)</option></optgroup><optgroup label="Masks"><option value="template-lower-face-mask">Lower-Face Mask (1)</option><option value="template-eye-mask">Eye Mask (1)</option><option value="template-full-face-mask">Full-Face Mask (1)</option></optgroup><optgroup label="Hair Creator"><option value="hair">All hairstyles (64)</option><option value="hair-bases">Editable bases (12)</option><option value="hair-looks">Starting looks (52)</option><option value="hair-family-wavy-bob">Wavy Bob (5)</option><option value="hair-family-textured-crop">Textured Crop (10)</option><option value="hair-family-mullet">Mullet (3)</option><option value="hair-family-mohawk">Mohawk (5)</option><option value="hair-family-swept">Swept (5)</option><option value="hair-family-long-loose">Long (8)</option><option value="hair-family-coily-afro">Coily / Afro (4)</option><option value="hair-family-ponytail">Ponytail (6)</option><option value="hair-family-bun-updo">Bun / Updo (7)</option><option value="hair-family-braids-twists">Braids / Twists (9)</option><option value="hair-family-locs">Locs (1)</option><option value="hair-family-undercut">Undercut / Asymmetric (1)</option></optgroup><optgroup label="Review groups"><option value="tops">Swim Tops and Camisole</option><option value="fabric">Fabric and sleeves</option><option value="footwear">Riding Boots and Sneakers</option><option value="frames">Frames and accessories</option><option value="accessories">Eye Mask and Gloves</option><option value="pair">Underwire and Balconette</option></optgroup></select>
   <select aria-label="Material" id="material"><option value="matte">Matte</option><option value="creator">Creator</option></select>
   <select aria-label="Gallery view" id="camera"><option value="auto">Gallery view</option><option value="pair">Front + back</option><option value="front">Front</option><option value="angle">Three-quarter</option><option value="side">Side</option><option value="back">Back</option><option value="isolated">Isolated</option><option value="profile">Isolated angle</option><option value="inside">Interior</option><option value="wire">Wireframe</option></select>
  </div>
@@ -798,6 +799,200 @@ body:has(dialog[open]){overflow:hidden}
   <div class="images"></div><div class="name"><div>Pince-nez<small>Round · Wire</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
  </a>
 </div></section>
+<section data-group="hair"><h2>Hair Creator <span>64</span></h2><div class="grid">
+<a class="card" href="#hair-wavy-bob" data-base="hair/wavy-bob" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Wavy Bob<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-textured-crop" data-base="hair/textured-crop" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Textured Crop<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-mullet" data-base="hair/mullet" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Mullet<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-mohawk" data-base="hair/mohawk" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Mohawk<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-swept" data-base="hair/swept" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Swept<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-long-loose" data-base="hair/long-loose" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Long<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-coily-afro" data-base="hair/coily-afro" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Coily / Afro<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-ponytail" data-base="hair/ponytail" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Ponytail<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-bun-updo" data-base="hair/bun-updo" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Bun / Updo<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-braids-twists" data-base="hair/braids-twists" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Braids / Twists<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-locs" data-base="hair/locs" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Locs<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-undercut" data-base="hair/undercut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Undercut / Asymmetric<small>Editable base</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-french-crop" data-base="hair/french-crop" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>French Crop<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-short-quiff" data-base="hair/short-quiff" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Short Quiff<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-pixie-cut" data-base="hair/pixie-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Pixie Cut<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-caesar-cut" data-base="hair/caesar-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Caesar Cut<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-bowl-cut" data-base="hair/bowl-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Bowl Cut<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-two-block-cut" data-base="hair/two-block-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Two-Block Cut<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-buzz-cut" data-base="hair/buzz-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Buzz Cut<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-crew-cut" data-base="hair/crew-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Crew Cut<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-high-and-tight" data-base="hair/high-and-tight" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>High and Tight<small>Textured Crop</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-low-taper-afro" data-base="hair/low-taper-afro" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Low Taper Afro<small>Coily / Afro</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-short-coily-fade" data-base="hair/short-coily-fade" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Short Coily Fade<small>Coily / Afro</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-flat-top" data-base="hair/flat-top" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Flat Top<small>Coily / Afro</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-ivy-league" data-base="hair/ivy-league" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Ivy League<small>Swept</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-classic-side-part" data-base="hair/classic-side-part" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Classic Side Part<small>Swept</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-slick-back" data-base="hair/slick-back" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Slick Back<small>Swept</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-pompadour" data-base="hair/pompadour" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Pompadour<small>Swept</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-center-part-curtains" data-base="hair/center-part-curtains" data-angle="front" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Center-Part Curtains<small>Wavy Bob</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-hockey-flow" data-base="hair/hockey-flow" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Hockey Flow<small>Wavy Bob</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-blunt-bob" data-base="hair/blunt-bob" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Blunt Bob<small>Wavy Bob</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-long-bob" data-base="hair/long-bob" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Long Bob (Lob)<small>Wavy Bob</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-wolf-cut" data-base="hair/wolf-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Wolf Cut<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-shag-cut" data-base="hair/shag-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Shag Cut<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-butterfly-cut" data-base="hair/butterfly-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Butterfly Cut<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-hime-cut" data-base="hair/hime-cut" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Hime Cut<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-half-up" data-base="hair/half-up" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Half-Up, Half-Down<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-modern-mullet" data-base="hair/modern-mullet" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Modern Mullet<small>Mullet</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-classic-mullet" data-base="hair/classic-mullet" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Classic Mullet<small>Mullet</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-faux-hawk" data-base="hair/faux-hawk" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Faux Hawk<small>Mohawk</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-mohawk-mullet" data-base="hair/mohawk-mullet" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Mohawk Mullet<small>Mohawk</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-low-side-ponytail" data-base="hair/low-side-ponytail" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Low Side Ponytail<small>Ponytail</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-space-buns" data-base="hair/space-buns" data-angle="front" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Space Buns<small>Bun / Updo</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-braided-pigtails" data-base="hair/braided-pigtails" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Braided Pigtails<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-bubble-ponytail" data-base="hair/bubble-ponytail" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Bubble Ponytail<small>Ponytail</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-french-braid" data-base="hair/french-braid" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>French Braid<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-dutch-braid" data-base="hair/dutch-braid" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Dutch Braid<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-cornrows" data-base="hair/cornrows" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Cornrows<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-crown-braid" data-base="hair/crown-braid" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Crown Braid<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-box-braids" data-base="hair/box-braids" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Box Braids<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-bantu-knots" data-base="hair/bantu-knots" data-angle="angle" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Bantu Knots<small>Bun / Updo</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-french-twist" data-base="hair/french-twist" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>French Twist<small>Bun / Updo</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-victory-rolls" data-base="hair/victory-rolls" data-angle="front" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Victory Rolls<small>Bun / Updo</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-finger-waves" data-base="hair/finger-waves" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Finger Waves<small>Bun / Updo</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-liberty-spikes" data-base="hair/liberty-spikes" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Liberty Spikes<small>Mohawk</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-low-pigtails" data-base="hair/low-pigtails" data-angle="front" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Low Pigtails<small>Ponytail</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-high-pigtails" data-base="hair/high-pigtails" data-angle="front" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>High Pigtails<small>Ponytail</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-rope-twist-pigtails" data-base="hair/rope-twist-pigtails" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Rope Twist Pigtails<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-bubble-pigtails" data-base="hair/bubble-pigtails" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Bubble Pigtails<small>Ponytail</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-half-up-top-knot" data-base="hair/half-up-top-knot" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Half-Up Top Knot<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-half-up-space-buns" data-base="hair/half-up-space-buns" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Half-Up Space Buns<small>Long</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-double-dutch-braids" data-base="hair/double-dutch-braids" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Double Dutch Braids<small>Braids / Twists</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-braided-bun" data-base="hair/braided-bun" data-angle="back" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Braided Bun<small>Bun / Updo</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+<a class="card" href="#hair-mohawk-braided-sides" data-base="hair/mohawk-braided-sides" data-angle="side" data-details="{&quot;inside&quot;: &quot;Crown&quot;}">
+  <div class="images"></div><div class="name"><div>Mohawk with Braided Sides<small>Mohawk</small></div><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17 17 3M5 3h12v12"/></svg></div>
+ </a>
+</div></section>
 </main>
 <footer><span>Select a look for details and full-size images.</span><button id="top">Back to top ↑</button></footer>
 <dialog aria-labelledby="title" id="viewer">
@@ -827,20 +1022,41 @@ for(const [type,label] of [['matte','Matte'],['creator','Creator']]){
 Object.assign(views,{isolated:'Isolated · Front',profile:'Isolated · Angle',inside:'Interior',wire:'Wireframe'})
 const template=$('template')
 const subsets={"template-sweatshirt":["sweatshirt","sweatshirt_hood","sweatshirt_short"],"template-t-shirt":["t-shirt","t-shirt_crew","t-shirt_scoop","t-shirt_vneck","t-shirt_straps","t-shirt_halter","t-shirt_strapless","t-shirt_keyhole","t-shirt_cropped"],"template-collared-shirt":["collared-shirt","collared-shirt_pocket"],"template-open-front-jacket":["open-front-jacket","open-front-jacket_long","open-front-jacket_utility"],"swim-tops":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard"],"template-pajama-top":["pajama-top","pajama-top_pocket"],"template-skirt":["skirt","skirt_pleats","skirt_tiers","skirt_a-line","skirt_asymmetric","skirt_ruffled"],"template-trousers":["trousers","trousers_joggers","trousers_tapered","trousers_wide","trousers_cargo-left","trousers_cargo-right","trousers_cargo-pair"],"swim-bottoms":["swim-bottom","swim-bottom_style-string","swim-bottom_style-classic","swim-bottom_style-low-rise","swim-bottom_style-high-cut","swim-bottom_style-high-waisted","swim-bottom_style-cheeky","swim-bottom_style-brazilian","swim-bottom_style-thong","swim-bottom_style-g-string","swim-bottom_style-t-back","swim-bottom_style-v-string","swim-bottom_style-boyshorts","swim-bottom_style-swim-briefs","swim-bottom_style-square-cut","swim-bottom_shorts","swim-bottom_style-trunks","swim-bottom_style-boardshorts","swim-bottom_style-jammers","swim-bottom_style-swim-skirt"],"template-pajama-bottoms":["pajama-bottoms","pajama-bottoms_straight","pajama-bottoms_tapered","pajama-bottoms_jogger"],"template-dress":["dress","dress_scoop-up","dress_halter","dress_halter-up","dress_crew","dress_vneck","dress_straps","dress_strapless","dress_keyhole","dress_short","dress_straight","dress_pleated","dress_tiered","dress_asymmetric","dress_ruffled"],"template-jumpsuit":["jumpsuit","jumpsuit_tapered","jumpsuit_wide","jumpsuit_jogger","jumpsuit_shortened-sleeves"],"template-overalls":["overalls","overalls_tapered","overalls_wide","overalls_jogger"],"template-bodysuit":["bodysuit","bodysuit_full","bodysuit_triathlon"],"swim-suits":["one-piece-swimsuit","one-piece-swimsuit_style-classic","one-piece-swimsuit_style-high-cut","one-piece-swimsuit_style-thong","one-piece-swimsuit_style-plunge","one-piece-swimsuit_style-backless","one-piece-swimsuit_style-strapless","one-piece-swimsuit_style-monokini","one-piece-swimsuit_style-trikini","one-piece-swimsuit_style-slingshot","one-piece-swimsuit_style-cutout","one-piece-swimsuit_style-kneeskin","one-piece-swimsuit_style-surf-suit","one-piece-swimsuit_style-wetsuit","one-piece-swimsuit_style-swimdress","one-piece-swimsuit_style-burkini"],"template-nightdress":["nightdress","nightdress_fitted","nightdress_loose","nightdress_strap","nightdress_strap-up","nightdress_halter","nightdress_halter-up","nightdress_crew","nightdress_scoop","nightdress_vneck","nightdress_strapless","nightdress_keyhole","nightdress_straight"],"template-babydoll":["babydoll"],"template-dressing-gown":["dressing-gown"],"template-peignoir":["peignoir"],"briefs-styles":["briefs","briefs_style-cheeky","briefs_style-brazilian","briefs_style-thong","briefs_style-g-string","briefs_style-t-back","briefs_style-v-string","briefs_style-boyshorts","briefs_style-square-cut"],"bralette-styles":["bralette","bralette_style-cups","bralette_bandeau","bralette_style-underwire","bralette_style-balconette"],"template-camisole":["camisole","camisole_halter","camisole_halter-up","camisole_crew","camisole_vneck","camisole_straps","camisole_strapless","camisole_keyhole","camisole_cropped"],"template-full-slip":["full-slip","full-slip_halter","full-slip_halter-up","full-slip_crew","full-slip_scoop","full-slip_vneck","full-slip_strapless","full-slip_keyhole","full-slip_a-line"],"template-half-slip":["half-slip","half-slip_tiers","half-slip_a-line","half-slip_pleated","half-slip_asymmetric","half-slip_ruffled"],"template-stockings":["stockings","stockings_waist","stockings_cuffed","stockings_calf","stockings_ankle"],"template-arm-sleeves":["arm-sleeves","arm-sleeves_forearm","arm-sleeves_above-elbow"],"template-stiletto-boots":["stiletto-boots"],"template-platform-boots":["platform-boots"],"template-ballet-flats":["ballet-flats","ballet-flats_bow","ballet-flats_flower","ballet-flats_buckle","ballet-flats_strap"],"template-sneakers":["sneakers","sneakers_laces"],"template-riding-boots":["riding-boots","riding-boots_turned","riding-boots_calf"],"template-boots":["boots"],"template-sandals":["sandals","sandals_crossed"],"template-gloves":["gloves"],"template-fingerless":["fingerless"],"template-gauntlets":["gauntlets","gauntlets_turned-cuff"],"template-bicycle-helmet":["bicycle-helmet"],"template-flat-cap":["flat-cap"],"template-newsboy-cap":["newsboy-cap"],"template-sports-visor":["sports-visor"],"template-sherpa-hat":["sherpa-hat"],"template-draped-hood":["draped-hood","draped-hood_lowered","draped-hood_back"],"template-veil":["veil"],"template-beanie":["beanie"],"template-baseball-cap":["baseball-cap"],"template-brimmed-hat":["brimmed-hat"],"template-lower-face-mask":["lower-face-mask"],"template-eye-mask":["eye-mask"],"template-full-face-mask":["full-face-mask"],"tops":["swim-top","swim-top_style-sliding","swim-top_style-halter","swim-top_style-bandeau","swim-top_sport","swim-top_style-micro","swim-top_style-underwire","swim-top_style-balconette","swim-top_style-bralette","swim-top_style-scoop","swim-top_style-plunge","swim-top_style-one-shoulder","swim-top_style-cross-back","swim-top_style-tankini","swim-top_style-rash-guard","camisole_straps"],"fabric":["skirt_tiers","t-shirt"],"footwear":["sneakers","sneakers_laces","riding-boots","riding-boots_turned","riding-boots_calf"],"accessories":["gloves","eye-mask"],"frames":["gloves","eye-mask","cat-eye","cat-eye_rivets"],"pair":["swim-top_style-underwire","swim-top_style-balconette"]}
+Object.assign(subsets,{
+ "hair-bases": [ "hair-wavy-bob", "hair-textured-crop", "hair-mullet", "hair-mohawk", "hair-swept", "hair-long-loose", "hair-coily-afro", "hair-ponytail", "hair-bun-updo", "hair-braids-twists", "hair-locs", "hair-undercut" ],
+ "hair-looks": [ "hair-french-crop", "hair-short-quiff", "hair-pixie-cut", "hair-caesar-cut", "hair-bowl-cut", "hair-two-block-cut", "hair-buzz-cut", "hair-crew-cut", "hair-high-and-tight", "hair-low-taper-afro", "hair-short-coily-fade", "hair-flat-top", "hair-ivy-league", "hair-classic-side-part", "hair-slick-back", "hair-pompadour", "hair-center-part-curtains", "hair-hockey-flow", "hair-blunt-bob", "hair-long-bob", "hair-wolf-cut", "hair-shag-cut", "hair-butterfly-cut", "hair-hime-cut", "hair-half-up", "hair-modern-mullet", "hair-classic-mullet", "hair-faux-hawk", "hair-mohawk-mullet", "hair-low-side-ponytail", "hair-space-buns", "hair-braided-pigtails", "hair-bubble-ponytail", "hair-french-braid", "hair-dutch-braid", "hair-cornrows", "hair-crown-braid", "hair-box-braids", "hair-bantu-knots", "hair-french-twist", "hair-victory-rolls", "hair-finger-waves", "hair-liberty-spikes", "hair-low-pigtails", "hair-high-pigtails", "hair-rope-twist-pigtails", "hair-bubble-pigtails", "hair-half-up-top-knot", "hair-half-up-space-buns", "hair-double-dutch-braids", "hair-braided-bun", "hair-mohawk-braided-sides" ],
+ "hair-family-wavy-bob": [ "hair-wavy-bob", "hair-center-part-curtains", "hair-hockey-flow", "hair-blunt-bob", "hair-long-bob" ],
+ "hair-family-textured-crop": [ "hair-textured-crop", "hair-french-crop", "hair-short-quiff", "hair-pixie-cut", "hair-caesar-cut", "hair-bowl-cut", "hair-two-block-cut", "hair-buzz-cut", "hair-crew-cut", "hair-high-and-tight" ],
+ "hair-family-mullet": [ "hair-mullet", "hair-modern-mullet", "hair-classic-mullet" ],
+ "hair-family-mohawk": [ "hair-mohawk", "hair-faux-hawk", "hair-mohawk-mullet", "hair-liberty-spikes", "hair-mohawk-braided-sides" ],
+ "hair-family-swept": [ "hair-swept", "hair-ivy-league", "hair-classic-side-part", "hair-slick-back", "hair-pompadour" ],
+ "hair-family-long-loose": [ "hair-long-loose", "hair-wolf-cut", "hair-shag-cut", "hair-butterfly-cut", "hair-hime-cut", "hair-half-up", "hair-half-up-top-knot", "hair-half-up-space-buns" ],
+ "hair-family-coily-afro": [ "hair-coily-afro", "hair-low-taper-afro", "hair-short-coily-fade", "hair-flat-top" ],
+ "hair-family-ponytail": [ "hair-ponytail", "hair-low-side-ponytail", "hair-bubble-ponytail", "hair-low-pigtails", "hair-high-pigtails", "hair-bubble-pigtails" ],
+ "hair-family-bun-updo": [ "hair-bun-updo", "hair-space-buns", "hair-bantu-knots", "hair-french-twist", "hair-victory-rolls", "hair-finger-waves", "hair-braided-bun" ],
+ "hair-family-braids-twists": [ "hair-braids-twists", "hair-braided-pigtails", "hair-french-braid", "hair-dutch-braid", "hair-cornrows", "hair-crown-braid", "hair-box-braids", "hair-rope-twist-pigtails", "hair-double-dutch-braids" ],
+ "hair-family-locs": [ "hair-locs" ],
+ "hair-family-undercut": [ "hair-undercut" ]
+})
 function titleOf(card){return [...card.querySelector('.name div').childNodes].map(n=>n.textContent).join(' · ')}
-let group='all',current,visible=cards
-function imagePath(card,view){return card.dataset.base+'/'+view+'.png'}
+let group='all',current,visible=cards,materialChosen=false
+function imagePath(card,view){
+ return card.dataset.base+'/'+view+(groupOf(card)==='hair'?'.jpg':'.png')
+}
 function galleryView(card){
  const angle=camera.value==='auto'?card.dataset.angle:camera.value
  return Object.hasOwn(standard,angle)?material.value+'-'+angle:angle
 }
 function render(){
+ const hair=group==='hair'||group.startsWith('hair-')
  material.disabled=['isolated','profile','inside','wire'].includes(camera.value)
+ camera.querySelector('[value="inside"]').textContent=hair?'Crown':group==='all'?'Interior / Crown':'Interior'
  const paired=camera.value==='pair'
  const layout=document.querySelector('main').classList
  layout.toggle('pair',paired)
  layout.toggle('frames',group==='frames')
- template.value=Object.hasOwn(subsets,group)?group:'all'
+ template.value=hair||Object.hasOwn(subsets,group)?group:'all'
+ if(!materialChosen)material.value=hair?'creator':'matte'
  const active=Object.hasOwn(subsets,group)?[...new Set(subsets[group].map(key=>groupOf(byId.get(key))))]:[group]
  for(const b of filters)b.setAttribute('aria-pressed',active.includes(b.dataset.group))
  for(const card of cards){
@@ -850,14 +1066,14 @@ function render(){
   card.querySelector('.images').replaceChildren(...photos.map(view=>{
    const img=new Image()
    img.loading='lazy'
-   img.alt=titleOf(card)+' · '+views[view]
+   img.alt=titleOf(card)+' · '+(JSON.parse(card.dataset.details)[view]||views[view])
    img.dataset.view=view
    img.src=imagePath(card,view)
    return img
   }))
  }
  visible=cards.filter(card=>!card.hidden)
- $('count').textContent=visible.length+' looks'
+ $('count').textContent=visible.length+(visible.length===1?' look':' looks')
  for(const section of sections){
   const count=section.querySelectorAll('.card:not([hidden])').length
   section.hidden=!count
@@ -905,7 +1121,7 @@ function load(){
  group=known?key:'all'
  if(Object.hasOwn(views,view)){
   const [type,angle]=view.split('-')
-  if(angle)material.value=type
+  if(angle){material.value=type;materialChosen=true}
   camera.value=angle||type
  }
  render()
@@ -913,7 +1129,8 @@ function load(){
 template.onchange=()=>choose(template.value)
 for(const b of filters)b.onclick=()=>choose(b.dataset.group)
 $('top').onclick=()=>scrollTo(0,0)
-material.onchange=camera.onchange=render
+material.onchange=()=>{materialChosen=true;render()}
+camera.onchange=render
 for(const card of cards)card.onclick=e=>{
  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
  e.preventDefault()
