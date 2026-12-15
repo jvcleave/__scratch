@@ -1,0 +1,7284 @@
+{
+  "revision": "bb472bc561a714a7ce87db6b7f83e68ea9f379b7",
+  "coverage": {
+    "garments": {
+      "total": 205,
+      "verified": 1,
+      "missingViews": 816
+    },
+    "hair": {
+      "total": 75,
+      "verified": 1,
+      "missingViews": 296
+    },
+    "eyewear": {
+      "total": 42,
+      "verified": 0,
+      "missingViews": 168
+    },
+    "materials": {
+      "total": 127,
+      "verified": 0,
+      "missingViews": 381
+    },
+    "fur": {
+      "total": 35,
+      "verified": 0,
+      "missingViews": 140
+    },
+    "looks": {
+      "total": 3,
+      "verified": 1,
+      "missingViews": 6
+    }
+  },
+  "entries": [
+    {
+      "id": "frame.rectangle",
+      "label": "RECTANGLE",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "frame.round",
+      "label": "ROUND",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "frame.oval",
+      "label": "OVAL",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "frame.square",
+      "label": "SQUARE",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "frame.panto",
+      "label": "PANTO",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "frame.catEye",
+      "label": "CAT-EYE",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "blocked",
+      "reason": "The isolated frame and construction views are awaiting capture.",
+      "page": "frame.catEye.html"
+    },
+    {
+      "id": "frame.aviator",
+      "label": "AVIATOR",
+      "collection": "eyewear",
+      "series": "shape",
+      "parts": [],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.bridge.single",
+      "label": "single",
+      "collection": "eyewear",
+      "series": "bridge",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.bridge.double",
+      "label": "double",
+      "collection": "eyewear",
+      "series": "bridge",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.bridge.keyhole",
+      "label": "keyhole",
+      "collection": "eyewear",
+      "series": "bridge",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.fullRim",
+      "label": "fullRim",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.browline",
+      "label": "browline",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.semiRimless",
+      "label": "semiRimless",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.rimless",
+      "label": "rimless",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.wraparound",
+      "label": "wraparound",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.shield",
+      "label": "shield",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.goggles",
+      "label": "goggles",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.construction.pinceNez",
+      "label": "pinceNez",
+      "collection": "eyewear",
+      "series": "construction",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.effect.uniform",
+      "label": "uniform",
+      "collection": "eyewear",
+      "series": "effect",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.effect.gradient",
+      "label": "gradient",
+      "collection": "eyewear",
+      "series": "effect",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.effect.screened",
+      "label": "screened",
+      "collection": "eyewear",
+      "series": "effect",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.finish.acetate",
+      "label": "acetate",
+      "collection": "eyewear",
+      "series": "finish",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.finish.metal",
+      "label": "metal",
+      "collection": "eyewear",
+      "series": "finish",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.finish.rubber",
+      "label": "rubber",
+      "collection": "eyewear",
+      "series": "finish",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.finish.tortoiseshell",
+      "label": "tortoiseshell",
+      "collection": "eyewear",
+      "series": "finish",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.graphic.none",
+      "label": "none",
+      "collection": "eyewear",
+      "series": "graphic",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.graphic.stripes",
+      "label": "stripes",
+      "collection": "eyewear",
+      "series": "graphic",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.graphic.checker",
+      "label": "checker",
+      "collection": "eyewear",
+      "series": "graphic",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.graphic.diamonds",
+      "label": "diamonds",
+      "collection": "eyewear",
+      "series": "graphic",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.hardware.plain",
+      "label": "plain",
+      "collection": "eyewear",
+      "series": "hardware",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.hardware.pin",
+      "label": "pin",
+      "collection": "eyewear",
+      "series": "hardware",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.hardware.rivets",
+      "label": "rivets",
+      "collection": "eyewear",
+      "series": "hardware",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.lens.clear",
+      "label": "clear",
+      "collection": "eyewear",
+      "series": "lens",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.lens.blue",
+      "label": "blue",
+      "collection": "eyewear",
+      "series": "lens",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.lens.smoke",
+      "label": "smoke",
+      "collection": "eyewear",
+      "series": "lens",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.lens.green",
+      "label": "green",
+      "collection": "eyewear",
+      "series": "lens",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.lens.amber",
+      "label": "amber",
+      "collection": "eyewear",
+      "series": "lens",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.lens.rose",
+      "label": "rose",
+      "collection": "eyewear",
+      "series": "lens",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.profile.wire",
+      "label": "wire",
+      "collection": "eyewear",
+      "series": "profile",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.profile.rounded",
+      "label": "rounded",
+      "collection": "eyewear",
+      "series": "profile",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.profile.beveled",
+      "label": "beveled",
+      "collection": "eyewear",
+      "series": "profile",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "eyewear.temple",
+      "label": "Wide temples",
+      "collection": "eyewear",
+      "series": "temple",
+      "parts": [
+        "frame.rectangle"
+      ],
+      "views": [
+        "portrait",
+        "profile",
+        "isolated-frame",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coat.original",
+      "label": "Original",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coat.long",
+      "label": "Long",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.scalp",
+      "label": "Scalp",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.face",
+      "label": "Face",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.ears",
+      "label": "Ears",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.neck",
+      "label": "Neck",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.torso",
+      "label": "Torso",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.upper-arms",
+      "label": "Upper Arms",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.forearms",
+      "label": "Forearms",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.hands",
+      "label": "Hands",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.pelvis",
+      "label": "Pelvis",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.thighs",
+      "label": "Thighs",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.lower-legs",
+      "label": "Lower Legs",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "coverage.feet",
+      "label": "Feet",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.coverage",
+      "label": "COVERAGE (%)",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.undercoatLength",
+      "label": "UNDERCOAT LENGTH (%)",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.guardLength",
+      "label": "OUTER HAIR LENGTH (%)",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.guardDensity",
+      "label": "OUTER HAIR DENSITY (%)",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.growthDirection",
+      "label": "GROWTH DIRECTION (\u00b0)",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.root.original",
+      "label": "Root original",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.tip.original",
+      "label": "Tip original",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.root.black",
+      "label": "Root black",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.tip.black",
+      "label": "Tip black",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.root.brown",
+      "label": "Root brown",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.tip.brown",
+      "label": "Tip brown",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.root.auburn",
+      "label": "Root auburn",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.tip.auburn",
+      "label": "Tip auburn",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.root.blond",
+      "label": "Root blond",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.tip.blond",
+      "label": "Tip blond",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.root.silver",
+      "label": "Root silver",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.tip.silver",
+      "label": "Tip silver",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.original"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "brush.comb",
+      "label": "COMB",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.long"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "brush.trim",
+      "label": "TRIM",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.long"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "brush.shave",
+      "label": "SHAVE",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.long"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fur.clothed",
+      "label": "Cuff interaction",
+      "collection": "fur",
+      "series": "coat",
+      "parts": [
+        "coat.long",
+        "garment.sweatshirt"
+      ],
+      "views": [
+        "full-body",
+        "profile",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sweatshirt",
+      "label": "SWEATSHIRT",
+      "collection": "garments",
+      "series": "garment-maker.sweatshirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sweatshirt_hood",
+      "label": "SWEATSHIRT / hood",
+      "collection": "garments",
+      "series": "garment-maker.sweatshirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sweatshirt_short",
+      "label": "SWEATSHIRT / short",
+      "collection": "garments",
+      "series": "garment-maker.sweatshirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt",
+      "label": "T-SHIRT",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_crew",
+      "label": "T-SHIRT / crew",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_scoop",
+      "label": "T-SHIRT / scoop",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_vneck",
+      "label": "T-SHIRT / vneck",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_straps",
+      "label": "T-SHIRT / straps",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_halter",
+      "label": "T-SHIRT / halter",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_strapless",
+      "label": "T-SHIRT / strapless",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_keyhole",
+      "label": "T-SHIRT / keyhole",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.t-shirt_cropped",
+      "label": "T-SHIRT / cropped",
+      "collection": "garments",
+      "series": "garment-maker.t-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.collared-shirt",
+      "label": "COLLARED SHIRT",
+      "collection": "garments",
+      "series": "garment-maker.collared-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.collared-shirt_pocket",
+      "label": "COLLARED SHIRT / pocket",
+      "collection": "garments",
+      "series": "garment-maker.collared-shirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.open-front-jacket",
+      "label": "JACKET",
+      "collection": "garments",
+      "series": "garment-maker.open-front-jacket",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.open-front-jacket_long",
+      "label": "JACKET / long",
+      "collection": "garments",
+      "series": "garment-maker.open-front-jacket",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.open-front-jacket_utility",
+      "label": "JACKET / utility",
+      "collection": "garments",
+      "series": "garment-maker.open-front-jacket",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top",
+      "label": "SWIM TOP / TRIANGLE",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-sliding",
+      "label": "SWIM TOP / SLIDING TRIANGLE",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-halter",
+      "label": "SWIM TOP / HALTER",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-bandeau",
+      "label": "SWIM TOP / BANDEAU",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_sport",
+      "label": "SWIM TOP / SPORT",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-micro",
+      "label": "SWIM TOP / MICRO",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-underwire",
+      "label": "SWIM TOP / UNDERWIRE",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-balconette",
+      "label": "SWIM TOP / BALCONETTE",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-bralette",
+      "label": "SWIM TOP / BRALETTE",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-scoop",
+      "label": "SWIM TOP / SCOOP NECK",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-plunge",
+      "label": "SWIM TOP / PLUNGE",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-one-shoulder",
+      "label": "SWIM TOP / ONE-SHOULDER",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-cross-back",
+      "label": "SWIM TOP / CROSS-BACK",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-tankini",
+      "label": "SWIM TOP / TANKINI",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-top_style-rash-guard",
+      "label": "SWIM TOP / RASH GUARD",
+      "collection": "garments",
+      "series": "garment-maker.swim-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.pajama-top",
+      "label": "PAJAMA TOP",
+      "collection": "garments",
+      "series": "garment-maker.pajama-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.pajama-top_pocket",
+      "label": "PAJAMA TOP / pocket",
+      "collection": "garments",
+      "series": "garment-maker.pajama-top",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.skirt",
+      "label": "SKIRT",
+      "collection": "garments",
+      "series": "garment-maker.skirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.skirt_pleats",
+      "label": "SKIRT / pleats",
+      "collection": "garments",
+      "series": "garment-maker.skirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.skirt_tiers",
+      "label": "SKIRT / tiers",
+      "collection": "garments",
+      "series": "garment-maker.skirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.skirt_a-line",
+      "label": "SKIRT / a line",
+      "collection": "garments",
+      "series": "garment-maker.skirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.skirt_asymmetric",
+      "label": "SKIRT / asymmetric",
+      "collection": "garments",
+      "series": "garment-maker.skirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.skirt_ruffled",
+      "label": "SKIRT / ruffled",
+      "collection": "garments",
+      "series": "garment-maker.skirt",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers",
+      "label": "TROUSERS",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers_joggers",
+      "label": "TROUSERS / joggers",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers_tapered",
+      "label": "TROUSERS / tapered",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers_wide",
+      "label": "TROUSERS / wide",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers_cargo-left",
+      "label": "TROUSERS / cargo left",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers_cargo-right",
+      "label": "TROUSERS / cargo right",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.trousers_cargo-pair",
+      "label": "TROUSERS / cargo pair",
+      "collection": "garments",
+      "series": "garment-maker.trousers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom",
+      "label": "SWIM BOTTOM / TIE-SIDE",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-string",
+      "label": "SWIM BOTTOM / STRING",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-classic",
+      "label": "SWIM BOTTOM / CLASSIC",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-low-rise",
+      "label": "SWIM BOTTOM / LOW-RISE",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-high-cut",
+      "label": "SWIM BOTTOM / HIGH-CUT",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-high-waisted",
+      "label": "SWIM BOTTOM / HIGH-WAISTED",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-cheeky",
+      "label": "SWIM BOTTOM / CHEEKY",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-brazilian",
+      "label": "SWIM BOTTOM / BRAZILIAN",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-thong",
+      "label": "SWIM BOTTOM / THONG",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-g-string",
+      "label": "SWIM BOTTOM / G-STRING",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-t-back",
+      "label": "SWIM BOTTOM / T-BACK",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-v-string",
+      "label": "SWIM BOTTOM / V-STRING",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-boyshorts",
+      "label": "SWIM BOTTOM / BOYSHORTS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-swim-briefs",
+      "label": "SWIM BOTTOM / SWIM BRIEFS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-square-cut",
+      "label": "SWIM BOTTOM / SQUARE-CUT TRUNKS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_shorts",
+      "label": "SWIM BOTTOM / SWIM SHORTS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-trunks",
+      "label": "SWIM BOTTOM / SWIM TRUNKS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-boardshorts",
+      "label": "SWIM BOTTOM / BOARDSHORTS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-jammers",
+      "label": "SWIM BOTTOM / JAMMERS",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.swim-bottom_style-swim-skirt",
+      "label": "SWIM BOTTOM / SWIM SKIRT",
+      "collection": "garments",
+      "series": "garment-maker.swim-bottom",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.pajama-bottoms",
+      "label": "PAJAMA BOTTOMS",
+      "collection": "garments",
+      "series": "garment-maker.pajama-bottoms",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.pajama-bottoms_straight",
+      "label": "PAJAMA BOTTOMS / straight",
+      "collection": "garments",
+      "series": "garment-maker.pajama-bottoms",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.pajama-bottoms_tapered",
+      "label": "PAJAMA BOTTOMS / tapered",
+      "collection": "garments",
+      "series": "garment-maker.pajama-bottoms",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.pajama-bottoms_jogger",
+      "label": "PAJAMA BOTTOMS / jogger",
+      "collection": "garments",
+      "series": "garment-maker.pajama-bottoms",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress",
+      "label": "DRESS",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_halter",
+      "label": "DRESS / halter",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_crew",
+      "label": "DRESS / crew",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_vneck",
+      "label": "DRESS / vneck",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_straps",
+      "label": "DRESS / straps",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_strapless",
+      "label": "DRESS / strapless",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_keyhole",
+      "label": "DRESS / keyhole",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_short",
+      "label": "DRESS / short",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_straight",
+      "label": "DRESS / straight",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_pleated",
+      "label": "Pleated Dress",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "verified",
+      "page": "garment.dress_pleated.html",
+      "settings": "garment.dress_pleated/settings.json",
+      "shots": [
+        {
+          "view": "front",
+          "image": "garment.dress_pleated/front.png",
+          "thumbnail": "garment.dress_pleated/front.jpg",
+          "sha256": "b1a8d2e89c15796a8041d7b7895f03126e4eb8004bcffff5e6f05c9f78ed49d7"
+        },
+        {
+          "view": "three-quarter",
+          "image": "garment.dress_pleated/three-quarter.png",
+          "thumbnail": "garment.dress_pleated/three-quarter.jpg",
+          "sha256": "993dc01be2eb27bef7f4e2e0b57b761709ba45af413569e8a17b12eb81ef9421"
+        },
+        {
+          "view": "back",
+          "image": "garment.dress_pleated/back.png",
+          "thumbnail": "garment.dress_pleated/back.jpg",
+          "sha256": "acdd9fe94cf74f1422b0772bebd74e4011950ab968d0f30fe51e30a9bbb0c0c5"
+        },
+        {
+          "view": "construction-detail",
+          "image": "garment.dress_pleated/construction-detail.png",
+          "thumbnail": "garment.dress_pleated/construction-detail.jpg",
+          "sha256": "88a6a55e535f9f5cd3647690f58584b6f7b151f88df0f63a29b135b521aaba1e"
+        }
+      ]
+    },
+    {
+      "id": "garment.dress_tiered",
+      "label": "DRESS / tiered",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_asymmetric",
+      "label": "DRESS / asymmetric",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dress_ruffled",
+      "label": "DRESS / ruffled",
+      "collection": "garments",
+      "series": "garment-maker.dress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.jumpsuit",
+      "label": "JUMPSUIT",
+      "collection": "garments",
+      "series": "garment-maker.jumpsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.jumpsuit_tapered",
+      "label": "JUMPSUIT / tapered",
+      "collection": "garments",
+      "series": "garment-maker.jumpsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.jumpsuit_wide",
+      "label": "JUMPSUIT / wide",
+      "collection": "garments",
+      "series": "garment-maker.jumpsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.jumpsuit_jogger",
+      "label": "JUMPSUIT / jogger",
+      "collection": "garments",
+      "series": "garment-maker.jumpsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.jumpsuit_shortened-sleeves",
+      "label": "JUMPSUIT / shortened sleeves",
+      "collection": "garments",
+      "series": "garment-maker.jumpsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.overalls",
+      "label": "OVERALLS",
+      "collection": "garments",
+      "series": "garment-maker.overalls",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.overalls_tapered",
+      "label": "OVERALLS / tapered",
+      "collection": "garments",
+      "series": "garment-maker.overalls",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.overalls_wide",
+      "label": "OVERALLS / wide",
+      "collection": "garments",
+      "series": "garment-maker.overalls",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.overalls_jogger",
+      "label": "OVERALLS / jogger",
+      "collection": "garments",
+      "series": "garment-maker.overalls",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bodysuit",
+      "label": "BODYSUIT",
+      "collection": "garments",
+      "series": "garment-maker.bodysuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bodysuit_full",
+      "label": "BODYSUIT / full",
+      "collection": "garments",
+      "series": "garment-maker.bodysuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bodysuit_triathlon",
+      "label": "BODYSUIT / triathlon",
+      "collection": "garments",
+      "series": "garment-maker.bodysuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit",
+      "label": "ONE-PIECE SWIMSUIT / ORIGINAL",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-classic",
+      "label": "ONE-PIECE SWIMSUIT / CLASSIC",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-high-cut",
+      "label": "ONE-PIECE SWIMSUIT / HIGH-CUT",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-thong",
+      "label": "ONE-PIECE SWIMSUIT / THONG",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-plunge",
+      "label": "ONE-PIECE SWIMSUIT / PLUNGE",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-backless",
+      "label": "ONE-PIECE SWIMSUIT / BACKLESS",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-strapless",
+      "label": "ONE-PIECE SWIMSUIT / STRAPLESS",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-monokini",
+      "label": "ONE-PIECE SWIMSUIT / MONOKINI",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-trikini",
+      "label": "ONE-PIECE SWIMSUIT / TRIKINI",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-slingshot",
+      "label": "ONE-PIECE SWIMSUIT / SLINGSHOT",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-cutout",
+      "label": "ONE-PIECE SWIMSUIT / CUTOUT",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-kneeskin",
+      "label": "ONE-PIECE SWIMSUIT / KNEESKIN",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-surf-suit",
+      "label": "ONE-PIECE SWIMSUIT / SURF SUIT",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-wetsuit",
+      "label": "ONE-PIECE SWIMSUIT / WETSUIT",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-swimdress",
+      "label": "ONE-PIECE SWIMSUIT / SWIMDRESS",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.one-piece-swimsuit_style-burkini",
+      "label": "ONE-PIECE SWIMSUIT / BURKINI",
+      "collection": "garments",
+      "series": "garment-maker.one-piece-swimsuit",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress",
+      "label": "NIGHTDRESS/CHEMISE",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_fitted",
+      "label": "NIGHTDRESS/CHEMISE / fitted",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_loose",
+      "label": "NIGHTDRESS/CHEMISE / loose",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_strap",
+      "label": "NIGHTDRESS/CHEMISE / strap",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_halter",
+      "label": "NIGHTDRESS/CHEMISE / halter",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_halter-loose-up",
+      "label": "NIGHTDRESS/CHEMISE / halter loose",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_crew",
+      "label": "NIGHTDRESS/CHEMISE / crew",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_scoop",
+      "label": "NIGHTDRESS/CHEMISE / scoop",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_vneck",
+      "label": "NIGHTDRESS/CHEMISE / vneck",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_strapless",
+      "label": "NIGHTDRESS/CHEMISE / strapless",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_keyhole",
+      "label": "NIGHTDRESS/CHEMISE / keyhole",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.nightdress_straight",
+      "label": "NIGHTDRESS/CHEMISE / straight",
+      "collection": "garments",
+      "series": "garment-maker.nightdress",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.babydoll",
+      "label": "BABYDOLL",
+      "collection": "garments",
+      "series": "garment-maker.babydoll",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.dressing-gown",
+      "label": "DRESSING GOWN",
+      "collection": "garments",
+      "series": "garment-maker.dressing-gown",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.peignoir",
+      "label": "PEIGNOIR",
+      "collection": "garments",
+      "series": "garment-maker.peignoir",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs",
+      "label": "BRIEFS / BRIEFS",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-cheeky",
+      "label": "BRIEFS / CHEEKY",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-brazilian",
+      "label": "BRIEFS / BRAZILIAN",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-thong",
+      "label": "BRIEFS / THONG",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-g-string",
+      "label": "BRIEFS / G-STRING",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-t-back",
+      "label": "BRIEFS / T-BACK",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-v-string",
+      "label": "BRIEFS / V-STRING",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-boyshorts",
+      "label": "BRIEFS / BOYSHORTS",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.briefs_style-square-cut",
+      "label": "BRIEFS / SQUARE-CUT TRUNKS",
+      "collection": "garments",
+      "series": "garment-maker.briefs",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bralette",
+      "label": "BRALETTE / SPORT",
+      "collection": "garments",
+      "series": "garment-maker.bralette",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bralette_style-cups",
+      "label": "BRALETTE / CUPS",
+      "collection": "garments",
+      "series": "garment-maker.bralette",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bralette_bandeau",
+      "label": "BRALETTE / BANDEAU",
+      "collection": "garments",
+      "series": "garment-maker.bralette",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bralette_style-underwire",
+      "label": "BRALETTE / UNDERWIRE",
+      "collection": "garments",
+      "series": "garment-maker.bralette",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bralette_style-balconette",
+      "label": "BRALETTE / BALCONETTE",
+      "collection": "garments",
+      "series": "garment-maker.bralette",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole",
+      "label": "CAMISOLE",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_halter",
+      "label": "CAMISOLE / halter",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_crew",
+      "label": "CAMISOLE / crew",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_vneck",
+      "label": "CAMISOLE / vneck",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_straps",
+      "label": "CAMISOLE / straps",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_strapless",
+      "label": "CAMISOLE / strapless",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_keyhole",
+      "label": "CAMISOLE / keyhole",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.camisole_cropped",
+      "label": "CAMISOLE / cropped",
+      "collection": "garments",
+      "series": "garment-maker.camisole",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip",
+      "label": "FULL SLIP",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_halter",
+      "label": "FULL SLIP / halter",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_crew",
+      "label": "FULL SLIP / crew",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_scoop",
+      "label": "FULL SLIP / scoop",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_vneck",
+      "label": "FULL SLIP / vneck",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_strapless",
+      "label": "FULL SLIP / strapless",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_keyhole",
+      "label": "FULL SLIP / keyhole",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-slip_a-line",
+      "label": "FULL SLIP / a line",
+      "collection": "garments",
+      "series": "garment-maker.full-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.half-slip",
+      "label": "HALF SLIP",
+      "collection": "garments",
+      "series": "garment-maker.half-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.half-slip_tiers",
+      "label": "HALF SLIP / tiers",
+      "collection": "garments",
+      "series": "garment-maker.half-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.half-slip_a-line",
+      "label": "HALF SLIP / a line",
+      "collection": "garments",
+      "series": "garment-maker.half-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.half-slip_pleated",
+      "label": "HALF SLIP / pleated",
+      "collection": "garments",
+      "series": "garment-maker.half-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.half-slip_asymmetric",
+      "label": "HALF SLIP / asymmetric",
+      "collection": "garments",
+      "series": "garment-maker.half-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.half-slip_ruffled",
+      "label": "HALF SLIP / ruffled",
+      "collection": "garments",
+      "series": "garment-maker.half-slip",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.stockings",
+      "label": "FOOTED STOCKINGS",
+      "collection": "garments",
+      "series": "garment-maker.stockings",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.stockings_waist",
+      "label": "FOOTED STOCKINGS / waist",
+      "collection": "garments",
+      "series": "garment-maker.stockings",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.stockings_cuffed",
+      "label": "FOOTED STOCKINGS / cuffed",
+      "collection": "garments",
+      "series": "garment-maker.stockings",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.stockings_calf",
+      "label": "FOOTED STOCKINGS / calf",
+      "collection": "garments",
+      "series": "garment-maker.stockings",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.stockings_ankle",
+      "label": "FOOTED STOCKINGS / ankle",
+      "collection": "garments",
+      "series": "garment-maker.stockings",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.arm-sleeves",
+      "label": "ARM SLEEVES",
+      "collection": "garments",
+      "series": "garment-maker.arm-sleeves",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.arm-sleeves_forearm",
+      "label": "ARM SLEEVES / forearm",
+      "collection": "garments",
+      "series": "garment-maker.arm-sleeves",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.arm-sleeves_above-elbow",
+      "label": "ARM SLEEVES / above elbow",
+      "collection": "garments",
+      "series": "garment-maker.arm-sleeves",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.stiletto-boots",
+      "label": "STILETTO BOOTIES",
+      "collection": "garments",
+      "series": "garment-maker.stiletto-boots",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.platform-boots",
+      "label": "PLATFORM BOOTS",
+      "collection": "garments",
+      "series": "garment-maker.platform-boots",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.ballet-flats",
+      "label": "BALLET FLATS",
+      "collection": "garments",
+      "series": "garment-maker.ballet-flats",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "blocked",
+      "reason": "The foot camera and construction close-up are awaiting review.",
+      "page": "garment.ballet-flats.html"
+    },
+    {
+      "id": "garment.ballet-flats_bow",
+      "label": "BALLET FLATS / bow",
+      "collection": "garments",
+      "series": "garment-maker.ballet-flats",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.ballet-flats_flower",
+      "label": "BALLET FLATS / flower",
+      "collection": "garments",
+      "series": "garment-maker.ballet-flats",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.ballet-flats_buckle",
+      "label": "BALLET FLATS / buckle",
+      "collection": "garments",
+      "series": "garment-maker.ballet-flats",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.ballet-flats_strap",
+      "label": "BALLET FLATS / strap",
+      "collection": "garments",
+      "series": "garment-maker.ballet-flats",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sneakers",
+      "label": "SNEAKERS",
+      "collection": "garments",
+      "series": "garment-maker.sneakers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sneakers_laces",
+      "label": "SNEAKERS / laces",
+      "collection": "garments",
+      "series": "garment-maker.sneakers",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.riding-boots",
+      "label": "RIDING BOOTS",
+      "collection": "garments",
+      "series": "garment-maker.riding-boots",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.riding-boots_turned",
+      "label": "RIDING BOOTS / turned",
+      "collection": "garments",
+      "series": "garment-maker.riding-boots",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.riding-boots_calf",
+      "label": "RIDING BOOTS / calf",
+      "collection": "garments",
+      "series": "garment-maker.riding-boots",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.boots",
+      "label": "ANKLE BOOTS",
+      "collection": "garments",
+      "series": "garment-maker.boots",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sandals",
+      "label": "SANDALS",
+      "collection": "garments",
+      "series": "garment-maker.sandals",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sandals_crossed",
+      "label": "SANDALS / crossed",
+      "collection": "garments",
+      "series": "garment-maker.sandals",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.gloves",
+      "label": "FULL-FINGER GLOVES",
+      "collection": "garments",
+      "series": "garment-maker.gloves",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.fingerless",
+      "label": "FINGERLESS GLOVES",
+      "collection": "garments",
+      "series": "garment-maker.fingerless",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.gauntlets",
+      "label": "GAUNTLETS",
+      "collection": "garments",
+      "series": "garment-maker.gauntlets",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.gauntlets_turned-cuff",
+      "label": "GAUNTLETS / turned cuff",
+      "collection": "garments",
+      "series": "garment-maker.gauntlets",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.bicycle-helmet",
+      "label": "BICYCLE HELMET",
+      "collection": "garments",
+      "series": "garment-maker.bicycle-helmet",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.flat-cap",
+      "label": "FLAT CAP",
+      "collection": "garments",
+      "series": "garment-maker.flat-cap",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.newsboy-cap",
+      "label": "NEWSBOY CAP",
+      "collection": "garments",
+      "series": "garment-maker.newsboy-cap",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sports-visor",
+      "label": "SPORTS VISOR",
+      "collection": "garments",
+      "series": "garment-maker.sports-visor",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.sherpa-hat",
+      "label": "SHERPA HAT",
+      "collection": "garments",
+      "series": "garment-maker.sherpa-hat",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.draped-hood",
+      "label": "DRAPED HOOD",
+      "collection": "garments",
+      "series": "garment-maker.draped-hood",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.draped-hood_lowered",
+      "label": "DRAPED HOOD / lowered",
+      "collection": "garments",
+      "series": "garment-maker.draped-hood",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.draped-hood_back",
+      "label": "DRAPED HOOD / back",
+      "collection": "garments",
+      "series": "garment-maker.draped-hood",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.veil",
+      "label": "VEIL",
+      "collection": "garments",
+      "series": "garment-maker.veil",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.beanie",
+      "label": "BEANIE",
+      "collection": "garments",
+      "series": "garment-maker.beanie",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.baseball-cap",
+      "label": "BASEBALL CAP",
+      "collection": "garments",
+      "series": "garment-maker.baseball-cap",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.brimmed-hat",
+      "label": "BRIMMED HAT",
+      "collection": "garments",
+      "series": "garment-maker.brimmed-hat",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.lower-face-mask",
+      "label": "LOWER-FACE MASK",
+      "collection": "garments",
+      "series": "garment-maker.lower-face-mask",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.eye-mask",
+      "label": "EYE MASK",
+      "collection": "garments",
+      "series": "garment-maker.eye-mask",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "garment.full-face-mask",
+      "label": "FULL-FACE MASK",
+      "collection": "garments",
+      "series": "garment-maker.full-face-mask",
+      "parts": [],
+      "views": [
+        "front",
+        "three-quarter",
+        "back",
+        "construction-detail"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.wavyBob",
+      "label": "Wavy Bob",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.texturedCrop",
+      "label": "Textured Crop",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.mullet",
+      "label": "Mullet",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.mohawk",
+      "label": "Mohawk",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.swept",
+      "label": "Swept",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.longLoose",
+      "label": "Long",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.coilyAfro",
+      "label": "Coily / Afro",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.ponytail",
+      "label": "Ponytail",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.bunUpdo",
+      "label": "Bun / Updo",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.braidsTwists",
+      "label": "Braids / Twists",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.locs",
+      "label": "Locs",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.undercut",
+      "label": "Undercut / Asymmetric",
+      "collection": "hair",
+      "series": "base",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.frenchCrop",
+      "label": "French Crop",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.shortQuiff",
+      "label": "Short Quiff",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.pixieCut",
+      "label": "Pixie Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.caesarCut",
+      "label": "Caesar Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.bowlCut",
+      "label": "Bowl Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.twoBlockCut",
+      "label": "Two-Block Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.buzzCut",
+      "label": "Buzz Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.crewCut",
+      "label": "Crew Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.highAndTight",
+      "label": "High and Tight",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.lowTaperAfro",
+      "label": "Low Taper Afro",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.shortCoilyFade",
+      "label": "Short Coily Fade",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.flatTop",
+      "label": "Flat Top",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.ivyLeague",
+      "label": "Ivy League",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.classicSidePart",
+      "label": "Classic Side Part",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.slickBack",
+      "label": "Slick Back",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.pompadour",
+      "label": "Pompadour",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.centerPartCurtains",
+      "label": "Center-Part Curtains",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.hockeyFlow",
+      "label": "Hockey Flow",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.bluntBob",
+      "label": "Blunt Bob",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.longBob",
+      "label": "Long Bob (Lob)",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.wolfCut",
+      "label": "Wolf Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.shagCut",
+      "label": "Shag Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.butterflyCut",
+      "label": "Butterfly Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.himeCut",
+      "label": "Hime Cut",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.halfUp",
+      "label": "Half-Up, Half-Down",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.modernMullet",
+      "label": "Modern Mullet",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.classicMullet",
+      "label": "Classic Mullet",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.fauxHawk",
+      "label": "Faux Hawk",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.mohawkMullet",
+      "label": "Mohawk Mullet",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.lowSidePonytail",
+      "label": "Low Side Ponytail",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.spaceBuns",
+      "label": "Space Buns",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.braidedPigtails",
+      "label": "Braided Pigtails",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.bubblePonytail",
+      "label": "Bubble Ponytail",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.frenchBraid",
+      "label": "French Braid",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.dutchBraid",
+      "label": "Dutch Braid",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.cornrows",
+      "label": "Cornrows",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.crownBraid",
+      "label": "Crown Braid",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "verified",
+      "page": "hair.crownBraid.html",
+      "settings": "hair.crownBraid/settings.json",
+      "shots": [
+        {
+          "view": "front",
+          "image": "hair.crownBraid/front.png",
+          "thumbnail": "hair.crownBraid/front.jpg",
+          "sha256": "51a8c7e3b292dc3a2b9b2af753a4eb883fabbc59109cf7b061f78a89b1390422"
+        },
+        {
+          "view": "profile",
+          "image": "hair.crownBraid/profile.png",
+          "thumbnail": "hair.crownBraid/profile.jpg",
+          "sha256": "bdb4e11e00e27c261ff33080844a6960803355af401bc06aca5cc417adf12838"
+        },
+        {
+          "view": "back",
+          "image": "hair.crownBraid/back.png",
+          "thumbnail": "hair.crownBraid/back.jpg",
+          "sha256": "88d4c58010f1f947f44d00be2d375d10dfa36ea840e4ba30cba832e1d3fb6a3c"
+        },
+        {
+          "view": "three-quarter",
+          "image": "hair.crownBraid/three-quarter.png",
+          "thumbnail": "hair.crownBraid/three-quarter.jpg",
+          "sha256": "6b4921b180d576d10387ec7bff21667aa2dfb8069bac659d70d4bf705f90a6b9"
+        }
+      ]
+    },
+    {
+      "id": "hair.boxBraids",
+      "label": "Box Braids",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.bantuKnots",
+      "label": "Bantu Knots",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.frenchTwist",
+      "label": "French Twist",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.victoryRolls",
+      "label": "Victory Rolls",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.fingerWaves",
+      "label": "Finger Waves",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.libertySpikes",
+      "label": "Liberty Spikes",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.lowPigtails",
+      "label": "Low Pigtails",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.highPigtails",
+      "label": "High Pigtails",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.ropeTwistPigtails",
+      "label": "Rope Twist Pigtails",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.bubblePigtails",
+      "label": "Bubble Pigtails",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.halfUpTopKnot",
+      "label": "Half-Up Top Knot",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.halfUpSpaceBuns",
+      "label": "Half-Up Space Buns",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.doubleDutchBraids",
+      "label": "Double Dutch Braids",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.braidedBun",
+      "label": "Braided Bun",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hair.mohawkBraidedSides",
+      "label": "Mohawk with Braided Sides",
+      "collection": "hair",
+      "series": "starting-look",
+      "parts": [],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "color.black",
+      "label": "Black",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "color.brown",
+      "label": "Brown",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "color.auburn",
+      "label": "Auburn",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "color.blond",
+      "label": "Blond",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "color.silver",
+      "label": "Silver",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fiber.fine",
+      "label": "Fine",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fiber.standard",
+      "label": "Standard",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fiber.coarse",
+      "label": "Coarse",
+      "collection": "hair",
+      "series": "wavyBob",
+      "parts": [
+        "hair.wavyBob"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hairline.natural",
+      "label": "natural",
+      "collection": "hair",
+      "series": "buzzCut",
+      "parts": [
+        "hair.buzzCut"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hairline.linedUp",
+      "label": "linedUp",
+      "collection": "hair",
+      "series": "buzzCut",
+      "parts": [
+        "hair.buzzCut"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "hairline.receding",
+      "label": "receding",
+      "collection": "hair",
+      "series": "buzzCut",
+      "parts": [
+        "hair.buzzCut"
+      ],
+      "views": [
+        "front",
+        "profile",
+        "back",
+        "three-quarter"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "look.garden",
+      "label": "Garden party",
+      "collection": "looks",
+      "series": "dress",
+      "parts": [
+        "garment.dress_pleated",
+        "garment.ballet-flats",
+        "hair.crownBraid",
+        "frame.catEye",
+        "surface.satin"
+      ],
+      "views": [
+        "full-body",
+        "portrait",
+        "alternate-pose"
+      ],
+      "status": "verified",
+      "page": "look.garden.html",
+      "settings": "look.garden/settings.json",
+      "shots": [
+        {
+          "view": "full-body",
+          "image": "look.garden/full-body.png",
+          "thumbnail": "look.garden/full-body.jpg",
+          "sha256": "143b71cca531efbc6a34d93f49951e3d6fca06cffa378be18eecc814283ef67d"
+        },
+        {
+          "view": "portrait",
+          "image": "look.garden/portrait.png",
+          "thumbnail": "look.garden/portrait.jpg",
+          "sha256": "4e9d95b2aef47f57db5e5918a1609d914d84afdce5bf1e9ece09a32bc9cace9d"
+        },
+        {
+          "view": "alternate-pose",
+          "image": "look.garden/alternate-pose.png",
+          "thumbnail": "look.garden/alternate-pose.jpg",
+          "sha256": "52d71edb8837dca163380740fad2a2f745968fa5b1437d65a4a94d3d26812d9f"
+        }
+      ]
+    },
+    {
+      "id": "look.workshop",
+      "label": "Workshop",
+      "collection": "looks",
+      "series": "separates",
+      "parts": [
+        "garment.t-shirt_cropped",
+        "garment.trousers_cargo-left",
+        "garment.sneakers",
+        "hair.shortCoilyFade",
+        "eyewear.lens.smoke",
+        "fabric.2C7D7F95-03E0-5929-8456-522C74D2F991"
+      ],
+      "views": [
+        "full-body",
+        "portrait",
+        "alternate-pose"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "look.winter",
+      "label": "Winter walk",
+      "collection": "looks",
+      "series": "layers",
+      "parts": [
+        "garment.trousers",
+        "garment.sweatshirt_short",
+        "garment.boots",
+        "hair.pixieCut",
+        "frame.round",
+        "brush.shave",
+        "surface.fleece"
+      ],
+      "views": [
+        "full-body",
+        "portrait",
+        "alternate-pose"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.2C7D7F95-03E0-5929-8456-522C74D2F991",
+      "label": "Raw Indigo Denim",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.B4C19487-C48F-59C6-8F0E-D9ACAECC9583",
+      "label": "Stonewashed Denim",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.7DAEEF91-9862-5D0E-9165-D1BA4156775A",
+      "label": "Smooth Brown Leather",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.EC7E60DE-A462-5C50-BE60-3DCEB33D9ECB",
+      "label": "Tan Suede",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.2F100619-4CCF-5549-B2A1-05792A5F33CF",
+      "label": "Cream Cable Knit",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.425A55C0-3140-57A9-9D99-807BA4ECEAAA",
+      "label": "White Floral Lace",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.6DDB5D2B-7769-5B31-9CD1-EBDB1A0F096A",
+      "label": "Black Denim",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.62688CC0-2236-52A4-8C54-D38A74C0C002",
+      "label": "Corduroy",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.437FD9B3-3B7B-5A27-88BF-D4BC70283A6F",
+      "label": "Black Pebbled Leather",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.A6EC88C8-149D-56A0-863B-35E582177C92",
+      "label": "Black Patent Leather",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.A45B19AC-ACA3-51D7-8E81-20F468265C2F",
+      "label": "Cream Rib Knit",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.D2604FBF-743F-55EF-BADB-52E35E7C931C",
+      "label": "Heather Gray Wool",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.93BF77AE-0170-5138-AE53-8AD9C3E6EEBE",
+      "label": "Polar Fleece",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.A0EAB084-6AE5-5A35-8A35-62E4545C1EEB",
+      "label": "Natural Sherpa",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.4D12B848-4E48-50A0-9F87-A2E4F32146DE",
+      "label": "Geometric Lace",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.25FB6414-38B8-5F06-9875-F1A3F392CEBE",
+      "label": "Ivory Satin",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.602B7BC1-DC75-5554-8055-E92D977753D3",
+      "label": "Quatrefoil Brocade",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.7B752F47-A6A5-5A41-A9C2-7E101A96E6B5",
+      "label": "Large Floral Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.DC745968-8D4E-5E57-9B40-17FD50AEFF0A",
+      "label": "Paisley Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.4BA9311C-20FF-5B08-AFF2-47D734A854D4",
+      "label": "Damask Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.715891EB-E447-5E57-BABB-9158FC7B137A",
+      "label": "Zebra Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.F885153A-4A0B-54F8-9DDE-4353D10D018C",
+      "label": "Marble Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.DF65477F-DD66-5640-94C0-45589FB6B400",
+      "label": "Classic Blue Denim",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.8E5FDF80-7FDA-5D7D-BAC9-4B8EE1F99B84",
+      "label": "Natural White Cotton Jersey",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.0DAE1394-1F89-5242-8C63-60B380ABE581",
+      "label": "Heavy Beige Canvas",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.4DFE4F0B-2F8B-5D5F-8860-6200FD90F3AF",
+      "label": "Khaki Cotton Twill",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.685870D9-D688-530C-9140-B1DC04DC4B60",
+      "label": "Natural Flax Linen",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.666904EF-BEAE-5F84-8583-31C0D1A884C0",
+      "label": "Cotton Loopback French Terry",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.A7085492-1FBD-5D77-85FE-AA71EFA8A30D",
+      "label": "Aged Brown Leather",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.7CE6EDD4-9B77-55C1-BBF8-C42FC351FD97",
+      "label": "Olive Nubuck",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.CCF3AA58-6335-5267-976B-722597CBD67E",
+      "label": "Blue Athletic Mesh",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.8A61893E-8AD5-554E-974C-09288F6B259F",
+      "label": "Multicolored Tweed",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.4F7E27A1-81DA-5983-9702-7114412EF105",
+      "label": "Deep Red Velvet",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.FA97F909-AF29-512A-8884-516A4F828176",
+      "label": "Fine Tulle",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.D34EB361-CFAA-5767-AAD8-C6C2508992F0",
+      "label": "Small Floral Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.1DBF3AEC-856C-5948-BA07-C0650281D154",
+      "label": "Leopard Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.74B546A1-AE07-5657-A65E-4AFDBB661C33",
+      "label": "Woodland Camouflage Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.B4CB4BA3-C793-551B-92B9-8DD291847EFF",
+      "label": "Digital Camouflage Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.D64FE11E-0968-5CF2-BB81-413DCDD1438A",
+      "label": "Tie-Dye Print",
+      "collection": "materials",
+      "series": "garment.t-shirt",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.73309C4A-F37C-5B47-842A-54FC1EB5246F",
+      "label": "Floral Lace Border",
+      "collection": "materials",
+      "series": "region.cuff",
+      "parts": [
+        "region.cuff"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.627BEF73-1997-5F3B-BDC1-C23964DF9928",
+      "label": "Eyelash Lace Border",
+      "collection": "materials",
+      "series": "region.cuff",
+      "parts": [
+        "region.cuff"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.E7A7AF7F-741A-57C4-B121-F39F73095AE3",
+      "label": "Decorative Braid",
+      "collection": "materials",
+      "series": "region.cuff",
+      "parts": [
+        "region.cuff"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.819670E2-94FD-5CDC-BF6E-A700964130C8",
+      "label": "Elastic Waistband",
+      "collection": "materials",
+      "series": "region.cuff",
+      "parts": [
+        "region.cuff"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.2D2880D9-F69B-5681-A482-214088E153DF",
+      "label": "Embroidered Ribbon",
+      "collection": "materials",
+      "series": "region.cuff",
+      "parts": [
+        "region.cuff"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.59B5B1FD-589B-5131-8C18-695386F10C83",
+      "label": "Double Stitch",
+      "collection": "materials",
+      "series": "region.outseam",
+      "parts": [
+        "region.outseam"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.736937F7-CFF5-57DB-9A57-F671FDCEFB9D",
+      "label": "Overlock Stitch",
+      "collection": "materials",
+      "series": "region.outseam",
+      "parts": [
+        "region.outseam"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.55C34D4B-0476-505F-ACDC-E0F284D970F8",
+      "label": "Scalloped Lace Border",
+      "collection": "materials",
+      "series": "region.cuff",
+      "parts": [
+        "region.cuff"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fabric.E70158EA-2C81-5EE1-B28B-1E080BCA7527",
+      "label": "Fine-Rib Sole Rubber",
+      "collection": "materials",
+      "series": "region.sole",
+      "parts": [
+        "region.sole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.beltLoops",
+      "label": "Belt Loops",
+      "collection": "materials",
+      "series": "trousers_cargo-pair",
+      "parts": [
+        "garment.trousers_cargo-pair"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.bill",
+      "label": "Bill",
+      "collection": "materials",
+      "series": "flat-cap",
+      "parts": [
+        "garment.flat-cap"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.bindings",
+      "label": "Bindings",
+      "collection": "materials",
+      "series": "dress",
+      "parts": [
+        "garment.dress"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.capBand",
+      "label": "Band",
+      "collection": "materials",
+      "series": "flat-cap",
+      "parts": [
+        "garment.flat-cap"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.collar",
+      "label": "Collar",
+      "collection": "materials",
+      "series": "collared-shirt",
+      "parts": [
+        "garment.collared-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.connector",
+      "label": "Connector",
+      "collection": "materials",
+      "series": "one-piece-swimsuit_style-monokini",
+      "parts": [
+        "garment.one-piece-swimsuit_style-monokini"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.cuff",
+      "label": "Cuff",
+      "collection": "materials",
+      "series": "stockings_cuffed",
+      "parts": [
+        "garment.stockings_cuffed"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.cuffs",
+      "label": "Cuffs",
+      "collection": "materials",
+      "series": "sweatshirt",
+      "parts": [
+        "garment.sweatshirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.frontPanel",
+      "label": "Front Panel",
+      "collection": "materials",
+      "series": "swim-top",
+      "parts": [
+        "garment.swim-top"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.frontPockets",
+      "label": "Front Pockets",
+      "collection": "materials",
+      "series": "trousers_joggers",
+      "parts": [
+        "garment.trousers_joggers"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.hardware",
+      "label": "Hardware",
+      "collection": "materials",
+      "series": "open-front-jacket_utility",
+      "parts": [
+        "garment.open-front-jacket_utility"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.hem",
+      "label": "Hem",
+      "collection": "materials",
+      "series": "nightdress",
+      "parts": [
+        "garment.nightdress"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.hemBand",
+      "label": "Hem Band",
+      "collection": "materials",
+      "series": "sweatshirt",
+      "parts": [
+        "garment.sweatshirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.hood",
+      "label": "Hood",
+      "collection": "materials",
+      "series": "sweatshirt_hood",
+      "parts": [
+        "garment.sweatshirt_hood"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.insert",
+      "label": "Insert",
+      "collection": "materials",
+      "series": "briefs",
+      "parts": [
+        "garment.briefs"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.leftCargoPocket",
+      "label": "Left Cargo Pocket",
+      "collection": "materials",
+      "series": "trousers_cargo-left",
+      "parts": [
+        "garment.trousers_cargo-left"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.legHems",
+      "label": "Leg Hems",
+      "collection": "materials",
+      "series": "jumpsuit",
+      "parts": [
+        "garment.jumpsuit"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.lowerCup",
+      "label": "Lower Cup",
+      "collection": "materials",
+      "series": "swim-top",
+      "parts": [
+        "garment.swim-top"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.neckband",
+      "label": "Neckband",
+      "collection": "materials",
+      "series": "sweatshirt",
+      "parts": [
+        "garment.sweatshirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.outseam",
+      "label": "Outseam",
+      "collection": "materials",
+      "series": "trousers",
+      "parts": [
+        "garment.trousers"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.pockets",
+      "label": "Pockets",
+      "collection": "materials",
+      "series": "sweatshirt_hood",
+      "parts": [
+        "garment.sweatshirt_hood"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.rearPanel",
+      "label": "Rear Panel",
+      "collection": "materials",
+      "series": "swim-top",
+      "parts": [
+        "garment.swim-top"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.rightCargoPocket",
+      "label": "Right Cargo Pocket",
+      "collection": "materials",
+      "series": "trousers_cargo-right",
+      "parts": [
+        "garment.trousers_cargo-right"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.skirt",
+      "label": "Skirt",
+      "collection": "materials",
+      "series": "swim-bottom_style-swim-skirt",
+      "parts": [
+        "garment.swim-bottom_style-swim-skirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.sleeves",
+      "label": "Sleeves",
+      "collection": "materials",
+      "series": "sweatshirt",
+      "parts": [
+        "garment.sweatshirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.sole",
+      "label": "Sole",
+      "collection": "materials",
+      "series": "riding-boots",
+      "parts": [
+        "garment.riding-boots"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.straps",
+      "label": "Straps",
+      "collection": "materials",
+      "series": "swim-top",
+      "parts": [
+        "garment.swim-top"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.ties",
+      "label": "Ties",
+      "collection": "materials",
+      "series": "swim-bottom",
+      "parts": [
+        "garment.swim-bottom"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.turnedCuff",
+      "label": "Turned Cuff",
+      "collection": "materials",
+      "series": "riding-boots_turned",
+      "parts": [
+        "garment.riding-boots_turned"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.upperCup",
+      "label": "Upper Cup",
+      "collection": "materials",
+      "series": "swim-top",
+      "parts": [
+        "garment.swim-top"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.waistband",
+      "label": "Waistband",
+      "collection": "materials",
+      "series": "skirt",
+      "parts": [
+        "garment.skirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.cotton",
+      "label": "Cotton",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.denim",
+      "label": "Denim",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.ribKnit",
+      "label": "Rib Knit",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.leather",
+      "label": "Leather",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.satin",
+      "label": "Satin",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "blocked",
+      "reason": "The matched surface comparison is awaiting capture.",
+      "page": "surface.satin.html"
+    },
+    {
+      "id": "surface.rubber",
+      "label": "Rubber",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.plastic",
+      "label": "Plastic",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.metal",
+      "label": "Metal",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.linen",
+      "label": "Linen",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.canvas",
+      "label": "Canvas",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.twill",
+      "label": "Twill",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.wool",
+      "label": "Wool",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.velvet",
+      "label": "Velvet",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.corduroy",
+      "label": "Corduroy",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.waffleKnit",
+      "label": "Waffle Knit",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.suede",
+      "label": "Suede",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.fleece",
+      "label": "Fleece",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.ripstop",
+      "label": "Ripstop",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "surface.quilted",
+      "label": "Quilted",
+      "collection": "materials",
+      "series": "surface",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.solid",
+      "label": "Solid",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.stripes",
+      "label": "Stripes",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.plaid",
+      "label": "Plaid",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.dots",
+      "label": "Dots",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.gingham",
+      "label": "Gingham",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.pinstripes",
+      "label": "Pinstripes",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.argyle",
+      "label": "Argyle",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.houndstooth",
+      "label": "Houndstooth",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.herringbone",
+      "label": "Herringbone",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.chevron",
+      "label": "Chevron",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.windowpane",
+      "label": "Windowpane",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "print.floral",
+      "label": "Floral",
+      "collection": "materials",
+      "series": "print",
+      "parts": [
+        "garment.t-shirt"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "finish.net",
+      "label": "Net",
+      "collection": "materials",
+      "series": "transparency",
+      "parts": [
+        "garment.t-shirt",
+        "garment.camisole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "finish.sheer",
+      "label": "Sheer",
+      "collection": "materials",
+      "series": "transparency",
+      "parts": [
+        "garment.t-shirt",
+        "garment.camisole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "finish.perforated",
+      "label": "Perforated",
+      "collection": "materials",
+      "series": "transparency",
+      "parts": [
+        "garment.t-shirt",
+        "garment.camisole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "finish.lace",
+      "label": "Lace",
+      "collection": "materials",
+      "series": "transparency",
+      "parts": [
+        "garment.t-shirt",
+        "garment.camisole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.band",
+      "label": "Band",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.chevron",
+      "label": "Chevron Badge",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.cross",
+      "label": "Cross Badge",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.stitchedChevron",
+      "label": "Stitched Badge",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.graphic",
+      "label": "Graphic",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.patch",
+      "label": "Patch",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.embroidery",
+      "label": "Embroidery",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "decoration.stitch",
+      "label": "Decorative Stitch",
+      "collection": "materials",
+      "series": "decoration",
+      "parts": [
+        "garment.open-front-jacket"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "opacity.cutout",
+      "label": "Cutout",
+      "collection": "materials",
+      "series": "opacity",
+      "parts": [
+        "fabric.425A55C0-3140-57A9-9D99-807BA4ECEAAA",
+        "garment.camisole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "opacity.blended",
+      "label": "Blended",
+      "collection": "materials",
+      "series": "opacity",
+      "parts": [
+        "fabric.425A55C0-3140-57A9-9D99-807BA4ECEAAA",
+        "garment.camisole"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "detail.outseam",
+      "label": "Outseam topstitching",
+      "collection": "materials",
+      "series": "trousers",
+      "parts": [
+        "garment.trousers"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.bodice",
+      "label": "Bodice",
+      "collection": "materials",
+      "series": "dress",
+      "parts": [
+        "garment.dress"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "region.dress-skirt",
+      "label": "Dress Skirt",
+      "collection": "materials",
+      "series": "dress",
+      "parts": [
+        "garment.dress"
+      ],
+      "views": [
+        "applied",
+        "close-up",
+        "comparison"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "featured.iris",
+      "label": "Garden party",
+      "collection": "looks",
+      "series": "featured",
+      "parts": [
+        "look.garden",
+        "garment.dress_pleated",
+        "garment.ballet-flats",
+        "hair.crownBraid",
+        "frame.catEye",
+        "surface.satin"
+      ],
+      "views": [
+        "three-quarter",
+        "full-body"
+      ],
+      "status": "verified",
+      "page": "featured.iris.html",
+      "settings": "featured.iris/settings.json",
+      "shots": [
+        {
+          "view": "three-quarter",
+          "image": "featured.iris/three-quarter.png",
+          "thumbnail": "featured.iris/three-quarter.jpg",
+          "sha256": "3f68b433883ba60822f7a9a0578c96f3783d7d50063d5cc76d7163045661494f"
+        },
+        {
+          "view": "full-body",
+          "image": "featured.iris/full-body.png",
+          "thumbnail": "featured.iris/full-body.jpg",
+          "sha256": "b35e2eae0048f17aab7929e5682ece9eaf11b8aa6d0a60bd6558d5fad22c8324"
+        }
+      ]
+    }
+  ]
+}

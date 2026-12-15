@@ -1,0 +1,506 @@
+{
+  "app" : {
+    "byteCount" : 99427744,
+    "path" : "Contents/MacOS/MessCharacterCreator.debug.dylib",
+    "sha256" : "028c953ae08db993be082edeb337ea6084561d09776d1bea631f45e9d722b59e"
+  },
+  "checkoutRevision" : "bb472bc561a714a7ce87db6b7f83e68ea9f379b7",
+  "files" : [
+    {
+      "byteCount" : 190064,
+      "path" : "assets/accessories/CREDITS.md",
+      "sha256" : "dad4667c3e619923aa0ff4f751de1632e54b4d6c4fb277fcb13e0eb827f00cc8"
+    },
+    {
+      "byteCount" : 1229992,
+      "path" : "assets/accessories/catalog.json",
+      "sha256" : "c153160393003bb139d0d2b38ad4839528dcacfdfc2672f9481c475456fb44fe"
+    },
+    {
+      "byteCount" : 244290,
+      "path" : "assets/accessories/clothes/joepal_crude_t-shirt_female/CrudeFemaleTshirtDiffuse.png",
+      "sha256" : "a9783054a946e51f2fde74cda2e9dc313d04ad1ddde811fe67f7a1616da0fc94"
+    },
+    {
+      "byteCount" : 494,
+      "path" : "assets/accessories/clothes/joepal_crude_t-shirt_female/crudefemaletshirt.mhmat",
+      "sha256" : "69749cb47afa4184ea3978153f34e1160a61675cf6ad7dce4f650a4bf1cacc1c"
+    },
+    {
+      "byteCount" : 80936,
+      "path" : "assets/accessories/clothes/joepal_crude_t-shirt_female/crudefemaletshirt.obj",
+      "sha256" : "83d20bb41bd5335d020c7e8b6bf5f969dd6cd93a5d5e84bac63cb222a135e9b4"
+    },
+    {
+      "byteCount" : 74804,
+      "path" : "assets/accessories/clothes/joepal_crude_t-shirt_female/joepal_crude_t-shirt_female.mhclo",
+      "sha256" : "4feb91f93f9228d0ba3c030cf325f5896143583d81025311ae37b1c9c2dc04a7"
+    },
+    {
+      "byteCount" : 29174,
+      "path" : "assets/accessories/clothes/joepal_crude_t-shirt_female/joepal_crude_t-shirt_female.thumb",
+      "sha256" : "5176ce8eccb6539d531d77e2e2088ca1ba26142f63db3750c9b4c0bb7c2c28f1"
+    },
+    {
+      "byteCount" : 2744843,
+      "path" : "assets/accessories/clothes/toigo_ballet_flats/BalletFlats.png",
+      "sha256" : "f72c35c56b670e0936b548090e1f362220e6abbb2cec210674c1c86a5864ef12"
+    },
+    {
+      "byteCount" : 565,
+      "path" : "assets/accessories/clothes/toigo_ballet_flats/flats_ballet.mhmat",
+      "sha256" : "5964fab9d98a254515c356cb0ec619fcc58470df8d9340734dedcd5f0a59b783"
+    },
+    {
+      "byteCount" : 389505,
+      "path" : "assets/accessories/clothes/toigo_ballet_flats/flats_ballet.obj",
+      "sha256" : "80fd320014dacaa1a58740ae5ee8a37ab32bac05c6f68ddebf1ad1b4a1c86b8c"
+    },
+    {
+      "byteCount" : 310209,
+      "path" : "assets/accessories/clothes/toigo_ballet_flats/toigo_ballet_flats.mhclo",
+      "sha256" : "9c7336e6b07c7fb004e8c7bb0bd6bc6c49208d7e9fdf09ae5702d1f279d96e4a"
+    },
+    {
+      "byteCount" : 19013,
+      "path" : "assets/accessories/clothes/toigo_ballet_flats/toigo_ballet_flats.thumb",
+      "sha256" : "7f3cbd195f5acae9efdae162eae26238a2f7314d17853627c11ebe3b0acbea31"
+    },
+    {
+      "byteCount" : 9148,
+      "path" : "assets/accessories/eyebrows/eyebrow003/eyebrow003.mhclo",
+      "sha256" : "43028df55838152be8568eaa9a736746a2581ca327129a443d8d214554448632"
+    },
+    {
+      "byteCount" : 1098,
+      "path" : "assets/accessories/eyebrows/eyebrow003/eyebrow003.mhmat",
+      "sha256" : "91d53fb4fad2927ae412b38aaa8785bb26c6e886be049d5889a276ad3a875ea2"
+    },
+    {
+      "byteCount" : 8227,
+      "path" : "assets/accessories/eyebrows/eyebrow003/eyebrow003.obj",
+      "sha256" : "dda3828f484f877f011fb8c52b75be0d7870561111739ff4cc5c83fb5ac6acd7"
+    },
+    {
+      "byteCount" : 92174,
+      "path" : "assets/accessories/eyebrows/eyebrow003/eyebrow003.png",
+      "sha256" : "e98837d77247f2c11a8259f8b265243b9053ba55683bd70223c668110e7dfb62"
+    },
+    {
+      "byteCount" : 137706,
+      "path" : "assets/accessories/eyebrows/eyebrow003/eyebrow003.thumb",
+      "sha256" : "f084be4df91306df1b646cfb02cac2feceaa3a0c70caf68af388385c506b8bbe"
+    },
+    {
+      "byteCount" : 72490,
+      "path" : "assets/accessories/eyes/high-poly/high-poly.mhclo",
+      "sha256" : "b183cfe37120ab726f9b3f2ea6cd3a64c44ce7b4bd91a77c841cf70c04f83a0d"
+    },
+    {
+      "byteCount" : 100882,
+      "path" : "assets/accessories/eyes/high-poly/high-poly.obj",
+      "sha256" : "da2493215b708a344c33dc72f2a9a5b8fa985dcc5a70ad3b208995cf871da8e1"
+    },
+    {
+      "byteCount" : 21076,
+      "path" : "assets/accessories/eyes/high-poly/high-poly.thumb",
+      "sha256" : "97730eb579e1a81a63f38f53125ad8d375556f222882704fbec7dd83d4f24916"
+    },
+    {
+      "byteCount" : 1247,
+      "path" : "assets/accessories/eyes/materials/brown.mhmat",
+      "sha256" : "4abad93ce50541c08127721e77bce035640c9f16bed16cd0f5524b1cd5908465"
+    },
+    {
+      "byteCount" : 29627,
+      "path" : "assets/accessories/eyes/materials/brown.thumb",
+      "sha256" : "5bd2de12f0c04d423ab00fa13f691a1879b944e63947e228117ddcce31f9cff9"
+    },
+    {
+      "byteCount" : 610817,
+      "path" : "assets/accessories/eyes/materials/brown_eye.png",
+      "sha256" : "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b"
+    },
+    {
+      "byteCount" : 18636,
+      "path" : "assets/accessories/licenses/faceunits01/packs_faceunits01.json",
+      "sha256" : "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+    },
+    {
+      "byteCount" : 39220,
+      "path" : "assets/accessories/licenses/makehuman_system_assets/packs_makehuman_system_assets.json",
+      "sha256" : "e86f1572432cfd062f372adddba4eb7c2e2e31280e96c29291a970320e0a5df0"
+    },
+    {
+      "byteCount" : 8264,
+      "path" : "assets/accessories/licenses/shirts01/packs_shirts01.json",
+      "sha256" : "fc1bdab84824c7f36e1482f8f40d381cdeda49315003caba50a40d06b8ed2998"
+    },
+    {
+      "byteCount" : 14692,
+      "path" : "assets/accessories/licenses/shoes01/packs_shoes01.json",
+      "sha256" : "f59c2d5151aee4b2e9a807eb0050bce080013dc79b7d21757bbda34931bac77b"
+    },
+    {
+      "byteCount" : 1009524,
+      "path" : "assets/accessories/manifest.json",
+      "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+    },
+    {
+      "byteCount" : 16277,
+      "path" : "assets/accessories/packs/faceunits01/targets/faceunits/eyeBlinkLeft.target",
+      "sha256" : "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+    },
+    {
+      "byteCount" : 16075,
+      "path" : "assets/accessories/packs/faceunits01/targets/faceunits/eyeBlinkRight.target",
+      "sha256" : "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+    },
+    {
+      "byteCount" : 51426,
+      "path" : "assets/accessories/packs/faceunits01/targets/faceunits/jawOpen.target",
+      "sha256" : "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
+    }
+  ],
+  "human" : {
+    "anatomy" : {
+      "records" : [
+
+      ],
+      "settings" : {
+        "includesSkeleton" : false,
+        "savesBothSources" : false,
+        "selectedSource" : "bodyparts3d"
+      }
+    },
+    "assetIdentifier" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "authoringDependencies" : [
+      {
+        "id" : "9106b250604cadb65ddf3382ac99d04bab7894f3",
+        "kind" : "appearanceCatalog",
+        "sha256" : "6c7439df003b3ddae57a8c66c9352d33df30e8f15644601d5ee8fb2e390dab5c"
+      },
+      {
+        "id" : "d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+        "kind" : "corePack",
+        "sha256" : "a973b6146a6c9dc8b21c64c7fab68bb19808d696b23fae7363f6deaff152bce8"
+      }
+    ],
+    "edits" : {
+      "accessoryColorOverrides" : {
+
+      },
+      "accessoryIDs" : [
+        "garment-maker.dress",
+        "makehuman_system_assets.high-poly",
+        "makehuman_system_assets.eyebrow003",
+        "garment-maker.ballet-flats",
+        "eyewear-maker.full-rim"
+      ],
+      "accessoryMaterialIDs" : {
+        "makehuman_system_assets.high-poly" : "makehuman_system_assets.eyes.brown"
+      },
+      "clothingLayerIDs" : [
+        "garment-maker.dress",
+        "garment-maker.ballet-flats"
+      ],
+      "createdHair" : {
+        "back" : "layered",
+        "braid" : {
+          "lengthCM" : 18,
+          "tightness" : 45,
+          "weave" : "crown"
+        },
+        "bun" : {
+          "diameterCM" : 9,
+          "placement" : "low",
+          "wrap" : "coiled"
+        },
+        "coily" : {
+          "diameterCM" : 1,
+          "outline" : "round"
+        },
+        "color" : "brown",
+        "crop" : {
+          "front" : "forward",
+          "taper" : "mid",
+          "topLengthCM" : 4.5
+        },
+        "front" : "faceFraming",
+        "lengthCM" : 12,
+        "loose" : {
+          "dropCM" : 0,
+          "layers" : 0
+        },
+        "part" : "center",
+        "ponytail" : {
+          "lengthCM" : 19,
+          "tie" : "low"
+        },
+        "shape" : "braidsTwists",
+        "softFinish" : true,
+        "sweep" : 8,
+        "variationSeed" : 0,
+        "volume" : 65
+      },
+      "eyewear" : {
+        "design" : {
+          "armWidthMM" : 4,
+          "bridgeMM" : 18,
+          "doubleBridge" : false,
+          "frameColor" : [
+            0.18,
+            0.012,
+            0.024
+          ],
+          "heightMM" : 39,
+          "lensColor" : [
+            0.025,
+            0.18,
+            0.46
+          ],
+          "rimMM" : 4,
+          "shape" : "catEye",
+          "tint" : 24,
+          "tipLengthMM" : 24,
+          "version" : 1,
+          "widthMM" : 54
+        },
+        "fit" : {
+          "forwardMM" : 0,
+          "heightMM" : 0,
+          "tiltDegrees" : 5
+        }
+      },
+      "linksSides" : true,
+      "lockedControlIDs" : [
+
+      ],
+      "patternGarments" : {
+        "garment-maker.ballet-flats" : {
+          "color" : [
+            0.19,
+            0.16,
+            0.13
+          ],
+          "components" : [
+
+          ],
+          "parameters" : [
+            "toeWidth",
+            0,
+            "soleDepth",
+            0
+          ],
+          "pattern" : "garment-maker.ballet-flats",
+          "templateVersion" : 1
+        },
+        "garment-maker.dress" : {
+          "color" : [
+            0.36,
+            0.15,
+            0.26
+          ],
+          "components" : [
+            "neckline",
+            "t-shirt.scoop",
+            "sleeves",
+            "t-shirt.sleeveless",
+            "body",
+            "skirt.a-line"
+          ],
+          "dressBodiceFabric" : {
+            "assigned" : {
+              "_0" : {
+                "alignmentPercent" : 0,
+                "main" : {
+                  "accent" : [
+                    0.07,
+                    0.12,
+                    0.24
+                  ],
+                  "color" : [
+                    0.36,
+                    0.1,
+                    0.2
+                  ],
+                  "pattern" : "solid",
+                  "repeatCM" : 5,
+                  "surface" : {
+                    "metalness" : 0,
+                    "preset" : "satin",
+                    "relief" : 0,
+                    "roughness" : 0.3
+                  },
+                  "version" : 2
+                },
+                "overrides" : {
+
+                },
+                "rotationDegrees" : 0
+              }
+            }
+          },
+          "parameters" : [
+            "length",
+            59
+          ],
+          "pattern" : "garment-maker.dress",
+          "skirtDrape" : {
+            "cut" : "pleated",
+            "depthCM" : 2,
+            "firstTierPercent" : 35,
+            "gathering" : 40,
+            "hemDifferenceCM" : 12,
+            "pleats" : 16,
+            "startCM" : 5,
+            "tiers" : 3
+          },
+          "templateVersion" : 1
+        }
+      },
+      "recipe" : {
+        "ancestry" : {
+          "african" : 0.33,
+          "asian" : 0.33,
+          "caucasian" : 0.33
+        },
+        "macros" : {
+          "age" : 0.56,
+          "cupsize" : 0.5,
+          "firmness" : 0.5,
+          "gender" : 0,
+          "height" : 0.5,
+          "muscle" : 0.4,
+          "proportions" : 0.65,
+          "weight" : 0.34
+        },
+        "modifiers" : {
+
+        },
+        "regionalMultipliers" : {
+
+        },
+        "scale" : 0.10676
+      },
+      "skinColor" : {
+        "blue" : 0.55,
+        "green" : 0.55,
+        "red" : 0.55
+      }
+    },
+    "id" : "EA38686C-F265-41DB-90F4-41C8D6805DB7",
+    "name" : "look.garden",
+    "schemaVersion" : 130,
+    "updatedAt" : 819053739
+  },
+  "item" : "look.garden",
+  "settings" : {
+    "Bodice · Surface" : "Satin",
+    "Clothing Layers" : "Dress, Ballet Flats",
+    "Dress · Length" : "59.0 cm",
+    "Eyewear Maker · Shape" : "Cat-eye",
+    "Hair Creator · Color" : "Brown",
+    "Hair Creator · Style" : "Crown Braid",
+    "Skirt · Depth" : "2.0 cm",
+    "Skirt · Pleats" : "16"
+  },
+  "shader" : {
+    "byteCount" : 42316,
+    "path" : "Contents/Resources/MessCharacterPreview_MessCharacterPreview.bundle/Contents/Resources/default.metallib",
+    "sha256" : "2394d519418a7060f8ae3a04be9523c3a82219f1174564c415eac8a92d3d2683"
+  },
+  "shots" : [
+    {
+      "center" : [
+        0,
+        0.86413234,
+        0.045786187
+      ],
+      "filename" : "full-body.png",
+      "halfExtent" : [
+        0.80518717,
+        0.86413234,
+        0.32234633
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v2, saved Human skin color, default lighting and background",
+      "sha256" : "143b71cca531efbc6a34d93f49951e3d6fca06cffa378be18eecc814283ef67d",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        -4.382059e-05,
+        1.5867624,
+        0.044569455
+      ],
+      "filename" : "portrait.png",
+      "halfExtent" : [
+        0.187,
+        0.187,
+        0.187
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          45,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          -45,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v2, saved Human skin color, default lighting and background",
+      "sha256" : "4e9d95b2aef47f57db5e5918a1609d914d84afdce5bf1e9ece09a32bc9cace9d",
+      "yaw" : 2.3561945
+    },
+    {
+      "center" : [
+        0,
+        0.86413234,
+        0.045786187
+      ],
+      "filename" : "alternate-pose.png",
+      "halfExtent" : [
+        0.80518717,
+        0.86413234,
+        0.32234633
+      ],
+      "pitch" : 0.04,
+      "pixels" : 1024,
+      "poseDegrees" : {
+        "upperarm_l" : [
+          0,
+          -25,
+          0
+        ],
+        "upperarm_r" : [
+          0,
+          25,
+          0
+        ]
+      },
+      "preset" : "Creator thumbnail v2, saved Human skin color, default lighting and background",
+      "sha256" : "52d71edb8837dca163380740fad2a2f745968fa5b1437d65a4a94d3d26812d9f",
+      "yaw" : 3.6128314
+    }
+  ],
+  "version" : 2
+}
